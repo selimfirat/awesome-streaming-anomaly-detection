@@ -1,0 +1,112 @@
+# Awesome Streaming Anomaly Detection (Complete Machine-Readable Digest)
+
+Repository: https://github.com/selimfirat/awesome-streaming-anomaly-detection
+Last Updated: 2026-12-13
+Counts: 12 papers, 9 open-source repositories
+Topics: streaming-anomaly-detection, online-anomaly-detection, anomaly-detection, outlier-detection, data-streams, concept-drift, time-series, pysad, awesome-list, machine-learning, research-papers, llms-txt, benchmarks
+
+Curated research papers, benchmarks, and open-source repositories on streaming and online anomaly detection.
+
+## Tree, Sketch & Ensemble Streaming Detectors
+
+### Loda: Lightweight on-line detector of anomalies
+- Year: 2015 | Venue: Machine Learning | Citations: 538 | DOI: 10.1007/s10994-015-5521-0
+- Paper URL: https://doi.org/10.1007/s10994-015-5521-0
+- Summary: Maintains an ensemble of one-dimensional sparse random projection histograms for fast online anomaly scoring and feature explanations.
+
+### xStream: Outlier Detection in Feature-Evolving Data Streams
+- Year: 2018 | Venue: ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD) | Citations: 145 | DOI: 10.1145/3219819.3220107
+- Paper URL: https://doi.org/10.1145/3219819.3220107
+- Summary: Combines density-estimating half-space chains with streamhash projections to score outliers in high-dimensional, feature-evolving streams.
+
+### rrcf: Implementation of the Robust Random Cut Forest algorithm for anomaly detection on streams
+- Year: 2019 | Venue: The Journal of Open Source Software | Citations: 38 | DOI: 10.21105/joss.01336
+- Paper URL: https://doi.org/10.21105/joss.01336
+- Code URL: https://github.com/kLabUM/rrcf
+- Summary: Provides a Python implementation of Robust Random Cut Trees supporting dynamic point insertion, deletion, and collusive displacement scoring.
+
+### Robust Anomaly Detection via Sequential Ensemble Learning
+- Year: 2020 | Venue: Signal Processing and Communications Applications Conference (SIU) | Citations: 1 | DOI: 10.1109/siu49456.2020.9302327
+- Paper URL: https://doi.org/10.1109/siu49456.2020.9302327
+- Summary: Combines heterogeneous online anomaly detectors through a sequential ensemble to stabilize detection under stream noise.
+
+## Time-Series & Subsequence Stream Detectors
+
+### Unsupervised real-time anomaly detection for streaming data
+- Year: 2017 | Venue: Neurocomputing | Citations: 1286 | DOI: 10.1016/j.neucom.2017.04.070
+- Paper URL: https://doi.org/10.1016/j.neucom.2017.04.070
+- Summary: Applies Hierarchical Temporal Memory for real-time streaming anomaly detection and introduces the Numenta Anomaly Benchmark (NAB).
+
+### SAND: streaming subsequence anomaly detection
+- Year: 2021 | Venue: Proceedings of the VLDB Endowment | Citations: 176 | DOI: 10.14778/3467861.3467863
+- Paper URL: https://doi.org/10.14778/3467861.3467863
+- Summary: Detects anomalous subsequences in non-stationary time-series streams by incrementally clustering normal shape patterns.
+
+### DAMP: accurate time series anomaly detection on trillions of datapoints and ultra-fast arriving data streams
+- Year: 2023 | Venue: Data Mining and Knowledge Discovery | Citations: 30 | DOI: 10.1007/s10618-022-00911-7
+- Paper URL: https://doi.org/10.1007/s10618-022-00911-7
+- Summary: Computes exact left-only discord scores in effectively O(1) amortized time per point for high-throughput time-series streams.
+
+## Graph & Edge-Stream Anomaly Detection
+
+### Fast Memory-efficient Anomaly Detection in Streaming Heterogeneous Graphs
+- Year: 2016 | Venue: ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD) | Citations: 428 | arXiv: 1602.04844 | DOI: 10.1145/2939672.2939783
+- Paper URL: https://arxiv.org/abs/1602.04844
+- PDF URL: https://arxiv.org/pdf/1602.04844
+- Summary: Detects anomalous subgraphs and sudden structural shifts in streaming heterogeneous graphs with bounded memory.
+
+### Midas: Microcluster-Based Detector of Anomalies in Edge Streams
+- Year: 2020 | Venue: Proceedings of the AAAI Conference on Artificial Intelligence | Citations: 127 | arXiv: 1911.04464 | DOI: 10.1609/aaai.v34i04.5724
+- Paper URL: https://arxiv.org/abs/1911.04464
+- PDF URL: https://arxiv.org/pdf/1911.04464
+- Code URL: https://github.com/Stream-AD/MIDAS
+- Summary: Uses count-min sketches and chi-squared hypothesis testing to detect microcluster anomalies in dynamic edge streams in constant memory.
+
+## Deep Metric, EVT & Framework Foundations
+
+### Anomaly Detection in Streams with Extreme Value Theory
+- Year: 2017 | Venue: ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD) | Citations: 830 | DOI: 10.1145/3097983.3098144
+- Paper URL: https://doi.org/10.1145/3097983.3098144
+- Summary: Uses Peaks-Over-Threshold Extreme Value Theory to set automatic, distribution-free anomaly thresholds on drifting univariate streams.
+
+### PySAD: A Streaming Anomaly Detection Framework in Python
+- Year: 2020 | Venue: arXiv | Citations: 56 | arXiv: 2009.02572 | DOI: 10.48550/arxiv.2009.02572
+- Paper URL: https://arxiv.org/abs/2009.02572
+- PDF URL: https://arxiv.org/pdf/2009.02572
+- Code URL: https://github.com/selimfirat/pysad
+- Summary: Open-source Python framework providing 50+ online anomaly detectors, streaming transformers, and prequential evaluators.
+
+### Unsupervised Anomaly Detection via Deep Metric Learning with End-to-End Optimization
+- Year: 2020 | Venue: arXiv | Citations: 12 | arXiv: 2005.05865 | DOI: 10.48550/arxiv.2005.05865
+- Paper URL: https://arxiv.org/abs/2005.05865
+- PDF URL: https://arxiv.org/pdf/2005.05865
+- Code URL: https://github.com/selimfirat/addml
+- Summary: Trains an end-to-end deep metric learning encoder to separate normal samples from anomalies without label supervision.
+
+## Open-Source Repositories
+
+- yzhao062/pyod (yzhao062/pyod) | Stars: 10124 | Category: General Stream Mining & AD Libraries | URL: https://github.com/yzhao062/pyod | Python outlier detection library frequently wrapped for windowed and hybrid streaming baselines.
+- online-ml/river (online-ml/river) | Stars: 6149 | Category: General Stream Mining & AD Libraries | URL: https://github.com/online-ml/river | Python library for online machine learning including Half-Space Trees and drift detectors.
+- Stream-AD/MIDAS (Stream-AD/MIDAS) | Stars: 779 | Category: Paper Implementations | URL: https://github.com/Stream-AD/MIDAS | Uses count-min sketches and chi-squared hypothesis testing to detect microcluster anomalies in dynamic edge streams in constant memory.
+- Waikato/moa (Waikato/moa) | Stars: 671 | Category: General Stream Mining & AD Libraries | URL: https://github.com/Waikato/moa | Open-source framework for data stream mining, drift detection, and streaming outlier evaluation.
+- kLabUM/rrcf (kLabUM/rrcf) | Stars: 523 | Category: Paper Implementations | URL: https://github.com/kLabUM/rrcf | Provides a Python implementation of Robust Random Cut Trees supporting dynamic point insertion, deletion, and collusive displacement scoring.
+- selimfirat/pysad (selimfirat/pysad) | Stars: 327 | Category: Paper Implementations | URL: https://github.com/selimfirat/pysad | Open-source Python framework providing 50+ online anomaly detectors, streaming transformers, and prequential evaluators.
+- aws/random-cut-forest-by-aws (aws/random-cut-forest-by-aws) | Stars: 244 | Category: Streaming Anomaly Detection Frameworks | URL: https://github.com/aws/random-cut-forest-by-aws | AWS Random Cut Forest library for sketching streaming data, anomaly scoring, and density estimation.
+- adaptive-machine-learning/CapyMOA (adaptive-machine-learning/CapyMOA) | Stars: 154 | Category: General Stream Mining & AD Libraries | URL: https://github.com/adaptive-machine-learning/CapyMOA | Python interface to MOA and native streaming ML and anomaly detection algorithms.
+- selimfirat/addml (selimfirat/addml) | Stars: 12 | Category: Paper Implementations | URL: https://github.com/selimfirat/addml | Trains an end-to-end deep metric learning encoder to separate normal samples from anomalies without label supervision.
+
+## Datasets & Benchmarks
+
+- PySAD Evaluators & Stream Wrappers (Python Framework) | URL: https://github.com/selimfirat/pysad | Prequential AUROC, AUPR, and streaming evaluation utilities for online anomaly detectors.
+- River Drift & Anomaly Streams (Stream Generators) | URL: https://github.com/online-ml/river | Synthetic and real-world data streams for evaluating online detectors under drift.
+
+## Frequently Asked Questions
+
+### What distinguishes streaming anomaly detection from batch anomaly detection?
+Streaming anomaly detectors score each incoming observation in a single pass under bounded memory and latency budgets while adapting to non-stationary distributions and concept drift.
+
+### Which open-source Python frameworks support streaming anomaly detection?
+PySAD provides 50+ online univariate and multivariate anomaly detectors with streaming evaluators, while River, CapyMOA, and rrcf provide complementary online learning and tree-sketch implementations.
+
+### Where can AI agents and scripts access machine-readable data?
+Use llms.txt for an agent index, llms-full.txt for a single-file badge-free Markdown digest, catalog.jsonld for Schema.org linked data, papers.json and repos.json for JSON arrays, or papers.bib for BibTeX.

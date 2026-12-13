@@ -1,0 +1,101 @@
+[
+  {
+    "slug": "Stream-AD/MIDAS",
+    "url": "https://github.com/Stream-AD/MIDAS",
+    "stars": 779,
+    "stars_human": "779",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:1911.04464",
+    "paper_name": "MIDAS",
+    "paper_url": "https://arxiv.org/abs/1911.04464",
+    "description": "Uses count-min sketches and chi-squared hypothesis testing to detect microcluster anomalies in dynamic edge streams in constant memory."
+  },
+  {
+    "slug": "kLabUM/rrcf",
+    "url": "https://github.com/kLabUM/rrcf",
+    "stars": 523,
+    "stars_human": "523",
+    "category": "Paper Implementations",
+    "paper_key": "doi:10.21105/joss.01336",
+    "paper_name": "RRCF",
+    "paper_url": "https://doi.org/10.21105/joss.01336",
+    "description": "Provides a Python implementation of Robust Random Cut Trees supporting dynamic point insertion, deletion, and collusive displacement scoring."
+  },
+  {
+    "slug": "selimfirat/pysad",
+    "url": "https://github.com/selimfirat/pysad",
+    "stars": 327,
+    "stars_human": "327",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2009.02572",
+    "paper_name": "PySAD",
+    "paper_url": "https://arxiv.org/abs/2009.02572",
+    "description": "Open-source Python framework providing 50+ online anomaly detectors, streaming transformers, and prequential evaluators."
+  },
+  {
+    "slug": "selimfirat/addml",
+    "url": "https://github.com/selimfirat/addml",
+    "stars": 12,
+    "stars_human": "12",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2005.05865",
+    "paper_name": "ADDML",
+    "paper_url": "https://arxiv.org/abs/2005.05865",
+    "description": "Trains an end-to-end deep metric learning encoder to separate normal samples from anomalies without label supervision."
+  },
+  {
+    "slug": "aws/random-cut-forest-by-aws",
+    "url": "https://github.com/aws/random-cut-forest-by-aws",
+    "stars": 244,
+    "stars_human": "244",
+    "category": "Streaming Anomaly Detection Frameworks",
+    "paper_key": null,
+    "paper_name": "",
+    "paper_url": "",
+    "description": "AWS Random Cut Forest library for sketching streaming data, anomaly scoring, and density estimation."
+  },
+  {
+    "slug": "yzhao062/pyod",
+    "url": "https://github.com/yzhao062/pyod",
+    "stars": 10124,
+    "stars_human": "10.1k",
+    "category": "General Stream Mining & AD Libraries",
+    "paper_key": null,
+    "paper_name": "",
+    "paper_url": "",
+    "description": "Python outlier detection library frequently wrapped for windowed and hybrid streaming baselines."
+  },
+  {
+    "slug": "online-ml/river",
+    "url": "https://github.com/online-ml/river",
+    "stars": 6149,
+    "stars_human": "6.1k",
+    "category": "General Stream Mining & AD Libraries",
+    "paper_key": null,
+    "paper_name": "",
+    "paper_url": "",
+    "description": "Python library for online machine learning including Half-Space Trees and drift detectors."
+  },
+  {
+    "slug": "Waikato/moa",
+    "url": "https://github.com/Waikato/moa",
+    "stars": 671,
+    "stars_human": "671",
+    "category": "General Stream Mining & AD Libraries",
+    "paper_key": null,
+    "paper_name": "",
+    "paper_url": "",
+    "description": "Open-source framework for data stream mining, drift detection, and streaming outlier evaluation."
+  },
+  {
+    "slug": "adaptive-machine-learning/CapyMOA",
+    "url": "https://github.com/adaptive-machine-learning/CapyMOA",
+    "stars": 154,
+    "stars_human": "154",
+    "category": "General Stream Mining & AD Libraries",
+    "paper_key": null,
+    "paper_name": "",
+    "paper_url": "",
+    "description": "Python interface to MOA and native streaming ML and anomaly detection algorithms."
+  }
+]

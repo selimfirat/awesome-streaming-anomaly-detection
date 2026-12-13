@@ -1,0 +1,56 @@
+# Awesome Streaming Anomaly Detection
+
+> Curated research papers, benchmarks, and open-source repositories on streaming and online anomaly detection. Maintained at https://github.com/selimfirat/awesome-streaming-anomaly-detection (12 papers, 9 open-source repositories; updated 2026-12-13).
+
+## Machine-Readable Endpoints
+
+- [Full Plain-Text Digest (llms-full.txt)](https://raw.githubusercontent.com/selimfirat/awesome-streaming-anomaly-detection/main/llms-full.txt): Complete badge-free Markdown catalog of every paper, repository, benchmark, and FAQ.
+- [Papers JSON (papers.json)](https://raw.githubusercontent.com/selimfirat/awesome-streaming-anomaly-detection/main/papers.json): Structured JSON array of all curated papers with titles, venues, years, citation counts, URLs, and summaries.
+- [Repositories JSON (repos.json)](https://raw.githubusercontent.com/selimfirat/awesome-streaming-anomaly-detection/main/repos.json): Structured JSON array of official implementations and ecosystem frameworks with GitHub star counts.
+- [Schema.org Linked Data (catalog.jsonld)](https://raw.githubusercontent.com/selimfirat/awesome-streaming-anomaly-detection/main/catalog.jsonld): JSON-LD graph with Dataset, ScholarlyArticle, SoftwareSourceCode, and FAQPage entities.
+- [BibTeX Bibliography (papers.bib)](https://raw.githubusercontent.com/selimfirat/awesome-streaming-anomaly-detection/main/papers.bib): Ready-to-cite BibTeX entries for all curated papers.
+- [Human-Readable Catalog (README.md)](https://github.com/selimfirat/awesome-streaming-anomaly-detection): Categorized tables with badges and navigation.
+
+## Taxonomy & Scope
+
+- **Tree, Sketch & Ensemble Streaming Detectors**: 4 papers
+- **Time-Series & Subsequence Stream Detectors**: 3 papers
+- **Graph & Edge-Stream Anomaly Detection**: 2 papers
+- **Deep Metric, EVT & Framework Foundations**: 3 papers
+
+Inclusion criteria:
+- Online or streaming anomaly and outlier detection with bounded memory or constant-time updates
+- Subsequence and time-series anomaly detection on high-velocity streams
+- Anomaly detection on dynamic graphs, edge streams, and feature-evolving streams
+- Concept-drift-aware anomaly detectors, streaming evaluators, and open-source frameworks
+
+## Highest-Cited Papers
+
+- [Unsupervised real-time anomaly detection for streaming data](https://doi.org/10.1016/j.neucom.2017.04.070) (2017, Neurocomputing, 1286 citations): Applies Hierarchical Temporal Memory for real-time streaming anomaly detection and introduces the Numenta Anomaly Benchmark (NAB).
+- [Anomaly Detection in Streams with Extreme Value Theory](https://doi.org/10.1145/3097983.3098144) (2017, ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD), 830 citations): Uses Peaks-Over-Threshold Extreme Value Theory to set automatic, distribution-free anomaly thresholds on drifting univariate streams.
+- [Loda: Lightweight on-line detector of anomalies](https://doi.org/10.1007/s10994-015-5521-0) (2015, Machine Learning, 538 citations): Maintains an ensemble of one-dimensional sparse random projection histograms for fast online anomaly scoring and feature explanations.
+- [Fast Memory-efficient Anomaly Detection in Streaming Heterogeneous Graphs](https://arxiv.org/abs/1602.04844) (2016, ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD), 428 citations): Detects anomalous subgraphs and sudden structural shifts in streaming heterogeneous graphs with bounded memory.
+- [SAND: streaming subsequence anomaly detection](https://doi.org/10.14778/3467861.3467863) (2021, Proceedings of the VLDB Endowment, 176 citations): Detects anomalous subsequences in non-stationary time-series streams by incrementally clustering normal shape patterns.
+- [xStream: Outlier Detection in Feature-Evolving Data Streams](https://doi.org/10.1145/3219819.3220107) (2018, ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD), 145 citations): Combines density-estimating half-space chains with streamhash projections to score outliers in high-dimensional, feature-evolving streams.
+- [Midas: Microcluster-Based Detector of Anomalies in Edge Streams](https://arxiv.org/abs/1911.04464) (2020, Proceedings of the AAAI Conference on Artificial Intelligence, 127 citations): Uses count-min sketches and chi-squared hypothesis testing to detect microcluster anomalies in dynamic edge streams in constant memory.
+- [PySAD: A Streaming Anomaly Detection Framework in Python](https://arxiv.org/abs/2009.02572) (2020, arXiv, 56 citations): Open-source Python framework providing 50+ online anomaly detectors, streaming transformers, and prequential evaluators.
+- [rrcf: Implementation of the Robust Random Cut Forest algorithm for anomaly detection on streams](https://doi.org/10.21105/joss.01336) (2019, The Journal of Open Source Software, 38 citations): Provides a Python implementation of Robust Random Cut Trees supporting dynamic point insertion, deletion, and collusive displacement scoring.
+- [DAMP: accurate time series anomaly detection on trillions of datapoints and ultra-fast arriving data streams](https://doi.org/10.1007/s10618-022-00911-7) (2023, Data Mining and Knowledge Discovery, 30 citations): Computes exact left-only discord scores in effectively O(1) amortized time per point for high-throughput time-series streams.
+
+## Top Open-Source Repositories
+
+- [yzhao062/pyod](https://github.com/yzhao062/pyod) (10124 stars, General Stream Mining & AD Libraries): Python outlier detection library frequently wrapped for windowed and hybrid streaming baselines.
+- [online-ml/river](https://github.com/online-ml/river) (6149 stars, General Stream Mining & AD Libraries): Python library for online machine learning including Half-Space Trees and drift detectors.
+- [Stream-AD/MIDAS](https://github.com/Stream-AD/MIDAS) (779 stars, Paper Implementations): Uses count-min sketches and chi-squared hypothesis testing to detect microcluster anomalies in dynamic edge streams in constant memory.
+- [Waikato/moa](https://github.com/Waikato/moa) (671 stars, General Stream Mining & AD Libraries): Open-source framework for data stream mining, drift detection, and streaming outlier evaluation.
+- [kLabUM/rrcf](https://github.com/kLabUM/rrcf) (523 stars, Paper Implementations): Provides a Python implementation of Robust Random Cut Trees supporting dynamic point insertion, deletion, and collusive displacement scoring.
+- [selimfirat/pysad](https://github.com/selimfirat/pysad) (327 stars, Paper Implementations): Open-source Python framework providing 50+ online anomaly detectors, streaming transformers, and prequential evaluators.
+- [aws/random-cut-forest-by-aws](https://github.com/aws/random-cut-forest-by-aws) (244 stars, Streaming Anomaly Detection Frameworks): AWS Random Cut Forest library for sketching streaming data, anomaly scoring, and density estimation.
+- [adaptive-machine-learning/CapyMOA](https://github.com/adaptive-machine-learning/CapyMOA) (154 stars, General Stream Mining & AD Libraries): Python interface to MOA and native streaming ML and anomaly detection algorithms.
+- [selimfirat/addml](https://github.com/selimfirat/addml) (12 stars, Paper Implementations): Trains an end-to-end deep metric learning encoder to separate normal samples from anomalies without label supervision.
+
+## Key Questions
+
+- **What distinguishes streaming anomaly detection from batch anomaly detection?** Streaming anomaly detectors score each incoming observation in a single pass under bounded memory and latency budgets while adapting to non-stationary distributions and concept drift.
+- **Which open-source Python frameworks support streaming anomaly detection?** PySAD provides 50+ online univariate and multivariate anomaly detectors with streaming evaluators, while River, CapyMOA, and rrcf provide complementary online learning and tree-sketch implementations.
+- **Where can AI agents and scripts access machine-readable data?** Use llms.txt for an agent index, llms-full.txt for a single-file badge-free Markdown digest, catalog.jsonld for Schema.org linked data, papers.json and repos.json for JSON arrays, or papers.bib for BibTeX.

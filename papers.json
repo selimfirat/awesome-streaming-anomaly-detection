@@ -1,0 +1,256 @@
+[
+  {
+    "key": "doi:10.1007/s10994-015-5521-0",
+    "short_name": "LODA",
+    "title": "Loda: Lightweight on-line detector of anomalies",
+    "authors": [
+      "Tomáš Pevný"
+    ],
+    "year": 2015,
+    "citations": 538,
+    "venue": "Machine Learning",
+    "arxiv_id": null,
+    "doi": "10.1007/s10994-015-5521-0",
+    "url": "https://doi.org/10.1007/s10994-015-5521-0",
+    "pdf_url": "",
+    "code_url": "",
+    "category": "Tree, Sketch & Ensemble Streaming Detectors",
+    "summary": "Maintains an ensemble of one-dimensional sparse random projection histograms for fast online anomaly scoring and feature explanations.",
+    "is_core_seed": true
+  },
+  {
+    "key": "doi:10.1145/3219819.3220107",
+    "short_name": "xStream",
+    "title": "xStream: Outlier Detection in Feature-Evolving Data Streams",
+    "authors": [
+      "Emaad Manzoor",
+      "Hemank Lamba",
+      "Leman Akoglu"
+    ],
+    "year": 2018,
+    "citations": 145,
+    "venue": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
+    "arxiv_id": null,
+    "doi": "10.1145/3219819.3220107",
+    "url": "https://doi.org/10.1145/3219819.3220107",
+    "pdf_url": "",
+    "code_url": "",
+    "category": "Tree, Sketch & Ensemble Streaming Detectors",
+    "summary": "Combines density-estimating half-space chains with streamhash projections to score outliers in high-dimensional, feature-evolving streams.",
+    "is_core_seed": true
+  },
+  {
+    "key": "doi:10.21105/joss.01336",
+    "short_name": "RRCF",
+    "title": "rrcf: Implementation of the Robust Random Cut Forest algorithm for anomaly detection on streams",
+    "authors": [
+      "Matthew Bartos",
+      "Abhiram Mullapudi",
+      "Sara C. Troutman"
+    ],
+    "year": 2019,
+    "citations": 38,
+    "venue": "The Journal of Open Source Software",
+    "arxiv_id": null,
+    "doi": "10.21105/joss.01336",
+    "url": "https://doi.org/10.21105/joss.01336",
+    "pdf_url": "",
+    "code_url": "https://github.com/kLabUM/rrcf",
+    "category": "Tree, Sketch & Ensemble Streaming Detectors",
+    "summary": "Provides a Python implementation of Robust Random Cut Trees supporting dynamic point insertion, deletion, and collusive displacement scoring.",
+    "is_core_seed": true
+  },
+  {
+    "key": "doi:10.1109/siu49456.2020.9302327",
+    "short_name": "SEAD",
+    "title": "Robust Anomaly Detection via Sequential Ensemble Learning",
+    "authors": [
+      "Selim F. Yilmaz",
+      "Süleyman S. Kozat"
+    ],
+    "year": 2020,
+    "citations": 1,
+    "venue": "Signal Processing and Communications Applications Conference (SIU)",
+    "arxiv_id": null,
+    "doi": "10.1109/siu49456.2020.9302327",
+    "url": "https://doi.org/10.1109/siu49456.2020.9302327",
+    "pdf_url": "",
+    "code_url": "",
+    "category": "Tree, Sketch & Ensemble Streaming Detectors",
+    "summary": "Combines heterogeneous online anomaly detectors through a sequential ensemble to stabilize detection under stream noise.",
+    "is_core_seed": true
+  },
+  {
+    "key": "doi:10.1016/j.neucom.2017.04.070",
+    "short_name": "HTM / NAB",
+    "title": "Unsupervised real-time anomaly detection for streaming data",
+    "authors": [
+      "Subutai Ahmad",
+      "Alexander Lavin",
+      "Scott Purdy",
+      "Zuha Agha"
+    ],
+    "year": 2017,
+    "citations": 1286,
+    "venue": "Neurocomputing",
+    "arxiv_id": null,
+    "doi": "10.1016/j.neucom.2017.04.070",
+    "url": "https://doi.org/10.1016/j.neucom.2017.04.070",
+    "pdf_url": "",
+    "code_url": "",
+    "category": "Time-Series & Subsequence Stream Detectors",
+    "summary": "Applies Hierarchical Temporal Memory for real-time streaming anomaly detection and introduces the Numenta Anomaly Benchmark (NAB).",
+    "is_core_seed": true
+  },
+  {
+    "key": "doi:10.14778/3467861.3467863",
+    "short_name": "SAND",
+    "title": "SAND: streaming subsequence anomaly detection",
+    "authors": [
+      "Paul Boniol",
+      "John Paparrizos",
+      "Themis Palpanas",
+      "Michael J. M. Franklin"
+    ],
+    "year": 2021,
+    "citations": 176,
+    "venue": "Proceedings of the VLDB Endowment",
+    "arxiv_id": null,
+    "doi": "10.14778/3467861.3467863",
+    "url": "https://doi.org/10.14778/3467861.3467863",
+    "pdf_url": "",
+    "code_url": "",
+    "category": "Time-Series & Subsequence Stream Detectors",
+    "summary": "Detects anomalous subsequences in non-stationary time-series streams by incrementally clustering normal shape patterns.",
+    "is_core_seed": true
+  },
+  {
+    "key": "doi:10.1007/s10618-022-00911-7",
+    "short_name": "DAMP",
+    "title": "DAMP: accurate time series anomaly detection on trillions of datapoints and ultra-fast arriving data streams",
+    "authors": [
+      "Yue Lu",
+      "Renjie Wu",
+      "Abdullah Mueen",
+      "María A. Zuluaga",
+      "Eamonn Keogh"
+    ],
+    "year": 2023,
+    "citations": 30,
+    "venue": "Data Mining and Knowledge Discovery",
+    "arxiv_id": null,
+    "doi": "10.1007/s10618-022-00911-7",
+    "url": "https://doi.org/10.1007/s10618-022-00911-7",
+    "pdf_url": "",
+    "code_url": "",
+    "category": "Time-Series & Subsequence Stream Detectors",
+    "summary": "Computes exact left-only discord scores in effectively O(1) amortized time per point for high-throughput time-series streams.",
+    "is_core_seed": true
+  },
+  {
+    "key": "arxiv:1602.04844",
+    "short_name": "SpotLight",
+    "title": "Fast Memory-efficient Anomaly Detection in Streaming Heterogeneous Graphs",
+    "authors": [
+      "Emaad Manzoor",
+      "Sadegh M. Milajerdi",
+      "Leman Akoglu"
+    ],
+    "year": 2016,
+    "citations": 428,
+    "venue": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
+    "arxiv_id": "1602.04844",
+    "doi": "10.1145/2939672.2939783",
+    "url": "https://arxiv.org/abs/1602.04844",
+    "pdf_url": "https://arxiv.org/pdf/1602.04844",
+    "code_url": "",
+    "category": "Graph & Edge-Stream Anomaly Detection",
+    "summary": "Detects anomalous subgraphs and sudden structural shifts in streaming heterogeneous graphs with bounded memory.",
+    "is_core_seed": true
+  },
+  {
+    "key": "arxiv:1911.04464",
+    "short_name": "MIDAS",
+    "title": "Midas: Microcluster-Based Detector of Anomalies in Edge Streams",
+    "authors": [
+      "Siddharth Bhatia",
+      "Bryan Hooi",
+      "Minji Yoon",
+      "Kijung Shin",
+      "Christos Faloutsos"
+    ],
+    "year": 2020,
+    "citations": 127,
+    "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+    "arxiv_id": "1911.04464",
+    "doi": "10.1609/aaai.v34i04.5724",
+    "url": "https://arxiv.org/abs/1911.04464",
+    "pdf_url": "https://arxiv.org/pdf/1911.04464",
+    "code_url": "https://github.com/Stream-AD/MIDAS",
+    "category": "Graph & Edge-Stream Anomaly Detection",
+    "summary": "Uses count-min sketches and chi-squared hypothesis testing to detect microcluster anomalies in dynamic edge streams in constant memory.",
+    "is_core_seed": true
+  },
+  {
+    "key": "doi:10.1145/3097983.3098144",
+    "short_name": "SPOT / DSPOT",
+    "title": "Anomaly Detection in Streams with Extreme Value Theory",
+    "authors": [
+      "Alban Siffer",
+      "Pierre-Alain Fouque",
+      "Alexandre Termier",
+      "Christine Largouët"
+    ],
+    "year": 2017,
+    "citations": 830,
+    "venue": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
+    "arxiv_id": null,
+    "doi": "10.1145/3097983.3098144",
+    "url": "https://doi.org/10.1145/3097983.3098144",
+    "pdf_url": "",
+    "code_url": "",
+    "category": "Deep Metric, EVT & Framework Foundations",
+    "summary": "Uses Peaks-Over-Threshold Extreme Value Theory to set automatic, distribution-free anomaly thresholds on drifting univariate streams.",
+    "is_core_seed": true
+  },
+  {
+    "key": "arxiv:2009.02572",
+    "short_name": "PySAD",
+    "title": "PySAD: A Streaming Anomaly Detection Framework in Python",
+    "authors": [
+      "Selim F. Yilmaz",
+      "Süleyman S. Kozat"
+    ],
+    "year": 2020,
+    "citations": 56,
+    "venue": "arXiv",
+    "arxiv_id": "2009.02572",
+    "doi": "10.48550/arxiv.2009.02572",
+    "url": "https://arxiv.org/abs/2009.02572",
+    "pdf_url": "https://arxiv.org/pdf/2009.02572",
+    "code_url": "https://github.com/selimfirat/pysad",
+    "category": "Deep Metric, EVT & Framework Foundations",
+    "summary": "Open-source Python framework providing 50+ online anomaly detectors, streaming transformers, and prequential evaluators.",
+    "is_core_seed": true
+  },
+  {
+    "key": "arxiv:2005.05865",
+    "short_name": "ADDML",
+    "title": "Unsupervised Anomaly Detection via Deep Metric Learning with End-to-End Optimization",
+    "authors": [
+      "Selim F. Yilmaz",
+      "Süleyman S. Kozat"
+    ],
+    "year": 2020,
+    "citations": 12,
+    "venue": "arXiv",
+    "arxiv_id": "2005.05865",
+    "doi": "10.48550/arxiv.2005.05865",
+    "url": "https://arxiv.org/abs/2005.05865",
+    "pdf_url": "https://arxiv.org/pdf/2005.05865",
+    "code_url": "https://github.com/selimfirat/addml",
+    "category": "Deep Metric, EVT & Framework Foundations",
+    "summary": "Trains an end-to-end deep metric learning encoder to separate normal samples from anomalies without label supervision.",
+    "is_core_seed": true
+  }
+]
