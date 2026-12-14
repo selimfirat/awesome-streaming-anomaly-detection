@@ -356,7 +356,7 @@
       "codeRepository": "https://github.com/Stream-AD/MIDAS",
       "url": "https://github.com/Stream-AD/MIDAS",
       "applicationCategory": "Paper Implementations",
-      "description": "Uses count-min sketches and chi-squared hypothesis testing to detect microcluster anomalies in dynamic edge streams in constant memory.",
+      "description": "Official implementation of MIDAS for real-time microcluster anomaly detection on dynamic edge streams.",
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/LikeAction",
@@ -370,7 +370,7 @@
       "codeRepository": "https://github.com/kLabUM/rrcf",
       "url": "https://github.com/kLabUM/rrcf",
       "applicationCategory": "Paper Implementations",
-      "description": "Provides a Python implementation of Robust Random Cut Trees supporting dynamic point insertion, deletion, and collusive displacement scoring.",
+      "description": "Python implementation of the Robust Random Cut Forest algorithm for streaming anomaly detection.",
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/LikeAction",
@@ -380,29 +380,29 @@
     {
       "@type": "SoftwareSourceCode",
       "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-3",
-      "name": "selimfirat/pysad",
-      "codeRepository": "https://github.com/selimfirat/pysad",
-      "url": "https://github.com/selimfirat/pysad",
+      "name": "selimfirat/addml",
+      "codeRepository": "https://github.com/selimfirat/addml",
+      "url": "https://github.com/selimfirat/addml",
       "applicationCategory": "Paper Implementations",
-      "description": "Open-source Python framework providing 50+ online anomaly detectors, streaming transformers, and prequential evaluators.",
+      "description": "Official code for Unsupervised Anomaly Detection via Deep Metric Learning with End-to-End Optimization.",
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/LikeAction",
-        "userInteractionCount": 327
+        "userInteractionCount": 12
       }
     },
     {
       "@type": "SoftwareSourceCode",
       "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-4",
-      "name": "selimfirat/addml",
-      "codeRepository": "https://github.com/selimfirat/addml",
-      "url": "https://github.com/selimfirat/addml",
-      "applicationCategory": "Paper Implementations",
-      "description": "Trains an end-to-end deep metric learning encoder to separate normal samples from anomalies without label supervision.",
+      "name": "selimfirat/pysad",
+      "codeRepository": "https://github.com/selimfirat/pysad",
+      "url": "https://github.com/selimfirat/pysad",
+      "applicationCategory": "Streaming Anomaly Detection Frameworks",
+      "description": "Python framework for streaming anomaly detection with 50+ online detectors, transformers, and prequential evaluators.",
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/LikeAction",
-        "userInteractionCount": 12
+        "userInteractionCount": 327
       }
     },
     {

@@ -76,15 +76,15 @@ Official paper implementations and core open-source libraries ordered by GitHub 
 
 | Repository | Paper | Focus | Stars |
 | :--- | :--- | :--- | :---: |
-| [**Stream-AD/MIDAS**](https://github.com/Stream-AD/MIDAS) | [MIDAS](https://arxiv.org/abs/1911.04464) | Uses count-min sketches and chi-squared hypothesis testing to detect microcluster anomalies in dynamic edge streams in constant memory. | <a><img src="https://img.shields.io/badge/%E2%98%85-779-0F766E?style=flat-square&labelColor=111827" alt="★ 779"></a> |
-| [**kLabUM/rrcf**](https://github.com/kLabUM/rrcf) | [RRCF](https://doi.org/10.21105/joss.01336) | Provides a Python implementation of Robust Random Cut Trees supporting dynamic point insertion, deletion, and collusive displacement scoring. | <a><img src="https://img.shields.io/badge/%E2%98%85-523-0F766E?style=flat-square&labelColor=111827" alt="★ 523"></a> |
-| [**selimfirat/pysad**](https://github.com/selimfirat/pysad) | [PySAD](https://arxiv.org/abs/2009.02572) | Open-source Python framework providing 50+ online anomaly detectors, streaming transformers, and prequential evaluators. | <a><img src="https://img.shields.io/badge/%E2%98%85-327-0F766E?style=flat-square&labelColor=111827" alt="★ 327"></a> |
-| [**selimfirat/addml**](https://github.com/selimfirat/addml) | [ADDML](https://arxiv.org/abs/2005.05865) | Trains an end-to-end deep metric learning encoder to separate normal samples from anomalies without label supervision. | <a><img src="https://img.shields.io/badge/%E2%98%85-12-0F766E?style=flat-square&labelColor=111827" alt="★ 12"></a> |
+| [**Stream-AD/MIDAS**](https://github.com/Stream-AD/MIDAS) | [MIDAS](https://arxiv.org/abs/1911.04464) | Official implementation of MIDAS for real-time microcluster anomaly detection on dynamic edge streams. | <a><img src="https://img.shields.io/badge/%E2%98%85-779-0F766E?style=flat-square&labelColor=111827" alt="★ 779"></a> |
+| [**kLabUM/rrcf**](https://github.com/kLabUM/rrcf) | [RRCF](https://doi.org/10.21105/joss.01336) | Python implementation of the Robust Random Cut Forest algorithm for streaming anomaly detection. | <a><img src="https://img.shields.io/badge/%E2%98%85-523-0F766E?style=flat-square&labelColor=111827" alt="★ 523"></a> |
+| [**selimfirat/addml**](https://github.com/selimfirat/addml) | [ADDML](https://arxiv.org/abs/2005.05865) | Official code for Unsupervised Anomaly Detection via Deep Metric Learning with End-to-End Optimization. | <a><img src="https://img.shields.io/badge/%E2%98%85-12-0F766E?style=flat-square&labelColor=111827" alt="★ 12"></a> |
 
 ### Streaming Anomaly Detection Frameworks
 
 | Repository | Description | Stars |
 | :--- | :--- | :---: |
+| [**selimfirat/pysad**](https://github.com/selimfirat/pysad) | Python framework for streaming anomaly detection with 50+ online detectors, transformers, and prequential evaluators. | <a><img src="https://img.shields.io/badge/%E2%98%85-327-0F766E?style=flat-square&labelColor=111827" alt="★ 327"></a> |
 | [**aws/random-cut-forest-by-aws**](https://github.com/aws/random-cut-forest-by-aws) | AWS Random Cut Forest library for sketching streaming data, anomaly scoring, and density estimation. | <a><img src="https://img.shields.io/badge/%E2%98%85-244-0F766E?style=flat-square&labelColor=111827" alt="★ 244"></a> |
 
 ### General Stream Mining & AD Libraries

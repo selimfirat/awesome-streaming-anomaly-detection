@@ -41,13 +41,13 @@ Inclusion criteria:
 
 - [yzhao062/pyod](https://github.com/yzhao062/pyod) (10124 stars, General Stream Mining & AD Libraries): Python outlier detection library frequently wrapped for windowed and hybrid streaming baselines.
 - [online-ml/river](https://github.com/online-ml/river) (6149 stars, General Stream Mining & AD Libraries): Python library for online machine learning including Half-Space Trees and drift detectors.
-- [Stream-AD/MIDAS](https://github.com/Stream-AD/MIDAS) (779 stars, Paper Implementations): Uses count-min sketches and chi-squared hypothesis testing to detect microcluster anomalies in dynamic edge streams in constant memory.
+- [Stream-AD/MIDAS](https://github.com/Stream-AD/MIDAS) (779 stars, Paper Implementations): Official implementation of MIDAS for real-time microcluster anomaly detection on dynamic edge streams.
 - [Waikato/moa](https://github.com/Waikato/moa) (671 stars, General Stream Mining & AD Libraries): Open-source framework for data stream mining, drift detection, and streaming outlier evaluation.
-- [kLabUM/rrcf](https://github.com/kLabUM/rrcf) (523 stars, Paper Implementations): Provides a Python implementation of Robust Random Cut Trees supporting dynamic point insertion, deletion, and collusive displacement scoring.
-- [selimfirat/pysad](https://github.com/selimfirat/pysad) (327 stars, Paper Implementations): Open-source Python framework providing 50+ online anomaly detectors, streaming transformers, and prequential evaluators.
+- [kLabUM/rrcf](https://github.com/kLabUM/rrcf) (523 stars, Paper Implementations): Python implementation of the Robust Random Cut Forest algorithm for streaming anomaly detection.
+- [selimfirat/pysad](https://github.com/selimfirat/pysad) (327 stars, Streaming Anomaly Detection Frameworks): Python framework for streaming anomaly detection with 50+ online detectors, transformers, and prequential evaluators.
 - [aws/random-cut-forest-by-aws](https://github.com/aws/random-cut-forest-by-aws) (244 stars, Streaming Anomaly Detection Frameworks): AWS Random Cut Forest library for sketching streaming data, anomaly scoring, and density estimation.
 - [adaptive-machine-learning/CapyMOA](https://github.com/adaptive-machine-learning/CapyMOA) (154 stars, General Stream Mining & AD Libraries): Python interface to MOA and native streaming ML and anomaly detection algorithms.
-- [selimfirat/addml](https://github.com/selimfirat/addml) (12 stars, Paper Implementations): Trains an end-to-end deep metric learning encoder to separate normal samples from anomalies without label supervision.
+- [selimfirat/addml](https://github.com/selimfirat/addml) (12 stars, Paper Implementations): Official code for Unsupervised Anomaly Detection via Deep Metric Learning with End-to-End Optimization.
 
 ## Key Questions
 
