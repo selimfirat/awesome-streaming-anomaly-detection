@@ -263,7 +263,8 @@
       "url": "https://doi.org/10.14778/3467861.3467863",
       "sameAs": "https://doi.org/10.14778/3467861.3467863",
       "identifier": "https://doi.org/10.14778/3467861.3467863",
-      "publication": "Proceedings of the VLDB Endowment"
+      "publication": "Proceedings of the VLDB Endowment",
+      "codeRepository": "https://github.com/selimfirat/pysad"
     },
     {
       "@type": "ScholarlyArticle",
@@ -702,7 +703,7 @@
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/LikeAction",
-        "userInteractionCount": 6150
+        "userInteractionCount": 6149
       }
     },
     {

@@ -5,7 +5,7 @@
   <link href="https://raw.githubusercontent.com/selimfirat/awesome-streaming-anomaly-detection/main/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://github.com/selimfirat/awesome-streaming-anomaly-detection" rel="alternate" type="text/html"/>
   <id>https://github.com/selimfirat/awesome-streaming-anomaly-detection/feed.xml</id>
-  <updated>2026-12-14T13:01:39Z</updated>
+  <updated>2026-12-14T22:57:45Z</updated>
   <entry>
     <title>Advances in Time-Series Anomaly Detection: Algorithms, Benchmarks, and Evaluation Measures</title>
     <link href="https://doi.org/10.1145/3711896.3736565" rel="alternate"/>
@@ -93,7 +93,7 @@
     <id>https://github.com/selimfirat/awesome-streaming-anomaly-detection#doi:10.14778/3467861.3467863</id>
     <updated>2026-12-14T00:00:00Z</updated>
     <category term="Time-Series &amp; Subsequence Stream Detectors"/>
-    <summary>Detects anomalous subsequences in non-stationary time-series streams by incrementally clustering normal shape patterns. Venue: Proceedings of the VLDB Endowment (2021) | Citations: 176</summary>
+    <summary>Detects anomalous subsequences in non-stationary time-series streams by incrementally clustering normal shape patterns. Venue: Proceedings of the VLDB Endowment (2021) | Citations: 176 | Code: https://github.com/selimfirat/pysad</summary>
     <author><name>Paul Boniol, John Paparrizos, Themis Palpanas, Michael J. M. Franklin</name></author>
   </entry>
   <entry>

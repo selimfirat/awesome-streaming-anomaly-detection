@@ -53,6 +53,7 @@ Curated research papers, benchmarks, and open-source repositories on streaming a
 ### SAND: streaming subsequence anomaly detection
 - Year: 2021 | Venue: Proceedings of the VLDB Endowment | Citations: 176 | DOI: 10.14778/3467861.3467863 | Added: 2026-12-14
 - Paper URL: https://doi.org/10.14778/3467861.3467863
+- Code URL: https://github.com/selimfirat/pysad
 - Summary: Detects anomalous subsequences in non-stationary time-series streams by incrementally clustering normal shape patterns.
 
 ### Advances in Time-Series Anomaly Detection: Algorithms, Benchmarks, and Evaluation Measures
@@ -136,7 +137,7 @@ Curated research papers, benchmarks, and open-source repositories on streaming a
 ## Open-Source Repositories
 
 - yzhao062/pyod (yzhao062/pyod) | Stars: 10125 | Category: General Stream Mining & AD Libraries | URL: https://github.com/yzhao062/pyod | Python outlier detection library frequently wrapped for windowed and hybrid streaming baselines.
-- online-ml/river (online-ml/river) | Stars: 6150 | Category: General Stream Mining & AD Libraries | URL: https://github.com/online-ml/river | Python library for online machine learning including Half-Space Trees and drift detectors.
+- online-ml/river (online-ml/river) | Stars: 6149 | Category: General Stream Mining & AD Libraries | URL: https://github.com/online-ml/river | Python library for online machine learning including Half-Space Trees and drift detectors.
 - numenta/NAB (numenta/NAB) | Stars: 2119 | Category: Paper Implementations | URL: https://github.com/numenta/NAB | Applies Hierarchical Temporal Memory for real-time streaming anomaly detection and introduces the Numenta Anomaly Benchmark (NAB).
 - Stream-AD/MIDAS (Stream-AD/MIDAS) | Stars: 779 | Category: Paper Implementations | URL: https://github.com/Stream-AD/MIDAS | Official implementation of MIDAS for real-time microcluster anomaly detection on dynamic edge streams.
 - Waikato/moa (Waikato/moa) | Stars: 671 | Category: General Stream Mining & AD Libraries | URL: https://github.com/Waikato/moa | Open-source framework for data stream mining, drift detection, and streaming outlier evaluation.

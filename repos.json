@@ -113,9 +113,9 @@
     "stars": 328,
     "stars_human": "328",
     "category": "Streaming Anomaly Detection Frameworks",
-    "paper_key": "arxiv:2009.02572",
-    "paper_name": "PySAD",
-    "paper_url": "https://arxiv.org/abs/2009.02572",
+    "paper_key": "doi:10.14778/3467861.3467863",
+    "paper_name": "SAND",
+    "paper_url": "https://doi.org/10.14778/3467861.3467863",
     "description": "Python framework for streaming anomaly detection with 50+ online detectors, transformers, and prequential evaluators.",
     "star_delta": 0
   },
@@ -146,8 +146,8 @@
   {
     "slug": "online-ml/river",
     "url": "https://github.com/online-ml/river",
-    "stars": 6150,
-    "stars_human": "6.2k",
+    "stars": 6149,
+    "stars_human": "6.1k",
     "category": "General Stream Mining & AD Libraries",
     "paper_key": null,
     "paper_name": "",

@@ -41,7 +41,7 @@ Inclusion criteria:
 ## Top Open-Source Repositories
 
 - [yzhao062/pyod](https://github.com/yzhao062/pyod) (10125 stars, General Stream Mining & AD Libraries): Python outlier detection library frequently wrapped for windowed and hybrid streaming baselines.
-- [online-ml/river](https://github.com/online-ml/river) (6150 stars, General Stream Mining & AD Libraries): Python library for online machine learning including Half-Space Trees and drift detectors.
+- [online-ml/river](https://github.com/online-ml/river) (6149 stars, General Stream Mining & AD Libraries): Python library for online machine learning including Half-Space Trees and drift detectors.
 - [numenta/NAB](https://github.com/numenta/NAB) (2119 stars, Paper Implementations): Applies Hierarchical Temporal Memory for real-time streaming anomaly detection and introduces the Numenta Anomaly Benchmark (NAB).
 - [Stream-AD/MIDAS](https://github.com/Stream-AD/MIDAS) (779 stars, Paper Implementations): Official implementation of MIDAS for real-time microcluster anomaly detection on dynamic edge streams.
 - [Waikato/moa](https://github.com/Waikato/moa) (671 stars, General Stream Mining & AD Libraries): Open-source framework for data stream mining, drift detection, and streaming outlier evaluation.
