@@ -1,7 +1,7 @@
 # Awesome Streaming Anomaly Detection (Complete Machine-Readable Digest)
 
 Repository: https://github.com/selimfirat/awesome-streaming-anomaly-detection
-Last Updated: 2026-12-13
+Last Updated: 2026-12-14
 Counts: 12 papers, 9 open-source repositories
 Topics: streaming-anomaly-detection, online-anomaly-detection, anomaly-detection, outlier-detection, data-streams, concept-drift, time-series, pysad, awesome-list, machine-learning, research-papers, llms-txt, benchmarks
 

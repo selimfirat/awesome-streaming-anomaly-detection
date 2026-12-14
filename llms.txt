@@ -1,6 +1,6 @@
 # Awesome Streaming Anomaly Detection
 
-> Curated research papers, benchmarks, and open-source repositories on streaming and online anomaly detection. Maintained at https://github.com/selimfirat/awesome-streaming-anomaly-detection (12 papers, 9 open-source repositories; updated 2026-12-13).
+> Curated research papers, benchmarks, and open-source repositories on streaming and online anomaly detection. Maintained at https://github.com/selimfirat/awesome-streaming-anomaly-detection (12 papers, 9 open-source repositories; updated 2026-12-14).
 
 ## Machine-Readable Endpoints
 

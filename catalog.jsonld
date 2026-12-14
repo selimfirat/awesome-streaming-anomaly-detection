@@ -7,7 +7,7 @@
       "name": "Awesome Streaming Anomaly Detection",
       "description": "Curated, weekly-updated list of papers, benchmarks, and open-source repos on streaming and online anomaly detection (PySAD, RRCF, MIDAS, xStream, SAND, DAMP).",
       "url": "https://github.com/selimfirat/awesome-streaming-anomaly-detection",
-      "dateModified": "2026-12-13",
+      "dateModified": "2026-12-14",
       "license": "https://creativecommons.org/publicdomain/zero/1.0/",
       "keywords": [
         "streaming-anomaly-detection",
