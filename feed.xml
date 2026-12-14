@@ -5,7 +5,7 @@
   <link href="https://raw.githubusercontent.com/selimfirat/awesome-streaming-anomaly-detection/main/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://github.com/selimfirat/awesome-streaming-anomaly-detection" rel="alternate" type="text/html"/>
   <id>https://github.com/selimfirat/awesome-streaming-anomaly-detection/feed.xml</id>
-  <updated>2026-12-14T05:51:52Z</updated>
+  <updated>2026-12-14T06:32:30Z</updated>
   <entry>
     <title>Advances in Time-Series Anomaly Detection: Algorithms, Benchmarks, and Evaluation Measures</title>
     <link href="https://doi.org/10.1145/3711896.3736565" rel="alternate"/>
@@ -21,7 +21,7 @@
     <id>https://github.com/selimfirat/awesome-streaming-anomaly-detection#arxiv:2411.00278</id>
     <updated>2026-12-14T00:00:00Z</updated>
     <category term="Time-Series &amp; Subsequence Stream Detectors"/>
-    <summary>Uses lightweight Fourier-basis Kolmogorov-Arnold networks for fast, low-parameter time-series anomaly detection suitable for streaming inference. Venue: International Conference on Machine Learning (2025) | Citations: 65</summary>
+    <summary>Uses lightweight Fourier-basis Kolmogorov-Arnold networks for fast, low-parameter time-series anomaly detection suitable for streaming inference. Venue: International Conference on Machine Learning (2025) | Citations: 65 | Code: https://github.com/issaccv/KAN-AD</summary>
     <author><name>Quan Zhou, Changhua Pei, Sun, Fei, Jing Han, Gao, Zhengwei et al.</name></author>
   </entry>
   <entry>
@@ -30,7 +30,7 @@
     <id>https://github.com/selimfirat/awesome-streaming-anomaly-detection#doi:10.52202/079017-3437</id>
     <updated>2026-12-14T00:00:00Z</updated>
     <category term="Time-Series &amp; Subsequence Stream Detectors"/>
-    <summary>Audits evaluation flaws in prior time-series anomaly benchmarks and proposes TSB-AD for reliable univariate and multivariate scoring. Venue: neural information processing systems (2024) | Citations: 281</summary>
+    <summary>Audits evaluation flaws in prior time-series anomaly benchmarks and proposes TSB-AD for reliable univariate and multivariate scoring. Venue: Advances in Neural Information Processing Systems (2024) | Citations: 281</summary>
     <author><name>Qinghua Liu, John Paparrizos</name></author>
   </entry>
   <entry>
@@ -57,7 +57,7 @@
     <id>https://github.com/selimfirat/awesome-streaming-anomaly-detection#arxiv:2304.01506</id>
     <updated>2026-12-14T00:00:00Z</updated>
     <category term="Time-Series &amp; Subsequence Stream Detectors"/>
-    <summary>Performs constant-time online seasonal-trend decomposition for low-latency streaming time-series anomaly detection and forecasting. Venue: Proceedings of the VLDB Endowment (2023) | Citations: 64</summary>
+    <summary>Performs constant-time online seasonal-trend decomposition for low-latency streaming time-series anomaly detection and forecasting. Venue: Proceedings of the VLDB Endowment (2023) | Citations: 64 | Code: https://github.com/xiao-he/OneShotSTL</summary>
     <author><name>Xiao He, Ye Li, Jian Rong Tan, Bin Wu, Feifei Li</name></author>
   </entry>
   <entry>
@@ -84,7 +84,7 @@
     <id>https://github.com/selimfirat/awesome-streaming-anomaly-detection#doi:10.14778/3529337.3529354</id>
     <updated>2026-12-14T00:00:00Z</updated>
     <category term="Time-Series &amp; Subsequence Stream Detectors"/>
-    <summary>Introduces an end-to-end benchmark suite across 18 univariate time-series datasets to compare streaming and batch anomaly detectors. Venue: Proceedings of the VLDB Endowment (2022) | Citations: 277</summary>
+    <summary>Introduces an end-to-end benchmark suite across 18 univariate time-series datasets to compare streaming and batch anomaly detectors. Venue: Proceedings of the VLDB Endowment (2022) | Citations: 277 | Code: https://github.com/thedatumorg/TSB-UAD</summary>
     <author><name>John Paparrizos, Yuhao Kang, Paul Boniol, Ruey S. Tsay, Themis Palpanas et al.</name></author>
   </entry>
   <entry>
@@ -156,7 +156,7 @@
     <id>https://github.com/selimfirat/awesome-streaming-anomaly-detection#doi:10.1016/j.neucom.2017.04.070</id>
     <updated>2026-12-14T00:00:00Z</updated>
     <category term="Time-Series &amp; Subsequence Stream Detectors"/>
-    <summary>Applies Hierarchical Temporal Memory for real-time streaming anomaly detection and introduces the Numenta Anomaly Benchmark (NAB). Venue: Neurocomputing (2017) | Citations: 1286</summary>
+    <summary>Applies Hierarchical Temporal Memory for real-time streaming anomaly detection and introduces the Numenta Anomaly Benchmark (NAB). Venue: Neurocomputing (2017) | Citations: 1286 | Code: https://github.com/numenta/NAB</summary>
     <author><name>Subutai Ahmad, Alexander Lavin, Scott Purdy, Zuha Agha</name></author>
   </entry>
   <entry>
@@ -174,7 +174,7 @@
     <id>https://github.com/selimfirat/awesome-streaming-anomaly-detection#arxiv:1602.04844</id>
     <updated>2026-12-14T00:00:00Z</updated>
     <category term="Graph &amp; Edge-Stream Anomaly Detection"/>
-    <summary>Detects anomalous subgraphs and sudden structural shifts in streaming heterogeneous graphs with bounded memory. Venue: ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD) (2016) | Citations: 428</summary>
+    <summary>Detects anomalous subgraphs and sudden structural shifts in streaming heterogeneous graphs with bounded memory. Venue: ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD) (2016) | Citations: 428 | Code: https://github.com/jun-zeng/Audit-log-analysis</summary>
     <author><name>Emaad Manzoor, Sadegh M. Milajerdi, Leman Akoglu</name></author>
   </entry>
   <entry>
@@ -183,7 +183,7 @@
     <id>https://github.com/selimfirat/awesome-streaming-anomaly-detection#doi:10.1007/s10994-015-5521-0</id>
     <updated>2026-12-14T00:00:00Z</updated>
     <category term="Tree, Sketch &amp; Ensemble Streaming Detectors"/>
-    <summary>Maintains an ensemble of one-dimensional sparse random projection histograms for fast online anomaly scoring and feature explanations. Venue: Machine Learning (2015) | Citations: 538</summary>
+    <summary>Maintains an ensemble of one-dimensional sparse random projection histograms for fast online anomaly scoring and feature explanations. Venue: Machine Learning (2015) | Citations: 538 | Code: https://github.com/pevnak/LodaAnomaly.jl</summary>
     <author><name>Tomáš Pevný</name></author>
   </entry>
 </feed>

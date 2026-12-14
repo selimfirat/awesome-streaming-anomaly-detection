@@ -112,7 +112,8 @@
       "url": "https://doi.org/10.1007/s10994-015-5521-0",
       "sameAs": "https://doi.org/10.1007/s10994-015-5521-0",
       "identifier": "https://doi.org/10.1007/s10994-015-5521-0",
-      "publication": "Machine Learning"
+      "publication": "Machine Learning",
+      "codeRepository": "https://github.com/pevnak/LodaAnomaly.jl"
     },
     {
       "@type": "ScholarlyArticle",
@@ -197,7 +198,8 @@
       "url": "https://doi.org/10.1016/j.neucom.2017.04.070",
       "sameAs": "https://doi.org/10.1016/j.neucom.2017.04.070",
       "identifier": "https://doi.org/10.1016/j.neucom.2017.04.070",
-      "publication": "Neurocomputing"
+      "publication": "Neurocomputing",
+      "codeRepository": "https://github.com/numenta/NAB"
     },
     {
       "@type": "ScholarlyArticle",
@@ -218,7 +220,7 @@
       "url": "https://doi.org/10.52202/079017-3437",
       "sameAs": "https://doi.org/10.52202/079017-3437",
       "identifier": "https://doi.org/10.52202/079017-3437",
-      "publication": "neural information processing systems"
+      "publication": "Advances in Neural Information Processing Systems"
     },
     {
       "@type": "ScholarlyArticle",
@@ -239,7 +241,8 @@
       "url": "https://doi.org/10.14778/3529337.3529354",
       "sameAs": "https://doi.org/10.14778/3529337.3529354",
       "identifier": "https://doi.org/10.14778/3529337.3529354",
-      "publication": "Proceedings of the VLDB Endowment"
+      "publication": "Proceedings of the VLDB Endowment",
+      "codeRepository": "https://github.com/thedatumorg/TSB-UAD"
     },
     {
       "@type": "ScholarlyArticle",
@@ -302,7 +305,8 @@
       "url": "https://arxiv.org/abs/2411.00278",
       "sameAs": "https://arxiv.org/abs/2411.00278",
       "identifier": "https://doi.org/10.48550/arxiv.2411.00278",
-      "publication": "International Conference on Machine Learning"
+      "publication": "International Conference on Machine Learning",
+      "codeRepository": "https://github.com/issaccv/KAN-AD"
     },
     {
       "@type": "ScholarlyArticle",
@@ -320,10 +324,11 @@
         "interactionType": "https://schema.org/CiteAction",
         "userInteractionCount": 64
       },
-      "url": "https://arxiv.org/abs/2304.01506",
-      "sameAs": "https://arxiv.org/abs/2304.01506",
+      "url": "https://doi.org/10.14778/3583140.3583155",
+      "sameAs": "https://doi.org/10.14778/3583140.3583155",
       "identifier": "https://doi.org/10.14778/3583140.3583155",
-      "publication": "Proceedings of the VLDB Endowment"
+      "publication": "Proceedings of the VLDB Endowment",
+      "codeRepository": "https://github.com/xiao-he/OneShotSTL"
     },
     {
       "@type": "ScholarlyArticle",
@@ -362,10 +367,11 @@
         "interactionType": "https://schema.org/CiteAction",
         "userInteractionCount": 428
       },
-      "url": "https://arxiv.org/abs/1602.04844",
-      "sameAs": "https://arxiv.org/abs/1602.04844",
+      "url": "https://doi.org/10.1145/2939672.2939783",
+      "sameAs": "https://doi.org/10.1145/2939672.2939783",
       "identifier": "https://doi.org/10.1145/2939672.2939783",
-      "publication": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)"
+      "publication": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
+      "codeRepository": "https://github.com/jun-zeng/Audit-log-analysis"
     },
     {
       "@type": "ScholarlyArticle",
@@ -383,8 +389,8 @@
         "interactionType": "https://schema.org/CiteAction",
         "userInteractionCount": 127
       },
-      "url": "https://arxiv.org/abs/1911.04464",
-      "sameAs": "https://arxiv.org/abs/1911.04464",
+      "url": "https://doi.org/10.1609/aaai.v34i04.5724",
+      "sameAs": "https://doi.org/10.1609/aaai.v34i04.5724",
       "identifier": "https://doi.org/10.1609/aaai.v34i04.5724",
       "publication": "Proceedings of the AAAI Conference on Artificial Intelligence",
       "codeRepository": "https://github.com/Stream-AD/MIDAS"
@@ -405,8 +411,8 @@
         "interactionType": "https://schema.org/CiteAction",
         "userInteractionCount": 56
       },
-      "url": "https://arxiv.org/abs/2106.04486",
-      "sameAs": "https://arxiv.org/abs/2106.04486",
+      "url": "https://doi.org/10.1145/3580305.3599504",
+      "sameAs": "https://doi.org/10.1145/3580305.3599504",
       "identifier": "https://doi.org/10.1145/3580305.3599504",
       "publication": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
       "codeRepository": "https://github.com/Stream-AD/AnoGraph"
@@ -448,8 +454,8 @@
         "interactionType": "https://schema.org/CiteAction",
         "userInteractionCount": 75
       },
-      "url": "https://arxiv.org/abs/2408.03747",
-      "sameAs": "https://arxiv.org/abs/2408.03747",
+      "url": "https://doi.org/10.1016/j.engappai.2024.109323",
+      "sameAs": "https://doi.org/10.1016/j.engappai.2024.109323",
       "identifier": "https://doi.org/10.1016/j.engappai.2024.109323",
       "publication": "Engineering Applications of Artificial Intelligence"
     },
@@ -521,6 +527,20 @@
     {
       "@type": "SoftwareSourceCode",
       "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-1",
+      "name": "numenta/NAB",
+      "codeRepository": "https://github.com/numenta/NAB",
+      "url": "https://github.com/numenta/NAB",
+      "applicationCategory": "Paper Implementations",
+      "description": "Applies Hierarchical Temporal Memory for real-time streaming anomaly detection and introduces the Numenta Anomaly Benchmark (NAB).",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 2119
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-2",
       "name": "Stream-AD/MIDAS",
       "codeRepository": "https://github.com/Stream-AD/MIDAS",
       "url": "https://github.com/Stream-AD/MIDAS",
@@ -534,7 +554,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-2",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-3",
       "name": "kLabUM/rrcf",
       "codeRepository": "https://github.com/kLabUM/rrcf",
       "url": "https://github.com/kLabUM/rrcf",
@@ -548,7 +568,35 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-3",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-4",
+      "name": "thedatumorg/TSB-UAD",
+      "codeRepository": "https://github.com/thedatumorg/TSB-UAD",
+      "url": "https://github.com/thedatumorg/TSB-UAD",
+      "applicationCategory": "Paper Implementations",
+      "description": "Introduces an end-to-end benchmark suite across 18 univariate time-series datasets to compare streaming and batch anomaly detectors.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 225
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-5",
+      "name": "jun-zeng/Audit-log-analysis",
+      "codeRepository": "https://github.com/jun-zeng/Audit-log-analysis",
+      "url": "https://github.com/jun-zeng/Audit-log-analysis",
+      "applicationCategory": "Paper Implementations",
+      "description": "Detects anomalous subgraphs and sudden structural shifts in streaming heterogeneous graphs with bounded memory.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 154
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-6",
       "name": "Stream-AD/AnoGraph",
       "codeRepository": "https://github.com/Stream-AD/AnoGraph",
       "url": "https://github.com/Stream-AD/AnoGraph",
@@ -562,7 +610,35 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-4",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-7",
+      "name": "xiao-he/OneShotSTL",
+      "codeRepository": "https://github.com/xiao-he/OneShotSTL",
+      "url": "https://github.com/xiao-he/OneShotSTL",
+      "applicationCategory": "Paper Implementations",
+      "description": "Performs constant-time online seasonal-trend decomposition for low-latency streaming time-series anomaly detection and forecasting.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 42
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-8",
+      "name": "issaccv/KAN-AD",
+      "codeRepository": "https://github.com/issaccv/KAN-AD",
+      "url": "https://github.com/issaccv/KAN-AD",
+      "applicationCategory": "Paper Implementations",
+      "description": "Uses lightweight Fourier-basis Kolmogorov-Arnold networks for fast, low-parameter time-series anomaly detection suitable for streaming inference.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 21
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-9",
       "name": "selimfirat/addml",
       "codeRepository": "https://github.com/selimfirat/addml",
       "url": "https://github.com/selimfirat/addml",
@@ -576,7 +652,21 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-5",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-10",
+      "name": "pevnak/LodaAnomaly.jl",
+      "codeRepository": "https://github.com/pevnak/LodaAnomaly.jl",
+      "url": "https://github.com/pevnak/LodaAnomaly.jl",
+      "applicationCategory": "Paper Implementations",
+      "description": "Maintains an ensemble of one-dimensional sparse random projection histograms for fast online anomaly scoring and feature explanations.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 2
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-11",
       "name": "selimfirat/pysad",
       "codeRepository": "https://github.com/selimfirat/pysad",
       "url": "https://github.com/selimfirat/pysad",
@@ -590,7 +680,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-6",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-12",
       "name": "aws/random-cut-forest-by-aws",
       "codeRepository": "https://github.com/aws/random-cut-forest-by-aws",
       "url": "https://github.com/aws/random-cut-forest-by-aws",
@@ -604,7 +694,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-7",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-13",
       "name": "yzhao062/pyod",
       "codeRepository": "https://github.com/yzhao062/pyod",
       "url": "https://github.com/yzhao062/pyod",
@@ -618,7 +708,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-8",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-14",
       "name": "online-ml/river",
       "codeRepository": "https://github.com/online-ml/river",
       "url": "https://github.com/online-ml/river",
@@ -632,7 +722,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-9",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-15",
       "name": "Waikato/moa",
       "codeRepository": "https://github.com/Waikato/moa",
       "url": "https://github.com/Waikato/moa",
@@ -646,7 +736,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-10",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-16",
       "name": "adaptive-machine-learning/CapyMOA",
       "codeRepository": "https://github.com/adaptive-machine-learning/CapyMOA",
       "url": "https://github.com/adaptive-machine-learning/CapyMOA",

@@ -1,5 +1,17 @@
 [
   {
+    "slug": "numenta/NAB",
+    "url": "https://github.com/numenta/NAB",
+    "stars": 2119,
+    "stars_human": "2.1k",
+    "category": "Paper Implementations",
+    "paper_key": "doi:10.1016/j.neucom.2017.04.070",
+    "paper_name": "HTM / NAB",
+    "paper_url": "https://doi.org/10.1016/j.neucom.2017.04.070",
+    "description": "Applies Hierarchical Temporal Memory for real-time streaming anomaly detection and introduces the Numenta Anomaly Benchmark (NAB).",
+    "star_delta": 0
+  },
+  {
     "slug": "Stream-AD/MIDAS",
     "url": "https://github.com/Stream-AD/MIDAS",
     "stars": 779,
@@ -7,8 +19,9 @@
     "category": "Paper Implementations",
     "paper_key": "arxiv:1911.04464",
     "paper_name": "MIDAS",
-    "paper_url": "https://arxiv.org/abs/1911.04464",
-    "description": "Official implementation of MIDAS for real-time microcluster anomaly detection on dynamic edge streams."
+    "paper_url": "https://doi.org/10.1609/aaai.v34i04.5724",
+    "description": "Official implementation of MIDAS for real-time microcluster anomaly detection on dynamic edge streams.",
+    "star_delta": 0
   },
   {
     "slug": "kLabUM/rrcf",
@@ -19,7 +32,32 @@
     "paper_key": "doi:10.21105/joss.01336",
     "paper_name": "RRCF",
     "paper_url": "https://doi.org/10.21105/joss.01336",
-    "description": "Python implementation of the Robust Random Cut Forest algorithm for streaming anomaly detection."
+    "description": "Python implementation of the Robust Random Cut Forest algorithm for streaming anomaly detection.",
+    "star_delta": 0
+  },
+  {
+    "slug": "thedatumorg/TSB-UAD",
+    "url": "https://github.com/thedatumorg/TSB-UAD",
+    "stars": 225,
+    "stars_human": "225",
+    "category": "Paper Implementations",
+    "paper_key": "doi:10.14778/3529337.3529354",
+    "paper_name": "TSB-UAD",
+    "paper_url": "https://doi.org/10.14778/3529337.3529354",
+    "description": "Introduces an end-to-end benchmark suite across 18 univariate time-series datasets to compare streaming and batch anomaly detectors.",
+    "star_delta": 0
+  },
+  {
+    "slug": "jun-zeng/Audit-log-analysis",
+    "url": "https://github.com/jun-zeng/Audit-log-analysis",
+    "stars": 154,
+    "stars_human": "154",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:1602.04844",
+    "paper_name": "SpotLight",
+    "paper_url": "https://doi.org/10.1145/2939672.2939783",
+    "description": "Detects anomalous subgraphs and sudden structural shifts in streaming heterogeneous graphs with bounded memory.",
+    "star_delta": 0
   },
   {
     "slug": "Stream-AD/AnoGraph",
@@ -29,8 +67,33 @@
     "category": "Paper Implementations",
     "paper_key": "arxiv:2106.04486",
     "paper_name": "AnoEdge",
-    "paper_url": "https://arxiv.org/abs/2106.04486",
-    "description": "Extends count-min sketches to higher-order graph matrices for constant-time edge and subgraph anomaly detection on edge streams."
+    "paper_url": "https://doi.org/10.1145/3580305.3599504",
+    "description": "Extends count-min sketches to higher-order graph matrices for constant-time edge and subgraph anomaly detection on edge streams.",
+    "star_delta": 0
+  },
+  {
+    "slug": "xiao-he/OneShotSTL",
+    "url": "https://github.com/xiao-he/OneShotSTL",
+    "stars": 42,
+    "stars_human": "42",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2304.01506",
+    "paper_name": "OneShotSTL",
+    "paper_url": "https://doi.org/10.14778/3583140.3583155",
+    "description": "Performs constant-time online seasonal-trend decomposition for low-latency streaming time-series anomaly detection and forecasting.",
+    "star_delta": 0
+  },
+  {
+    "slug": "issaccv/KAN-AD",
+    "url": "https://github.com/issaccv/KAN-AD",
+    "stars": 21,
+    "stars_human": "21",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2411.00278",
+    "paper_name": "KAN-AD",
+    "paper_url": "https://arxiv.org/abs/2411.00278",
+    "description": "Uses lightweight Fourier-basis Kolmogorov-Arnold networks for fast, low-parameter time-series anomaly detection suitable for streaming inference.",
+    "star_delta": 0
   },
   {
     "slug": "selimfirat/addml",
@@ -41,7 +104,20 @@
     "paper_key": "arxiv:2005.05865",
     "paper_name": "ADDML",
     "paper_url": "https://arxiv.org/abs/2005.05865",
-    "description": "Official code for Unsupervised Anomaly Detection via Deep Metric Learning with End-to-End Optimization."
+    "description": "Official code for Unsupervised Anomaly Detection via Deep Metric Learning with End-to-End Optimization.",
+    "star_delta": 0
+  },
+  {
+    "slug": "pevnak/LodaAnomaly.jl",
+    "url": "https://github.com/pevnak/LodaAnomaly.jl",
+    "stars": 2,
+    "stars_human": "2",
+    "category": "Paper Implementations",
+    "paper_key": "doi:10.1007/s10994-015-5521-0",
+    "paper_name": "LODA",
+    "paper_url": "https://doi.org/10.1007/s10994-015-5521-0",
+    "description": "Maintains an ensemble of one-dimensional sparse random projection histograms for fast online anomaly scoring and feature explanations.",
+    "star_delta": 0
   },
   {
     "slug": "selimfirat/pysad",
@@ -52,7 +128,8 @@
     "paper_key": "arxiv:2009.02572",
     "paper_name": "PySAD",
     "paper_url": "https://arxiv.org/abs/2009.02572",
-    "description": "Python framework for streaming anomaly detection with 50+ online detectors, transformers, and prequential evaluators."
+    "description": "Python framework for streaming anomaly detection with 50+ online detectors, transformers, and prequential evaluators.",
+    "star_delta": 0
   },
   {
     "slug": "aws/random-cut-forest-by-aws",
@@ -63,7 +140,8 @@
     "paper_key": null,
     "paper_name": "",
     "paper_url": "",
-    "description": "AWS Random Cut Forest library for sketching streaming data, anomaly scoring, and density estimation."
+    "description": "AWS Random Cut Forest library for sketching streaming data, anomaly scoring, and density estimation.",
+    "star_delta": 0
   },
   {
     "slug": "yzhao062/pyod",
@@ -74,7 +152,8 @@
     "paper_key": null,
     "paper_name": "",
     "paper_url": "",
-    "description": "Python outlier detection library frequently wrapped for windowed and hybrid streaming baselines."
+    "description": "Python outlier detection library frequently wrapped for windowed and hybrid streaming baselines.",
+    "star_delta": 0
   },
   {
     "slug": "online-ml/river",
@@ -85,7 +164,8 @@
     "paper_key": null,
     "paper_name": "",
     "paper_url": "",
-    "description": "Python library for online machine learning including Half-Space Trees and drift detectors."
+    "description": "Python library for online machine learning including Half-Space Trees and drift detectors.",
+    "star_delta": 0
   },
   {
     "slug": "Waikato/moa",
@@ -96,7 +176,8 @@
     "paper_key": null,
     "paper_name": "",
     "paper_url": "",
-    "description": "Open-source framework for data stream mining, drift detection, and streaming outlier evaluation."
+    "description": "Open-source framework for data stream mining, drift detection, and streaming outlier evaluation.",
+    "star_delta": 0
   },
   {
     "slug": "adaptive-machine-learning/CapyMOA",
@@ -107,6 +188,7 @@
     "paper_key": null,
     "paper_name": "",
     "paper_url": "",
-    "description": "Python interface to MOA and native streaming ML and anomaly detection algorithms."
+    "description": "Python interface to MOA and native streaming ML and anomaly detection algorithms.",
+    "star_delta": 0
   }
 ]

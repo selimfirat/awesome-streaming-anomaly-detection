@@ -14,11 +14,12 @@
     "doi": "10.1007/s10994-015-5521-0",
     "url": "https://doi.org/10.1007/s10994-015-5521-0",
     "pdf_url": "",
-    "code_url": "",
+    "code_url": "https://github.com/pevnak/LodaAnomaly.jl",
     "category": "Tree, Sketch & Ensemble Streaming Detectors",
     "summary": "Maintains an ensemble of one-dimensional sparse random projection histograms for fast online anomaly scoring and feature explanations.",
     "date_added": "2026-12-14",
-    "is_core_seed": true
+    "is_core_seed": true,
+    "citation_delta": 0
   },
   {
     "key": "doi:10.1145/3219819.3220107",
@@ -41,7 +42,8 @@
     "category": "Tree, Sketch & Ensemble Streaming Detectors",
     "summary": "Combines density-estimating half-space chains with streamhash projections to score outliers in high-dimensional, feature-evolving streams.",
     "date_added": "2026-12-14",
-    "is_core_seed": true
+    "is_core_seed": true,
+    "citation_delta": 0
   },
   {
     "key": "doi:10.21105/joss.01336",
@@ -64,7 +66,8 @@
     "category": "Tree, Sketch & Ensemble Streaming Detectors",
     "summary": "Provides a Python implementation of Robust Random Cut Trees supporting dynamic point insertion, deletion, and collusive displacement scoring.",
     "date_added": "2026-12-14",
-    "is_core_seed": true
+    "is_core_seed": true,
+    "citation_delta": 0
   },
   {
     "key": "doi:10.1109/siu49456.2020.9302327",
@@ -86,7 +89,8 @@
     "category": "Tree, Sketch & Ensemble Streaming Detectors",
     "summary": "Combines heterogeneous online anomaly detectors through a sequential ensemble to stabilize detection under stream noise.",
     "date_added": "2026-12-14",
-    "is_core_seed": true
+    "is_core_seed": true,
+    "citation_delta": 0
   },
   {
     "key": "doi:10.1016/j.neucom.2017.04.070",
@@ -106,11 +110,12 @@
     "doi": "10.1016/j.neucom.2017.04.070",
     "url": "https://doi.org/10.1016/j.neucom.2017.04.070",
     "pdf_url": "",
-    "code_url": "",
+    "code_url": "https://github.com/numenta/NAB",
     "category": "Time-Series & Subsequence Stream Detectors",
     "summary": "Applies Hierarchical Temporal Memory for real-time streaming anomaly detection and introduces the Numenta Anomaly Benchmark (NAB).",
     "date_added": "2026-12-14",
-    "is_core_seed": true
+    "is_core_seed": true,
+    "citation_delta": 0
   },
   {
     "key": "doi:10.52202/079017-3437",
@@ -123,7 +128,7 @@
     "year": 2024,
     "citations": 281,
     "citations_per_year": 93.7,
-    "venue": "neural information processing systems",
+    "venue": "Advances in Neural Information Processing Systems",
     "arxiv_id": null,
     "doi": "10.52202/079017-3437",
     "url": "https://doi.org/10.52202/079017-3437",
@@ -132,7 +137,8 @@
     "category": "Time-Series & Subsequence Stream Detectors",
     "summary": "Audits evaluation flaws in prior time-series anomaly benchmarks and proposes TSB-AD for reliable univariate and multivariate scoring.",
     "date_added": "2026-12-14",
-    "is_core_seed": true
+    "is_core_seed": true,
+    "citation_delta": 0
   },
   {
     "key": "doi:10.14778/3529337.3529354",
@@ -154,11 +160,12 @@
     "doi": "10.14778/3529337.3529354",
     "url": "https://doi.org/10.14778/3529337.3529354",
     "pdf_url": "",
-    "code_url": "",
+    "code_url": "https://github.com/thedatumorg/TSB-UAD",
     "category": "Time-Series & Subsequence Stream Detectors",
     "summary": "Introduces an end-to-end benchmark suite across 18 univariate time-series datasets to compare streaming and batch anomaly detectors.",
     "date_added": "2026-12-14",
-    "is_core_seed": true
+    "is_core_seed": true,
+    "citation_delta": 0
   },
   {
     "key": "doi:10.14778/3467861.3467863",
@@ -182,7 +189,8 @@
     "category": "Time-Series & Subsequence Stream Detectors",
     "summary": "Detects anomalous subsequences in non-stationary time-series streams by incrementally clustering normal shape patterns.",
     "date_added": "2026-12-14",
-    "is_core_seed": true
+    "is_core_seed": true,
+    "citation_delta": 0
   },
   {
     "key": "doi:10.1145/3711896.3736565",
@@ -206,7 +214,8 @@
     "category": "Time-Series & Subsequence Stream Detectors",
     "summary": "Reviews online and batch time-series anomaly detection algorithms, benchmark suites, and range-based evaluation measures.",
     "date_added": "2026-12-14",
-    "is_core_seed": false
+    "is_core_seed": false,
+    "citation_delta": 0
   },
   {
     "key": "arxiv:2411.00278",
@@ -231,11 +240,12 @@
     "doi": "10.48550/arxiv.2411.00278",
     "url": "https://arxiv.org/abs/2411.00278",
     "pdf_url": "https://arxiv.org/pdf/2411.00278",
-    "code_url": "",
+    "code_url": "https://github.com/issaccv/KAN-AD",
     "category": "Time-Series & Subsequence Stream Detectors",
     "summary": "Uses lightweight Fourier-basis Kolmogorov-Arnold networks for fast, low-parameter time-series anomaly detection suitable for streaming inference.",
     "date_added": "2026-12-14",
-    "is_core_seed": false
+    "is_core_seed": false,
+    "citation_delta": 0
   },
   {
     "key": "arxiv:2304.01506",
@@ -254,13 +264,14 @@
     "venue": "Proceedings of the VLDB Endowment",
     "arxiv_id": "2304.01506",
     "doi": "10.14778/3583140.3583155",
-    "url": "https://arxiv.org/abs/2304.01506",
+    "url": "https://doi.org/10.14778/3583140.3583155",
     "pdf_url": "https://arxiv.org/pdf/2304.01506",
-    "code_url": "",
+    "code_url": "https://github.com/xiao-he/OneShotSTL",
     "category": "Time-Series & Subsequence Stream Detectors",
     "summary": "Performs constant-time online seasonal-trend decomposition for low-latency streaming time-series anomaly detection and forecasting.",
     "date_added": "2026-12-14",
-    "is_core_seed": true
+    "is_core_seed": true,
+    "citation_delta": 0
   },
   {
     "key": "doi:10.1007/s10618-022-00911-7",
@@ -285,7 +296,8 @@
     "category": "Time-Series & Subsequence Stream Detectors",
     "summary": "Computes exact left-only discord scores in effectively O(1) amortized time per point for high-throughput time-series streams.",
     "date_added": "2026-12-14",
-    "is_core_seed": true
+    "is_core_seed": true,
+    "citation_delta": 0
   },
   {
     "key": "arxiv:1602.04844",
@@ -302,13 +314,14 @@
     "venue": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
     "arxiv_id": "1602.04844",
     "doi": "10.1145/2939672.2939783",
-    "url": "https://arxiv.org/abs/1602.04844",
+    "url": "https://doi.org/10.1145/2939672.2939783",
     "pdf_url": "https://arxiv.org/pdf/1602.04844",
-    "code_url": "",
+    "code_url": "https://github.com/jun-zeng/Audit-log-analysis",
     "category": "Graph & Edge-Stream Anomaly Detection",
     "summary": "Detects anomalous subgraphs and sudden structural shifts in streaming heterogeneous graphs with bounded memory.",
     "date_added": "2026-12-14",
-    "is_core_seed": true
+    "is_core_seed": true,
+    "citation_delta": 0
   },
   {
     "key": "arxiv:1911.04464",
@@ -327,13 +340,14 @@
     "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
     "arxiv_id": "1911.04464",
     "doi": "10.1609/aaai.v34i04.5724",
-    "url": "https://arxiv.org/abs/1911.04464",
+    "url": "https://doi.org/10.1609/aaai.v34i04.5724",
     "pdf_url": "https://arxiv.org/pdf/1911.04464",
     "code_url": "https://github.com/Stream-AD/MIDAS",
     "category": "Graph & Edge-Stream Anomaly Detection",
     "summary": "Uses count-min sketches and chi-squared hypothesis testing to detect microcluster anomalies in dynamic edge streams in constant memory.",
     "date_added": "2026-12-14",
-    "is_core_seed": true
+    "is_core_seed": true,
+    "citation_delta": 0
   },
   {
     "key": "arxiv:2106.04486",
@@ -353,13 +367,14 @@
     "venue": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
     "arxiv_id": "2106.04486",
     "doi": "10.1145/3580305.3599504",
-    "url": "https://arxiv.org/abs/2106.04486",
+    "url": "https://doi.org/10.1145/3580305.3599504",
     "pdf_url": "https://arxiv.org/pdf/2106.04486",
     "code_url": "https://github.com/Stream-AD/AnoGraph",
     "category": "Graph & Edge-Stream Anomaly Detection",
     "summary": "Extends count-min sketches to higher-order graph matrices for constant-time edge and subgraph anomaly detection on edge streams.",
     "date_added": "2026-12-14",
-    "is_core_seed": true
+    "is_core_seed": true,
+    "citation_delta": 0
   },
   {
     "key": "doi:10.1145/3097983.3098144",
@@ -383,7 +398,8 @@
     "category": "Deep Metric, EVT & Framework Foundations",
     "summary": "Uses Peaks-Over-Threshold Extreme Value Theory to set automatic, distribution-free anomaly thresholds on drifting univariate streams.",
     "date_added": "2026-12-14",
-    "is_core_seed": true
+    "is_core_seed": true,
+    "citation_delta": 0
   },
   {
     "key": "arxiv:2408.03747",
@@ -402,13 +418,14 @@
     "venue": "Engineering Applications of Artificial Intelligence",
     "arxiv_id": "2408.03747",
     "doi": "10.1016/j.engappai.2024.109323",
-    "url": "https://arxiv.org/abs/2408.03747",
+    "url": "https://doi.org/10.1016/j.engappai.2024.109323",
     "pdf_url": "https://arxiv.org/pdf/2408.03747",
     "code_url": "",
     "category": "Deep Metric, EVT & Framework Foundations",
     "summary": "Surveys online model-based anomaly detection algorithms for multivariate data streams, organizing methods by drift handling and update strategy.",
     "date_added": "2026-12-14",
-    "is_core_seed": true
+    "is_core_seed": true,
+    "citation_delta": 0
   },
   {
     "key": "arxiv:2009.02572",
@@ -430,7 +447,8 @@
     "category": "Deep Metric, EVT & Framework Foundations",
     "summary": "Open-source Python framework providing 50+ online anomaly detectors, streaming transformers, and prequential evaluators.",
     "date_added": "2026-12-14",
-    "is_core_seed": true
+    "is_core_seed": true,
+    "citation_delta": 0
   },
   {
     "key": "doi:10.1016/j.eswa.2024.123439",
@@ -454,7 +472,8 @@
     "category": "Deep Metric, EVT & Framework Foundations",
     "summary": "Combines split active learning with autoencoder reconstruction scores to adapt unsupervised anomaly detection on evolving network streams.",
     "date_added": "2026-12-14",
-    "is_core_seed": true
+    "is_core_seed": true,
+    "citation_delta": 0
   },
   {
     "key": "arxiv:2005.05865",
@@ -476,6 +495,7 @@
     "category": "Deep Metric, EVT & Framework Foundations",
     "summary": "Trains an end-to-end deep metric learning encoder to separate normal samples from anomalies without label supervision.",
     "date_added": "2026-12-14",
-    "is_core_seed": true
+    "is_core_seed": true,
+    "citation_delta": 0
   }
 ]
