@@ -1,6 +1,6 @@
 # Awesome Streaming Anomaly Detection
 
-> Curated research papers, benchmarks, and open-source repositories on streaming and online anomaly detection. Maintained at https://github.com/selimfirat/awesome-streaming-anomaly-detection (20 papers, 16 open-source repositories; updated 2026-12-14).
+> Curated research papers, benchmarks, and open-source repositories on streaming and online anomaly detection. Maintained at https://github.com/selimfirat/awesome-streaming-anomaly-detection (20 papers, 15 open-source repositories; updated 2026-12-14).
 
 ## Machine-Readable Endpoints
 
@@ -27,20 +27,20 @@ Inclusion criteria:
 
 ## Highest-Cited Papers
 
-- [Unsupervised real-time anomaly detection for streaming data](https://doi.org/10.1016/j.neucom.2017.04.070) (2017, Neurocomputing, 1286 citations): Applies Hierarchical Temporal Memory for real-time streaming anomaly detection and introduces the Numenta Anomaly Benchmark (NAB).
+- [Unsupervised real-time anomaly detection for streaming data](https://doi.org/10.1016/j.neucom.2017.04.070) (2017, Neurocomputing, 1288 citations): Applies Hierarchical Temporal Memory for real-time streaming anomaly detection and introduces the Numenta Anomaly Benchmark (NAB).
 - [Anomaly Detection in Streams with Extreme Value Theory](https://doi.org/10.1145/3097983.3098144) (2017, ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD), 830 citations): Uses Peaks-Over-Threshold Extreme Value Theory to set automatic, distribution-free anomaly thresholds on drifting univariate streams.
 - [Loda: Lightweight on-line detector of anomalies](https://doi.org/10.1007/s10994-015-5521-0) (2015, Machine Learning, 538 citations): Maintains an ensemble of one-dimensional sparse random projection histograms for fast online anomaly scoring and feature explanations.
 - [Fast Memory-efficient Anomaly Detection in Streaming Heterogeneous Graphs](https://doi.org/10.1145/2939672.2939783) (2016, ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD), 428 citations): Detects anomalous subgraphs and sudden structural shifts in streaming heterogeneous graphs with bounded memory.
-- [The Elephant in the Room: Towards A Reliable Time-Series Anomaly Detection Benchmark](https://doi.org/10.52202/079017-3437) (2024, Advances in Neural Information Processing Systems, 281 citations): Audits evaluation flaws in prior time-series anomaly benchmarks and proposes TSB-AD for reliable univariate and multivariate scoring.
+- [The Elephant in the Room: Towards A Reliable Time-Series Anomaly Detection Benchmark](https://doi.org/10.52202/079017-3437) (2024, Advances in Neural Information Processing Systems, 283 citations): Audits evaluation flaws in prior time-series anomaly benchmarks and proposes TSB-AD for reliable univariate and multivariate scoring.
 - [TSB-UAD: an end-to-end benchmark suite for univariate time-series anomaly detection](https://doi.org/10.14778/3529337.3529354) (2022, Proceedings of the VLDB Endowment, 277 citations): Introduces an end-to-end benchmark suite across 18 univariate time-series datasets to compare streaming and batch anomaly detectors.
 - [SAND: streaming subsequence anomaly detection](https://doi.org/10.14778/3467861.3467863) (2021, Proceedings of the VLDB Endowment, 176 citations): Detects anomalous subsequences in non-stationary time-series streams by incrementally clustering normal shape patterns.
-- [xStream: Outlier Detection in Feature-Evolving Data Streams](https://doi.org/10.1145/3219819.3220107) (2018, ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD), 145 citations): Combines density-estimating half-space chains with streamhash projections to score outliers in high-dimensional, feature-evolving streams.
+- [xStream: Outlier Detection in Feature-Evolving Data Streams](https://doi.org/10.1145/3219819.3220107) (2018, ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD), 146 citations): Combines density-estimating half-space chains with streamhash projections to score outliers in high-dimensional, feature-evolving streams.
 - [Midas: Microcluster-Based Detector of Anomalies in Edge Streams](https://doi.org/10.1609/aaai.v34i04.5724) (2020, Proceedings of the AAAI Conference on Artificial Intelligence, 127 citations): Uses count-min sketches and chi-squared hypothesis testing to detect microcluster anomalies in dynamic edge streams in constant memory.
 - [Online model-based anomaly detection in multivariate time series: Taxonomy, survey, research challenges and future directions](https://doi.org/10.1016/j.engappai.2024.109323) (2024, Engineering Applications of Artificial Intelligence, 75 citations): Surveys online model-based anomaly detection algorithms for multivariate data streams, organizing methods by drift handling and update strategy.
 
 ## Top Open-Source Repositories
 
-- [yzhao062/pyod](https://github.com/yzhao062/pyod) (10124 stars, General Stream Mining & AD Libraries): Python outlier detection library frequently wrapped for windowed and hybrid streaming baselines.
+- [yzhao062/pyod](https://github.com/yzhao062/pyod) (10125 stars, General Stream Mining & AD Libraries): Python outlier detection library frequently wrapped for windowed and hybrid streaming baselines.
 - [online-ml/river](https://github.com/online-ml/river) (6150 stars, General Stream Mining & AD Libraries): Python library for online machine learning including Half-Space Trees and drift detectors.
 - [numenta/NAB](https://github.com/numenta/NAB) (2119 stars, Paper Implementations): Applies Hierarchical Temporal Memory for real-time streaming anomaly detection and introduces the Numenta Anomaly Benchmark (NAB).
 - [Stream-AD/MIDAS](https://github.com/Stream-AD/MIDAS) (779 stars, Paper Implementations): Official implementation of MIDAS for real-time microcluster anomaly detection on dynamic edge streams.

@@ -5,7 +5,7 @@
   <link href="https://raw.githubusercontent.com/selimfirat/awesome-streaming-anomaly-detection/main/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://github.com/selimfirat/awesome-streaming-anomaly-detection" rel="alternate" type="text/html"/>
   <id>https://github.com/selimfirat/awesome-streaming-anomaly-detection/feed.xml</id>
-  <updated>2026-12-14T06:32:30Z</updated>
+  <updated>2026-12-14T13:01:39Z</updated>
   <entry>
     <title>Advances in Time-Series Anomaly Detection: Algorithms, Benchmarks, and Evaluation Measures</title>
     <link href="https://doi.org/10.1145/3711896.3736565" rel="alternate"/>
@@ -30,7 +30,7 @@
     <id>https://github.com/selimfirat/awesome-streaming-anomaly-detection#doi:10.52202/079017-3437</id>
     <updated>2026-12-14T00:00:00Z</updated>
     <category term="Time-Series &amp; Subsequence Stream Detectors"/>
-    <summary>Audits evaluation flaws in prior time-series anomaly benchmarks and proposes TSB-AD for reliable univariate and multivariate scoring. Venue: Advances in Neural Information Processing Systems (2024) | Citations: 281</summary>
+    <summary>Audits evaluation flaws in prior time-series anomaly benchmarks and proposes TSB-AD for reliable univariate and multivariate scoring. Venue: Advances in Neural Information Processing Systems (2024) | Citations: 283</summary>
     <author><name>Qinghua Liu, John Paparrizos</name></author>
   </entry>
   <entry>
@@ -147,7 +147,7 @@
     <id>https://github.com/selimfirat/awesome-streaming-anomaly-detection#doi:10.1145/3219819.3220107</id>
     <updated>2026-12-14T00:00:00Z</updated>
     <category term="Tree, Sketch &amp; Ensemble Streaming Detectors"/>
-    <summary>Combines density-estimating half-space chains with streamhash projections to score outliers in high-dimensional, feature-evolving streams. Venue: ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD) (2018) | Citations: 145</summary>
+    <summary>Combines density-estimating half-space chains with streamhash projections to score outliers in high-dimensional, feature-evolving streams. Venue: ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD) (2018) | Citations: 146</summary>
     <author><name>Emaad Manzoor, Hemank Lamba, Leman Akoglu</name></author>
   </entry>
   <entry>
@@ -156,7 +156,7 @@
     <id>https://github.com/selimfirat/awesome-streaming-anomaly-detection#doi:10.1016/j.neucom.2017.04.070</id>
     <updated>2026-12-14T00:00:00Z</updated>
     <category term="Time-Series &amp; Subsequence Stream Detectors"/>
-    <summary>Applies Hierarchical Temporal Memory for real-time streaming anomaly detection and introduces the Numenta Anomaly Benchmark (NAB). Venue: Neurocomputing (2017) | Citations: 1286 | Code: https://github.com/numenta/NAB</summary>
+    <summary>Applies Hierarchical Temporal Memory for real-time streaming anomaly detection and introduces the Numenta Anomaly Benchmark (NAB). Venue: Neurocomputing (2017) | Citations: 1288 | Code: https://github.com/numenta/NAB</summary>
     <author><name>Subutai Ahmad, Alexander Lavin, Scott Purdy, Zuha Agha</name></author>
   </entry>
   <entry>
@@ -174,7 +174,7 @@
     <id>https://github.com/selimfirat/awesome-streaming-anomaly-detection#arxiv:1602.04844</id>
     <updated>2026-12-14T00:00:00Z</updated>
     <category term="Graph &amp; Edge-Stream Anomaly Detection"/>
-    <summary>Detects anomalous subgraphs and sudden structural shifts in streaming heterogeneous graphs with bounded memory. Venue: ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD) (2016) | Citations: 428 | Code: https://github.com/jun-zeng/Audit-log-analysis</summary>
+    <summary>Detects anomalous subgraphs and sudden structural shifts in streaming heterogeneous graphs with bounded memory. Venue: ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD) (2016) | Citations: 428</summary>
     <author><name>Emaad Manzoor, Sadegh M. Milajerdi, Leman Akoglu</name></author>
   </entry>
   <entry>

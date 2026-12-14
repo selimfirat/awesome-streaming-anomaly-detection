@@ -48,18 +48,6 @@
     "star_delta": 0
   },
   {
-    "slug": "jun-zeng/Audit-log-analysis",
-    "url": "https://github.com/jun-zeng/Audit-log-analysis",
-    "stars": 154,
-    "stars_human": "154",
-    "category": "Paper Implementations",
-    "paper_key": "arxiv:1602.04844",
-    "paper_name": "SpotLight",
-    "paper_url": "https://doi.org/10.1145/2939672.2939783",
-    "description": "Detects anomalous subgraphs and sudden structural shifts in streaming heterogeneous graphs with bounded memory.",
-    "star_delta": 0
-  },
-  {
     "slug": "Stream-AD/AnoGraph",
     "url": "https://github.com/Stream-AD/AnoGraph",
     "stars": 86,
@@ -146,7 +134,7 @@
   {
     "slug": "yzhao062/pyod",
     "url": "https://github.com/yzhao062/pyod",
-    "stars": 10124,
+    "stars": 10125,
     "stars_human": "10.1k",
     "category": "General Stream Mining & AD Libraries",
     "paper_key": null,
