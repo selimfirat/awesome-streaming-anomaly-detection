@@ -136,7 +136,7 @@ Curated research papers, benchmarks, and open-source repositories on streaming a
 
 ## Related Lists
 
-- Awesome Streaming Time-Series Foundation Models | URL: https://github.com/selimfirat/awesome-streaming-tfms | Curated papers, benchmarks, and repositories on online adaptation, test-time training, and streaming inference for time-series foundation models.
+- Awesome Streaming TFMs | URL: https://github.com/selimfirat/awesome-streaming-tfms | Papers, benchmarks, and repositories on Tabular Foundation Models (TFMs) for data streams, concept drift, and temporal shift.
 
 ## Frequently Asked Questions
 
