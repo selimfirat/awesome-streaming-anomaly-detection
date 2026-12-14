@@ -22,6 +22,17 @@
     "description": "Python implementation of the Robust Random Cut Forest algorithm for streaming anomaly detection."
   },
   {
+    "slug": "Stream-AD/AnoGraph",
+    "url": "https://github.com/Stream-AD/AnoGraph",
+    "stars": 86,
+    "stars_human": "86",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2106.04486",
+    "paper_name": "AnoEdge",
+    "paper_url": "https://arxiv.org/abs/2106.04486",
+    "description": "Extends count-min sketches to higher-order graph matrices for constant-time edge and subgraph anomaly detection on edge streams."
+  },
+  {
     "slug": "selimfirat/addml",
     "url": "https://github.com/selimfirat/addml",
     "stars": 12,

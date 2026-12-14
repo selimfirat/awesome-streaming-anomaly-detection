@@ -2,7 +2,7 @@
 
 Repository: https://github.com/selimfirat/awesome-streaming-anomaly-detection
 Last Updated: 2026-12-14
-Counts: 18 papers, 9 open-source repositories
+Counts: 18 papers, 10 open-source repositories
 Topics: streaming-anomaly-detection, online-anomaly-detection, anomaly-detection, outlier-detection, data-streams, concept-drift, time-series, pysad, awesome-list, machine-learning, research-papers, llms-txt, benchmarks
 
 Curated research papers, benchmarks, and open-source repositories on streaming and online anomaly detection.
@@ -82,6 +82,7 @@ Curated research papers, benchmarks, and open-source repositories on streaming a
 - Year: 2023 | Venue: ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD) | Citations: 56 | arXiv: 2106.04486 | DOI: 10.1145/3580305.3599504 | Added: 2026-12-14
 - Paper URL: https://arxiv.org/abs/2106.04486
 - PDF URL: https://arxiv.org/pdf/2106.04486
+- Code URL: https://github.com/Stream-AD/AnoGraph
 - Summary: Extends count-min sketches to higher-order graph matrices for constant-time edge and subgraph anomaly detection on edge streams.
 
 ## Deep Metric, EVT & Framework Foundations
@@ -126,6 +127,7 @@ Curated research papers, benchmarks, and open-source repositories on streaming a
 - selimfirat/pysad (selimfirat/pysad) | Stars: 327 | Category: Streaming Anomaly Detection Frameworks | URL: https://github.com/selimfirat/pysad | Python framework for streaming anomaly detection with 50+ online detectors, transformers, and prequential evaluators.
 - aws/random-cut-forest-by-aws (aws/random-cut-forest-by-aws) | Stars: 244 | Category: Streaming Anomaly Detection Frameworks | URL: https://github.com/aws/random-cut-forest-by-aws | AWS Random Cut Forest library for sketching streaming data, anomaly scoring, and density estimation.
 - adaptive-machine-learning/CapyMOA (adaptive-machine-learning/CapyMOA) | Stars: 154 | Category: General Stream Mining & AD Libraries | URL: https://github.com/adaptive-machine-learning/CapyMOA | Python interface to MOA and native streaming ML and anomaly detection algorithms.
+- Stream-AD/AnoGraph (Stream-AD/AnoGraph) | Stars: 86 | Category: Paper Implementations | URL: https://github.com/Stream-AD/AnoGraph | Extends count-min sketches to higher-order graph matrices for constant-time edge and subgraph anomaly detection on edge streams.
 - selimfirat/addml (selimfirat/addml) | Stars: 12 | Category: Paper Implementations | URL: https://github.com/selimfirat/addml | Official code for Unsupervised Anomaly Detection via Deep Metric Learning with End-to-End Optimization.
 
 ## Datasets & Benchmarks
