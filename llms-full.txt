@@ -2,7 +2,7 @@
 
 Repository: https://github.com/selimfirat/awesome-streaming-anomaly-detection
 Last Updated: 2026-12-14
-Counts: 12 papers, 9 open-source repositories
+Counts: 18 papers, 9 open-source repositories
 Topics: streaming-anomaly-detection, online-anomaly-detection, anomaly-detection, outlier-detection, data-streams, concept-drift, time-series, pysad, awesome-list, machine-learning, research-papers, llms-txt, benchmarks
 
 Curated research papers, benchmarks, and open-source repositories on streaming and online anomaly detection.
@@ -10,74 +10,107 @@ Curated research papers, benchmarks, and open-source repositories on streaming a
 ## Tree, Sketch & Ensemble Streaming Detectors
 
 ### Loda: Lightweight on-line detector of anomalies
-- Year: 2015 | Venue: Machine Learning | Citations: 538 | DOI: 10.1007/s10994-015-5521-0
+- Year: 2015 | Venue: Machine Learning | Citations: 538 | DOI: 10.1007/s10994-015-5521-0 | Added: 2026-12-14
 - Paper URL: https://doi.org/10.1007/s10994-015-5521-0
 - Summary: Maintains an ensemble of one-dimensional sparse random projection histograms for fast online anomaly scoring and feature explanations.
 
 ### xStream: Outlier Detection in Feature-Evolving Data Streams
-- Year: 2018 | Venue: ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD) | Citations: 145 | DOI: 10.1145/3219819.3220107
+- Year: 2018 | Venue: ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD) | Citations: 145 | DOI: 10.1145/3219819.3220107 | Added: 2026-12-14
 - Paper URL: https://doi.org/10.1145/3219819.3220107
 - Summary: Combines density-estimating half-space chains with streamhash projections to score outliers in high-dimensional, feature-evolving streams.
 
 ### rrcf: Implementation of the Robust Random Cut Forest algorithm for anomaly detection on streams
-- Year: 2019 | Venue: The Journal of Open Source Software | Citations: 38 | DOI: 10.21105/joss.01336
+- Year: 2019 | Venue: The Journal of Open Source Software | Citations: 38 | DOI: 10.21105/joss.01336 | Added: 2026-12-14
 - Paper URL: https://doi.org/10.21105/joss.01336
 - Code URL: https://github.com/kLabUM/rrcf
 - Summary: Provides a Python implementation of Robust Random Cut Trees supporting dynamic point insertion, deletion, and collusive displacement scoring.
 
 ### Robust Anomaly Detection via Sequential Ensemble Learning
-- Year: 2020 | Venue: Signal Processing and Communications Applications Conference (SIU) | Citations: 1 | DOI: 10.1109/siu49456.2020.9302327
+- Year: 2020 | Venue: Signal Processing and Communications Applications Conference (SIU) | Citations: 1 | DOI: 10.1109/siu49456.2020.9302327 | Added: 2026-12-14
 - Paper URL: https://doi.org/10.1109/siu49456.2020.9302327
 - Summary: Combines heterogeneous online anomaly detectors through a sequential ensemble to stabilize detection under stream noise.
 
 ## Time-Series & Subsequence Stream Detectors
 
 ### Unsupervised real-time anomaly detection for streaming data
-- Year: 2017 | Venue: Neurocomputing | Citations: 1286 | DOI: 10.1016/j.neucom.2017.04.070
+- Year: 2017 | Venue: Neurocomputing | Citations: 1286 | DOI: 10.1016/j.neucom.2017.04.070 | Added: 2026-12-14
 - Paper URL: https://doi.org/10.1016/j.neucom.2017.04.070
 - Summary: Applies Hierarchical Temporal Memory for real-time streaming anomaly detection and introduces the Numenta Anomaly Benchmark (NAB).
 
+### The Elephant in the Room: Towards A Reliable Time-Series Anomaly Detection Benchmark
+- Year: 2024 | Venue: neural information processing systems | Citations: 281 | DOI: 10.52202/079017-3437 | Added: 2026-12-14
+- Paper URL: https://doi.org/10.52202/079017-3437
+- Summary: Audits evaluation flaws in prior time-series anomaly benchmarks and proposes TSB-AD for reliable univariate and multivariate scoring.
+
+### TSB-UAD: an end-to-end benchmark suite for univariate time-series anomaly detection
+- Year: 2022 | Venue: Proceedings of the VLDB Endowment | Citations: 277 | DOI: 10.14778/3529337.3529354 | Added: 2026-12-14
+- Paper URL: https://doi.org/10.14778/3529337.3529354
+- Summary: Introduces an end-to-end benchmark suite across 18 univariate time-series datasets to compare streaming and batch anomaly detectors.
+
 ### SAND: streaming subsequence anomaly detection
-- Year: 2021 | Venue: Proceedings of the VLDB Endowment | Citations: 176 | DOI: 10.14778/3467861.3467863
+- Year: 2021 | Venue: Proceedings of the VLDB Endowment | Citations: 176 | DOI: 10.14778/3467861.3467863 | Added: 2026-12-14
 - Paper URL: https://doi.org/10.14778/3467861.3467863
 - Summary: Detects anomalous subsequences in non-stationary time-series streams by incrementally clustering normal shape patterns.
 
+### OneShotSTL: One-Shot Seasonal-Trend Decomposition For Online Time Series Anomaly Detection And Forecasting
+- Year: 2023 | Venue: Proceedings of the VLDB Endowment | Citations: 64 | arXiv: 2304.01506 | DOI: 10.14778/3583140.3583155 | Added: 2026-12-14
+- Paper URL: https://arxiv.org/abs/2304.01506
+- PDF URL: https://arxiv.org/pdf/2304.01506
+- Summary: Performs constant-time online seasonal-trend decomposition for low-latency streaming time-series anomaly detection and forecasting.
+
 ### DAMP: accurate time series anomaly detection on trillions of datapoints and ultra-fast arriving data streams
-- Year: 2023 | Venue: Data Mining and Knowledge Discovery | Citations: 30 | DOI: 10.1007/s10618-022-00911-7
+- Year: 2023 | Venue: Data Mining and Knowledge Discovery | Citations: 30 | DOI: 10.1007/s10618-022-00911-7 | Added: 2026-12-14
 - Paper URL: https://doi.org/10.1007/s10618-022-00911-7
 - Summary: Computes exact left-only discord scores in effectively O(1) amortized time per point for high-throughput time-series streams.
 
 ## Graph & Edge-Stream Anomaly Detection
 
 ### Fast Memory-efficient Anomaly Detection in Streaming Heterogeneous Graphs
-- Year: 2016 | Venue: ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD) | Citations: 428 | arXiv: 1602.04844 | DOI: 10.1145/2939672.2939783
+- Year: 2016 | Venue: ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD) | Citations: 428 | arXiv: 1602.04844 | DOI: 10.1145/2939672.2939783 | Added: 2026-12-14
 - Paper URL: https://arxiv.org/abs/1602.04844
 - PDF URL: https://arxiv.org/pdf/1602.04844
 - Summary: Detects anomalous subgraphs and sudden structural shifts in streaming heterogeneous graphs with bounded memory.
 
 ### Midas: Microcluster-Based Detector of Anomalies in Edge Streams
-- Year: 2020 | Venue: Proceedings of the AAAI Conference on Artificial Intelligence | Citations: 127 | arXiv: 1911.04464 | DOI: 10.1609/aaai.v34i04.5724
+- Year: 2020 | Venue: Proceedings of the AAAI Conference on Artificial Intelligence | Citations: 127 | arXiv: 1911.04464 | DOI: 10.1609/aaai.v34i04.5724 | Added: 2026-12-14
 - Paper URL: https://arxiv.org/abs/1911.04464
 - PDF URL: https://arxiv.org/pdf/1911.04464
 - Code URL: https://github.com/Stream-AD/MIDAS
 - Summary: Uses count-min sketches and chi-squared hypothesis testing to detect microcluster anomalies in dynamic edge streams in constant memory.
 
+### Sketch-Based Anomaly Detection in Streaming Graphs
+- Year: 2023 | Venue: ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD) | Citations: 56 | arXiv: 2106.04486 | DOI: 10.1145/3580305.3599504 | Added: 2026-12-14
+- Paper URL: https://arxiv.org/abs/2106.04486
+- PDF URL: https://arxiv.org/pdf/2106.04486
+- Summary: Extends count-min sketches to higher-order graph matrices for constant-time edge and subgraph anomaly detection on edge streams.
+
 ## Deep Metric, EVT & Framework Foundations
 
 ### Anomaly Detection in Streams with Extreme Value Theory
-- Year: 2017 | Venue: ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD) | Citations: 830 | DOI: 10.1145/3097983.3098144
+- Year: 2017 | Venue: ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD) | Citations: 830 | DOI: 10.1145/3097983.3098144 | Added: 2026-12-14
 - Paper URL: https://doi.org/10.1145/3097983.3098144
 - Summary: Uses Peaks-Over-Threshold Extreme Value Theory to set automatic, distribution-free anomaly thresholds on drifting univariate streams.
 
+### Online model-based anomaly detection in multivariate time series: Taxonomy, survey, research challenges and future directions
+- Year: 2024 | Venue: Engineering Applications of Artificial Intelligence | Citations: 75 | arXiv: 2408.03747 | DOI: 10.1016/j.engappai.2024.109323 | Added: 2026-12-14
+- Paper URL: https://arxiv.org/abs/2408.03747
+- PDF URL: https://arxiv.org/pdf/2408.03747
+- Summary: Surveys online model-based anomaly detection algorithms for multivariate data streams, organizing methods by drift handling and update strategy.
+
 ### PySAD: A Streaming Anomaly Detection Framework in Python
-- Year: 2020 | Venue: arXiv | Citations: 56 | arXiv: 2009.02572 | DOI: 10.48550/arxiv.2009.02572
+- Year: 2020 | Venue: arXiv | Citations: 56 | arXiv: 2009.02572 | DOI: 10.48550/arxiv.2009.02572 | Added: 2026-12-14
 - Paper URL: https://arxiv.org/abs/2009.02572
 - PDF URL: https://arxiv.org/pdf/2009.02572
 - Code URL: https://github.com/selimfirat/pysad
 - Summary: Open-source Python framework providing 50+ online anomaly detectors, streaming transformers, and prequential evaluators.
 
+### SALAD: A split active learning based unsupervised network data stream anomaly detection method using autoencoders
+- Year: 2024 | Venue: Expert Systems with Applications | Citations: 33 | DOI: 10.1016/j.eswa.2024.123439 | Added: 2026-12-14
+- Paper URL: https://doi.org/10.1016/j.eswa.2024.123439
+- Summary: Combines split active learning with autoencoder reconstruction scores to adapt unsupervised anomaly detection on evolving network streams.
+
 ### Unsupervised Anomaly Detection via Deep Metric Learning with End-to-End Optimization
-- Year: 2020 | Venue: arXiv | Citations: 12 | arXiv: 2005.05865 | DOI: 10.48550/arxiv.2005.05865
+- Year: 2020 | Venue: arXiv | Citations: 12 | arXiv: 2005.05865 | DOI: 10.48550/arxiv.2005.05865 | Added: 2026-12-14
 - Paper URL: https://arxiv.org/abs/2005.05865
 - PDF URL: https://arxiv.org/pdf/2005.05865
 - Code URL: https://github.com/selimfirat/addml
@@ -97,8 +130,13 @@ Curated research papers, benchmarks, and open-source repositories on streaming a
 
 ## Datasets & Benchmarks
 
-- PySAD Evaluators & Stream Wrappers (Python Framework) | URL: https://github.com/selimfirat/pysad | Prequential AUROC, AUPR, and streaming evaluation utilities for online anomaly detectors.
-- River Drift & Anomaly Streams (Stream Generators) | URL: https://github.com/online-ml/river | Synthetic and real-world data streams for evaluating online detectors under drift.
+- Numenta Anomaly Benchmark (NAB) (Streaming Benchmark) | URL: https://github.com/numenta/NAB | 58 labeled real-world and artificial time-series streams with an online scoring metric rewarding early detection.
+- UCR Time Series Anomaly Archive (Univariate Benchmark) | URL: https://www.cs.ucr.edu/~eamonn/time_series_data_2018/ | 250 single-anomaly benchmark series designed to expose trivial flaws and evaluation biases in time-series detectors.
+- TSB-UAD (Benchmark Suite) | URL: https://github.com/TheDatumOrg/TSB-UAD | End-to-end evaluation suite aggregating 18 public univariate anomaly detection datasets with standardized accuracy metrics.
+
+## Related Lists
+
+- Awesome Streaming Time-Series Foundation Models | URL: https://github.com/selimfirat/awesome-streaming-tfms | Curated papers, benchmarks, and repositories on online adaptation, test-time training, and streaming inference for time-series foundation models.
 
 ## Frequently Asked Questions
 

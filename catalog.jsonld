@@ -202,6 +202,48 @@
     {
       "@type": "ScholarlyArticle",
       "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-6",
+      "name": "The Elephant in the Room: Towards A Reliable Time-Series Anomaly Detection Benchmark",
+      "headline": "The Elephant in the Room: Towards A Reliable Time-Series Anomaly Detection Benchmark",
+      "datePublished": "2024",
+      "isPartOf": {
+        "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#dataset"
+      },
+      "about": "Time-Series & Subsequence Stream Detectors",
+      "description": "Audits evaluation flaws in prior time-series anomaly benchmarks and proposes TSB-AD for reliable univariate and multivariate scoring.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CiteAction",
+        "userInteractionCount": 281
+      },
+      "url": "https://doi.org/10.52202/079017-3437",
+      "sameAs": "https://doi.org/10.52202/079017-3437",
+      "identifier": "https://doi.org/10.52202/079017-3437",
+      "publication": "neural information processing systems"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-7",
+      "name": "TSB-UAD: an end-to-end benchmark suite for univariate time-series anomaly detection",
+      "headline": "TSB-UAD: an end-to-end benchmark suite for univariate time-series anomaly detection",
+      "datePublished": "2022",
+      "isPartOf": {
+        "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#dataset"
+      },
+      "about": "Time-Series & Subsequence Stream Detectors",
+      "description": "Introduces an end-to-end benchmark suite across 18 univariate time-series datasets to compare streaming and batch anomaly detectors.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CiteAction",
+        "userInteractionCount": 277
+      },
+      "url": "https://doi.org/10.14778/3529337.3529354",
+      "sameAs": "https://doi.org/10.14778/3529337.3529354",
+      "identifier": "https://doi.org/10.14778/3529337.3529354",
+      "publication": "Proceedings of the VLDB Endowment"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-8",
       "name": "SAND: streaming subsequence anomaly detection",
       "headline": "SAND: streaming subsequence anomaly detection",
       "datePublished": "2021",
@@ -222,7 +264,28 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-7",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-9",
+      "name": "OneShotSTL: One-Shot Seasonal-Trend Decomposition For Online Time Series Anomaly Detection And Forecasting",
+      "headline": "OneShotSTL: One-Shot Seasonal-Trend Decomposition For Online Time Series Anomaly Detection And Forecasting",
+      "datePublished": "2023",
+      "isPartOf": {
+        "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#dataset"
+      },
+      "about": "Time-Series & Subsequence Stream Detectors",
+      "description": "Performs constant-time online seasonal-trend decomposition for low-latency streaming time-series anomaly detection and forecasting.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CiteAction",
+        "userInteractionCount": 64
+      },
+      "url": "https://arxiv.org/abs/2304.01506",
+      "sameAs": "https://arxiv.org/abs/2304.01506",
+      "identifier": "https://doi.org/10.14778/3583140.3583155",
+      "publication": "Proceedings of the VLDB Endowment"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-10",
       "name": "DAMP: accurate time series anomaly detection on trillions of datapoints and ultra-fast arriving data streams",
       "headline": "DAMP: accurate time series anomaly detection on trillions of datapoints and ultra-fast arriving data streams",
       "datePublished": "2023",
@@ -243,7 +306,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-8",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-11",
       "name": "Fast Memory-efficient Anomaly Detection in Streaming Heterogeneous Graphs",
       "headline": "Fast Memory-efficient Anomaly Detection in Streaming Heterogeneous Graphs",
       "datePublished": "2016",
@@ -264,7 +327,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-9",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-12",
       "name": "Midas: Microcluster-Based Detector of Anomalies in Edge Streams",
       "headline": "Midas: Microcluster-Based Detector of Anomalies in Edge Streams",
       "datePublished": "2020",
@@ -286,7 +349,28 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-10",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-13",
+      "name": "Sketch-Based Anomaly Detection in Streaming Graphs",
+      "headline": "Sketch-Based Anomaly Detection in Streaming Graphs",
+      "datePublished": "2023",
+      "isPartOf": {
+        "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#dataset"
+      },
+      "about": "Graph & Edge-Stream Anomaly Detection",
+      "description": "Extends count-min sketches to higher-order graph matrices for constant-time edge and subgraph anomaly detection on edge streams.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CiteAction",
+        "userInteractionCount": 56
+      },
+      "url": "https://arxiv.org/abs/2106.04486",
+      "sameAs": "https://arxiv.org/abs/2106.04486",
+      "identifier": "https://doi.org/10.1145/3580305.3599504",
+      "publication": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-14",
       "name": "Anomaly Detection in Streams with Extreme Value Theory",
       "headline": "Anomaly Detection in Streams with Extreme Value Theory",
       "datePublished": "2017",
@@ -307,7 +391,28 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-11",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-15",
+      "name": "Online model-based anomaly detection in multivariate time series: Taxonomy, survey, research challenges and future directions",
+      "headline": "Online model-based anomaly detection in multivariate time series: Taxonomy, survey, research challenges and future directions",
+      "datePublished": "2024",
+      "isPartOf": {
+        "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#dataset"
+      },
+      "about": "Deep Metric, EVT & Framework Foundations",
+      "description": "Surveys online model-based anomaly detection algorithms for multivariate data streams, organizing methods by drift handling and update strategy.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CiteAction",
+        "userInteractionCount": 75
+      },
+      "url": "https://arxiv.org/abs/2408.03747",
+      "sameAs": "https://arxiv.org/abs/2408.03747",
+      "identifier": "https://doi.org/10.1016/j.engappai.2024.109323",
+      "publication": "Engineering Applications of Artificial Intelligence"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-16",
       "name": "PySAD: A Streaming Anomaly Detection Framework in Python",
       "headline": "PySAD: A Streaming Anomaly Detection Framework in Python",
       "datePublished": "2020",
@@ -329,7 +434,28 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-12",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-17",
+      "name": "SALAD: A split active learning based unsupervised network data stream anomaly detection method using autoencoders",
+      "headline": "SALAD: A split active learning based unsupervised network data stream anomaly detection method using autoencoders",
+      "datePublished": "2024",
+      "isPartOf": {
+        "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#dataset"
+      },
+      "about": "Deep Metric, EVT & Framework Foundations",
+      "description": "Combines split active learning with autoencoder reconstruction scores to adapt unsupervised anomaly detection on evolving network streams.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CiteAction",
+        "userInteractionCount": 33
+      },
+      "url": "https://doi.org/10.1016/j.eswa.2024.123439",
+      "sameAs": "https://doi.org/10.1016/j.eswa.2024.123439",
+      "identifier": "https://doi.org/10.1016/j.eswa.2024.123439",
+      "publication": "Expert Systems with Applications"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-18",
       "name": "Unsupervised Anomaly Detection via Deep Metric Learning with End-to-End Optimization",
       "headline": "Unsupervised Anomaly Detection via Deep Metric Learning with End-to-End Optimization",
       "datePublished": "2020",
