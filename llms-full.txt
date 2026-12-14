@@ -2,7 +2,7 @@
 
 Repository: https://github.com/selimfirat/awesome-streaming-anomaly-detection
 Last Updated: 2026-12-14
-Counts: 18 papers, 10 open-source repositories
+Counts: 20 papers, 10 open-source repositories
 Topics: streaming-anomaly-detection, online-anomaly-detection, anomaly-detection, outlier-detection, data-streams, concept-drift, time-series, pysad, awesome-list, machine-learning, research-papers, llms-txt, benchmarks
 
 Curated research papers, benchmarks, and open-source repositories on streaming and online anomaly detection.
@@ -51,6 +51,17 @@ Curated research papers, benchmarks, and open-source repositories on streaming a
 - Year: 2021 | Venue: Proceedings of the VLDB Endowment | Citations: 176 | DOI: 10.14778/3467861.3467863 | Added: 2026-12-14
 - Paper URL: https://doi.org/10.14778/3467861.3467863
 - Summary: Detects anomalous subsequences in non-stationary time-series streams by incrementally clustering normal shape patterns.
+
+### Advances in Time-Series Anomaly Detection: Algorithms, Benchmarks, and Evaluation Measures
+- Year: 2025 | Venue: ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD) | Citations: 69 | DOI: 10.1145/3711896.3736565 | Added: 2026-12-14
+- Paper URL: https://doi.org/10.1145/3711896.3736565
+- Summary: Reviews online and batch time-series anomaly detection algorithms, benchmark suites, and range-based evaluation measures.
+
+### KAN-AD: Time Series Anomaly Detection with Kolmogorov-Arnold Networks
+- Year: 2025 | Venue: International Conference on Machine Learning | Citations: 65 | arXiv: 2411.00278 | DOI: 10.48550/arxiv.2411.00278 | Added: 2026-12-14
+- Paper URL: https://arxiv.org/abs/2411.00278
+- PDF URL: https://arxiv.org/pdf/2411.00278
+- Summary: Uses lightweight Fourier-basis Kolmogorov-Arnold networks for fast, low-parameter time-series anomaly detection suitable for streaming inference.
 
 ### OneShotSTL: One-Shot Seasonal-Trend Decomposition For Online Time Series Anomaly Detection And Forecasting
 - Year: 2023 | Venue: Proceedings of the VLDB Endowment | Citations: 64 | arXiv: 2304.01506 | DOI: 10.14778/3583140.3583155 | Added: 2026-12-14
@@ -120,11 +131,11 @@ Curated research papers, benchmarks, and open-source repositories on streaming a
 ## Open-Source Repositories
 
 - yzhao062/pyod (yzhao062/pyod) | Stars: 10124 | Category: General Stream Mining & AD Libraries | URL: https://github.com/yzhao062/pyod | Python outlier detection library frequently wrapped for windowed and hybrid streaming baselines.
-- online-ml/river (online-ml/river) | Stars: 6149 | Category: General Stream Mining & AD Libraries | URL: https://github.com/online-ml/river | Python library for online machine learning including Half-Space Trees and drift detectors.
+- online-ml/river (online-ml/river) | Stars: 6150 | Category: General Stream Mining & AD Libraries | URL: https://github.com/online-ml/river | Python library for online machine learning including Half-Space Trees and drift detectors.
 - Stream-AD/MIDAS (Stream-AD/MIDAS) | Stars: 779 | Category: Paper Implementations | URL: https://github.com/Stream-AD/MIDAS | Official implementation of MIDAS for real-time microcluster anomaly detection on dynamic edge streams.
 - Waikato/moa (Waikato/moa) | Stars: 671 | Category: General Stream Mining & AD Libraries | URL: https://github.com/Waikato/moa | Open-source framework for data stream mining, drift detection, and streaming outlier evaluation.
 - kLabUM/rrcf (kLabUM/rrcf) | Stars: 523 | Category: Paper Implementations | URL: https://github.com/kLabUM/rrcf | Python implementation of the Robust Random Cut Forest algorithm for streaming anomaly detection.
-- selimfirat/pysad (selimfirat/pysad) | Stars: 327 | Category: Streaming Anomaly Detection Frameworks | URL: https://github.com/selimfirat/pysad | Python framework for streaming anomaly detection with 50+ online detectors, transformers, and prequential evaluators.
+- selimfirat/pysad (selimfirat/pysad) | Stars: 328 | Category: Streaming Anomaly Detection Frameworks | URL: https://github.com/selimfirat/pysad | Python framework for streaming anomaly detection with 50+ online detectors, transformers, and prequential evaluators.
 - aws/random-cut-forest-by-aws (aws/random-cut-forest-by-aws) | Stars: 244 | Category: Streaming Anomaly Detection Frameworks | URL: https://github.com/aws/random-cut-forest-by-aws | AWS Random Cut Forest library for sketching streaming data, anomaly scoring, and density estimation.
 - adaptive-machine-learning/CapyMOA (adaptive-machine-learning/CapyMOA) | Stars: 154 | Category: General Stream Mining & AD Libraries | URL: https://github.com/adaptive-machine-learning/CapyMOA | Python interface to MOA and native streaming ML and anomaly detection algorithms.
 - Stream-AD/AnoGraph (Stream-AD/AnoGraph) | Stars: 86 | Category: Paper Implementations | URL: https://github.com/Stream-AD/AnoGraph | Extends count-min sketches to higher-order graph matrices for constant-time edge and subgraph anomaly detection on edge streams.
@@ -138,7 +149,7 @@ Curated research papers, benchmarks, and open-source repositories on streaming a
 
 ## Related Lists
 
-- Awesome Streaming TFMs | URL: https://github.com/selimfirat/awesome-streaming-tfms | Papers, benchmarks, and repositories on Tabular Foundation Models (TFMs) for data streams, concept drift, and temporal shift.
+- Awesome Streaming TFMs | URL: https://github.com/selimfirat/awesome-streaming-tfms | Curated research papers, benchmarks, and open-source repositories on Tabular Foundation Models for streaming data, concept drift, and temporal shift.
 
 ## Frequently Asked Questions
 

@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://awesome.re"><img src="https://img.shields.io/badge/awesome-Streaming%20AD-0F766E?style=flat-square&labelColor=111827" alt="Awesome Streaming Anomaly Detection"></a>
-  <a href="#papers"><img src="https://img.shields.io/badge/papers-18-0F766E?style=flat-square&labelColor=111827" alt="Papers"></a>
+  <a href="#papers"><img src="https://img.shields.io/badge/papers-20-0F766E?style=flat-square&labelColor=111827" alt="Papers"></a>
   <a href="#open-source-repositories"><img src="https://img.shields.io/badge/repos-10-0F766E?style=flat-square&labelColor=111827" alt="Open-Source Repositories"></a>
   <a href="#updates"><img src="https://img.shields.io/badge/updated-2026--12--14-0F766E?style=flat-square&labelColor=111827" alt="Last Updated"></a>
   <a href="https://github.com/selimfirat/awesome-streaming-anomaly-detection/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/selimfirat/awesome-streaming-anomaly-detection/ci.yml?branch=main&label=checks&style=flat-square&color=0F766E&labelColor=111827" alt="Repo Integrity Checks"></a>
@@ -22,7 +22,7 @@ Curated list of papers, benchmarks, and repositories on **Streaming AD**.
 
 - [Papers](#papers)
   - [Tree, Sketch & Ensemble Streaming Detectors](#tree-sketch-ensemble-streaming-detectors) (4)
-  - [Time-Series & Subsequence Stream Detectors](#time-series-subsequence-stream-detectors) (6)
+  - [Time-Series & Subsequence Stream Detectors](#time-series-subsequence-stream-detectors) (8)
   - [Graph & Edge-Stream Anomaly Detection](#graph-edge-stream-anomaly-detection) (3)
   - [Deep Metric, EVT & Framework Foundations](#deep-metric-evt-framework-foundations) (5)
 - [Open-Source Repositories](#open-source-repositories) (10)
@@ -56,6 +56,8 @@ Curated list of papers, benchmarks, and repositories on **Streaming AD**.
 | [**The Elephant in the Room: Towards A Reliable Time-Series Anomaly Detection Benchmark**](https://doi.org/10.52202/079017-3437) | NeurIPS | Audits evaluation flaws in prior time-series anomaly benchmarks and proposes TSB-AD for reliable univariate and multivariate scoring. | [![DOI](https://img.shields.io/badge/DOI-1D4ED8?style=flat-square&logo=doi&logoColor=white)](https://doi.org/10.52202/079017-3437) | <a><img src="https://img.shields.io/badge/2024-111827?style=flat-square" alt="2024"></a> | <a><img src="https://img.shields.io/badge/281-0F766E?style=flat-square" alt="281"></a> |
 | [**TSB-UAD: an end-to-end benchmark suite for univariate time-series anomaly detection**](https://doi.org/10.14778/3529337.3529354) | VLDB | Introduces an end-to-end benchmark suite across 18 univariate time-series datasets to compare streaming and batch anomaly detectors. | [![DOI](https://img.shields.io/badge/DOI-1D4ED8?style=flat-square&logo=doi&logoColor=white)](https://doi.org/10.14778/3529337.3529354) | <a><img src="https://img.shields.io/badge/2022-111827?style=flat-square" alt="2022"></a> | <a><img src="https://img.shields.io/badge/277-0F766E?style=flat-square" alt="277"></a> |
 | [**SAND: streaming subsequence anomaly detection**](https://doi.org/10.14778/3467861.3467863) | VLDB | Detects anomalous subsequences in non-stationary time-series streams by incrementally clustering normal shape patterns. | [![DOI](https://img.shields.io/badge/DOI-1D4ED8?style=flat-square&logo=doi&logoColor=white)](https://doi.org/10.14778/3467861.3467863) | <a><img src="https://img.shields.io/badge/2021-111827?style=flat-square" alt="2021"></a> | <a><img src="https://img.shields.io/badge/176-0F766E?style=flat-square" alt="176"></a> |
+| [**Advances in Time-Series Anomaly Detection: Algorithms, Benchmarks, and Evaluation Measures**](https://doi.org/10.1145/3711896.3736565) | KDD | Reviews online and batch time-series anomaly detection algorithms, benchmark suites, and range-based evaluation measures. | [![DOI](https://img.shields.io/badge/DOI-1D4ED8?style=flat-square&logo=doi&logoColor=white)](https://doi.org/10.1145/3711896.3736565) | <a><img src="https://img.shields.io/badge/2025-111827?style=flat-square" alt="2025"></a> | <a><img src="https://img.shields.io/badge/69-0F766E?style=flat-square" alt="69"></a> |
+| [**KAN-AD: Time Series Anomaly Detection with Kolmogorov-Arnold Networks**](https://arxiv.org/abs/2411.00278) | ICML | Uses lightweight Fourier-basis Kolmogorov-Arnold networks for fast, low-parameter time-series anomaly detection suitable for streaming inference. | [![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2411.00278) [![PDF](https://img.shields.io/badge/PDF-B45309?style=flat-square&logo=readthedocs&logoColor=white)](https://arxiv.org/pdf/2411.00278) | <a><img src="https://img.shields.io/badge/2025-111827?style=flat-square" alt="2025"></a> | <a><img src="https://img.shields.io/badge/65-0F766E?style=flat-square" alt="65"></a> |
 | [**OneShotSTL: One-Shot Seasonal-Trend Decomposition For Online Time Series Anomaly Detection And Forecasting**](https://doi.org/10.14778/3583140.3583155) | VLDB | Performs constant-time online seasonal-trend decomposition for low-latency streaming time-series anomaly detection and forecasting. | [![DOI](https://img.shields.io/badge/DOI-1D4ED8?style=flat-square&logo=doi&logoColor=white)](https://doi.org/10.14778/3583140.3583155) [![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2304.01506) [![PDF](https://img.shields.io/badge/PDF-B45309?style=flat-square&logo=readthedocs&logoColor=white)](https://arxiv.org/pdf/2304.01506) | <a><img src="https://img.shields.io/badge/2023-111827?style=flat-square" alt="2023"></a> | <a><img src="https://img.shields.io/badge/64-0F766E?style=flat-square" alt="64"></a> |
 | [**DAMP: accurate time series anomaly detection on trillions of datapoints and ultra-fast arriving data streams**](https://doi.org/10.1007/s10618-022-00911-7) | DMKD | Computes exact left-only discord scores in effectively O(1) amortized time per point for high-throughput time-series streams. | [![DOI](https://img.shields.io/badge/DOI-1D4ED8?style=flat-square&logo=doi&logoColor=white)](https://doi.org/10.1007/s10618-022-00911-7) | <a><img src="https://img.shields.io/badge/2023-111827?style=flat-square" alt="2023"></a> | <a><img src="https://img.shields.io/badge/30-0F766E?style=flat-square" alt="30"></a> |
 
@@ -94,7 +96,7 @@ Official paper implementations and core open-source libraries ordered by GitHub 
 
 | Repository | Description | Stars |
 | :--- | :--- | :---: |
-| [**selimfirat/pysad**](https://github.com/selimfirat/pysad) | Python framework for streaming anomaly detection with 50+ online detectors, transformers, and prequential evaluators. | <a><img src="https://img.shields.io/badge/%E2%98%85-327-0F766E?style=flat-square&labelColor=111827" alt="★ 327"></a> |
+| [**selimfirat/pysad**](https://github.com/selimfirat/pysad) | Python framework for streaming anomaly detection with 50+ online detectors, transformers, and prequential evaluators. | <a><img src="https://img.shields.io/badge/%E2%98%85-328-0F766E?style=flat-square&labelColor=111827" alt="★ 328"></a> |
 | [**aws/random-cut-forest-by-aws**](https://github.com/aws/random-cut-forest-by-aws) | AWS Random Cut Forest library for sketching streaming data, anomaly scoring, and density estimation. | <a><img src="https://img.shields.io/badge/%E2%98%85-244-0F766E?style=flat-square&labelColor=111827" alt="★ 244"></a> |
 
 ### General Stream Mining & AD Libraries
@@ -102,7 +104,7 @@ Official paper implementations and core open-source libraries ordered by GitHub 
 | Repository | Description | Stars |
 | :--- | :--- | :---: |
 | [**yzhao062/pyod**](https://github.com/yzhao062/pyod) | Python outlier detection library frequently wrapped for windowed and hybrid streaming baselines. | <a><img src="https://img.shields.io/badge/%E2%98%85-10.1k-0F766E?style=flat-square&labelColor=111827" alt="★ 10.1k"></a> |
-| [**online-ml/river**](https://github.com/online-ml/river) | Python library for online machine learning including Half-Space Trees and drift detectors. | <a><img src="https://img.shields.io/badge/%E2%98%85-6.1k-0F766E?style=flat-square&labelColor=111827" alt="★ 6.1k"></a> |
+| [**online-ml/river**](https://github.com/online-ml/river) | Python library for online machine learning including Half-Space Trees and drift detectors. | <a><img src="https://img.shields.io/badge/%E2%98%85-6.2k-0F766E?style=flat-square&labelColor=111827" alt="★ 6.2k"></a> |
 | [**Waikato/moa**](https://github.com/Waikato/moa) | Open-source framework for data stream mining, drift detection, and streaming outlier evaluation. | <a><img src="https://img.shields.io/badge/%E2%98%85-671-0F766E?style=flat-square&labelColor=111827" alt="★ 671"></a> |
 | [**adaptive-machine-learning/CapyMOA**](https://github.com/adaptive-machine-learning/CapyMOA) | Python interface to MOA and native streaming ML and anomaly detection algorithms. | <a><img src="https://img.shields.io/badge/%E2%98%85-154-0F766E?style=flat-square&labelColor=111827" alt="★ 154"></a> |
 
@@ -137,7 +139,7 @@ Use llms.txt for an agent index, llms-full.txt for a single-file badge-free Mark
 
 ## Related Lists
 
-- [**Awesome Streaming TFMs**](https://github.com/selimfirat/awesome-streaming-tfms): Papers, benchmarks, and repositories on Tabular Foundation Models (TFMs) for data streams, concept drift, and temporal shift.
+- [**Awesome Streaming TFMs**](https://github.com/selimfirat/awesome-streaming-tfms): Curated research papers, benchmarks, and open-source repositories on Tabular Foundation Models for streaming data, concept drift, and temporal shift.
 
 ## Data Files & AI Agents
 
@@ -147,6 +149,7 @@ Use llms.txt for an agent index, llms-full.txt for a single-file badge-free Mark
 - [`papers.json`](./papers.json): Machine-readable metadata for all papers (title, authors, year, OpenAlex citation count, venue, arXiv ID, DOI, code URL, category, and summary).
 - [`repos.json`](./repos.json): Machine-readable metadata for all open-source repositories (slug, URL, GitHub star count, category, and description).
 - [`papers.bib`](./papers.bib): BibTeX entries ready for LaTeX, Zotero, or JabRef.
+- [`feed.xml`](./feed.xml): Atom 1.0 feed of newly added papers for RSS readers and Zotero.
 
 ## Updates
 

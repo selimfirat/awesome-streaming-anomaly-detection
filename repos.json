@@ -46,8 +46,8 @@
   {
     "slug": "selimfirat/pysad",
     "url": "https://github.com/selimfirat/pysad",
-    "stars": 327,
-    "stars_human": "327",
+    "stars": 328,
+    "stars_human": "328",
     "category": "Streaming Anomaly Detection Frameworks",
     "paper_key": "arxiv:2009.02572",
     "paper_name": "PySAD",
@@ -79,8 +79,8 @@
   {
     "slug": "online-ml/river",
     "url": "https://github.com/online-ml/river",
-    "stars": 6149,
-    "stars_human": "6.1k",
+    "stars": 6150,
+    "stars_human": "6.2k",
     "category": "General Stream Mining & AD Libraries",
     "paper_key": null,
     "paper_name": "",
