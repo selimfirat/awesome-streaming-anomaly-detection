@@ -41,6 +41,7 @@ body:
       label: Target section
       options:
         - Tree, Sketch & Ensemble Streaming Detectors
+        - Density, Distance & Subspace Stream Detectors
         - Time-Series & Subsequence Stream Detectors
         - Graph & Edge-Stream Anomaly Detection
         - Deep Metric, EVT & Framework Foundations
