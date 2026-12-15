@@ -2,7 +2,7 @@
 
 Repository: https://github.com/selimfirat/awesome-streaming-anomaly-detection
 Last Updated: 2026-12-15
-Counts: 76 papers, 26 open-source repositories
+Counts: 76 papers, 22 open-source repositories
 Topics: streaming-anomaly-detection, online-anomaly-detection, anomaly-detection, outlier-detection, data-streams, concept-drift, time-series, pysad, awesome-list, machine-learning, research-papers, llms-txt, benchmarks
 
 Curated research papers, benchmarks, and open-source repositories on streaming and online anomaly detection.
@@ -73,8 +73,8 @@ Curated research papers, benchmarks, and open-source repositories on streaming a
 - Summary: Analyzes tree-ensemble active anomaly discovery and extends feedback-guided leaf reweighting to streaming Half-Space Trees.
 
 ### Online Isolation Forest
-- Year: 2024 | Venue: International Conference on Machine Learning | Citations: 17 | arXiv: 2505.09593 | DOI: 10.5555/3692070.3693158 | Added: 2026-12-15
-- Paper URL: https://doi.org/10.5555/3692070.3693158
+- Year: 2024 | Venue: International Conference on Machine Learning | Citations: 17 | arXiv: 2505.09593 | DOI: 10.48550/arxiv.2505.09593 | Added: 2026-12-15
+- Paper URL: https://arxiv.org/abs/2505.09593
 - PDF URL: https://arxiv.org/pdf/2505.09593
 - Code URL: https://github.com/ineveLoppiliF/Online-Isolation-Forest
 - Summary: Formulates a streaming Isolation Forest with incremental multi-resolution partitioning and point forgetting that converges to batch isolation behavior.
@@ -109,7 +109,6 @@ Curated research papers, benchmarks, and open-source repositories on streaming a
 ### On-Line Unsupervised Outlier Detection Using Finite Mixtures with Discounting Learning Algorithms
 - Year: 2004 | Venue: Data Mining and Knowledge Discovery | Citations: 471 | DOI: 10.1023/b:dami.0000023676.72185.7c | Added: 2026-12-15
 - Paper URL: https://doi.org/10.1023/b:dami.0000023676.72185.7c
-- Code URL: https://github.com/monochromegane/smartsifter
 - Summary: Learns a finite Gaussian mixture online via sequentially discounting expectation maximization and scores observations by logarithmic or Hellinger loss.
 
 ### Detecting distance-based outliers in streams of data
@@ -375,7 +374,6 @@ Curated research papers, benchmarks, and open-source repositories on streaming a
 ### SedanSpot: Detecting Anomalies in Edge Streams
 - Year: 2018 | Venue: Proceedings | Citations: 118 | DOI: 10.1109/icdm.2018.00117 | Added: 2026-12-15
 - Paper URL: https://doi.org/10.1109/icdm.2018.00117
-- Code URL: https://github.com/dhivyaeswaran/sedanspot
 - Summary: Uses rate-adjusted reservoir sampling and personalized PageRank random walks to detect bridge and burst anomalies in dynamic edge streams in sublinear space.
 
 ### Sketch-Based Anomaly Detection in Streaming Graphs
@@ -390,7 +388,6 @@ Curated research papers, benchmarks, and open-source repositories on streaming a
 ### Kitsune: An Ensemble of Autoencoders for Online Network Intrusion Detection
 - Year: 2018 | Venue: Network and Distributed System Security Symposium | Citations: 2241 | DOI: 10.14722/ndss.2018.23204 | Added: 2026-12-15
 - Paper URL: https://doi.org/10.14722/ndss.2018.23204
-- Code URL: https://github.com/ymirsky/Kitsune-py
 - Summary: Trains an online ensemble of lightweight autoencoders over clustered packet-feature subsets for unsupervised real-time network intrusion detection.
 
 ### Anomaly Detection in Streams with Extreme Value Theory
@@ -412,7 +409,6 @@ Curated research papers, benchmarks, and open-source repositories on streaming a
 ### MemStream: Memory-Based Streaming Anomaly Detection
 - Year: 2022 | Venue: International World Wide Web Conference (WWW) | Citations: 67 | DOI: 10.1145/3485447.3512221 | Added: 2026-12-15
 - Paper URL: https://doi.org/10.1145/3485447.3512221
-- Code URL: https://github.com/Stream-AD/MemStream
 - Summary: Pairs a denoising autoencoder with a fixed-size FIFO memory module to handle concept drift and poison-resistant streaming anomaly scoring.
 
 ### PySAD: A Streaming Anomaly Detection Framework in Python
@@ -442,20 +438,16 @@ Curated research papers, benchmarks, and open-source repositories on streaming a
 - Stream-AD/MIDAS (Stream-AD/MIDAS) | Stars: 779 | Category: Paper Implementations | URL: https://github.com/Stream-AD/MIDAS | Official implementation of MIDAS for real-time microcluster anomaly detection on dynamic edge streams.
 - Waikato/moa (Waikato/moa) | Stars: 671 | Category: General Stream Mining & AD Libraries | URL: https://github.com/Waikato/moa | Open-source framework for data stream mining, drift detection, and streaming outlier evaluation.
 - kLabUM/rrcf (kLabUM/rrcf) | Stars: 523 | Category: Paper Implementations | URL: https://github.com/kLabUM/rrcf | Python implementation of the Robust Random Cut Forest algorithm for streaming anomaly detection.
-- ymirsky/Kitsune-py (ymirsky/Kitsune-py) | Stars: 404 | Category: Paper Implementations | URL: https://github.com/ymirsky/Kitsune-py | Trains an online ensemble of lightweight autoencoders over clustered packet-feature subsets for unsupervised real-time network intrusion detection.
 - selimfirat/pysad (selimfirat/pysad) | Stars: 328 | Category: Streaming Anomaly Detection Frameworks | URL: https://github.com/selimfirat/pysad | Python framework for streaming anomaly detection with 50+ online detectors, transformers, and prequential evaluators.
 - aws/random-cut-forest-by-aws (aws/random-cut-forest-by-aws) | Stars: 244 | Category: Streaming Anomaly Detection Frameworks | URL: https://github.com/aws/random-cut-forest-by-aws | AWS Random Cut Forest library for sketching streaming data, anomaly scoring, and density estimation.
 - thedatumorg/TSB-UAD (thedatumorg/TSB-UAD) | Stars: 225 | Category: Paper Implementations | URL: https://github.com/thedatumorg/TSB-UAD | Introduces an end-to-end benchmark suite across 18 univariate time-series datasets to compare streaming and batch anomaly detectors.
 - adaptive-machine-learning/CapyMOA (adaptive-machine-learning/CapyMOA) | Stars: 154 | Category: General Stream Mining & AD Libraries | URL: https://github.com/adaptive-machine-learning/CapyMOA | Python interface to MOA and native streaming ML and anomaly detection algorithms.
-- Stream-AD/MemStream (Stream-AD/MemStream) | Stars: 91 | Category: Paper Implementations | URL: https://github.com/Stream-AD/MemStream | Pairs a denoising autoencoder with a fixed-size FIFO memory module to handle concept drift and poison-resistant streaming anomaly scoring.
 - Stream-AD/AnoGraph (Stream-AD/AnoGraph) | Stars: 86 | Category: Paper Implementations | URL: https://github.com/Stream-AD/AnoGraph | Extends count-min sketches to higher-order graph matrices for constant-time edge and subgraph anomaly detection on edge streams.
 - xiao-he/OneShotSTL (xiao-he/OneShotSTL) | Stars: 42 | Category: Paper Implementations | URL: https://github.com/xiao-he/OneShotSTL | Performs constant-time online seasonal-trend decomposition for low-latency streaming time-series anomaly detection and forecasting.
 - kaist-dmlab/NETS (kaist-dmlab/NETS) | Stars: 40 | Category: Paper Implementations | URL: https://github.com/kaist-dmlab/NETS | Tracks net cell-count changes across sliding window panes in a grid index to accelerate exact distance-based stream outlier detection.
 - kaist-dmlab/STARE (kaist-dmlab/STARE) | Stars: 34 | Category: Paper Implementations | URL: https://github.com/kaist-dmlab/STARE | Detects stationary spatial regions whose local density distributions remain unchanged between slides and skips redundant kernel density updates.
-- dhivyaeswaran/sedanspot (dhivyaeswaran/sedanspot) | Stars: 25 | Category: Paper Implementations | URL: https://github.com/dhivyaeswaran/sedanspot | Uses rate-adjusted reservoir sampling and personalized PageRank random walks to detect bridge and burst anomalies in dynamic edge streams in sublinear space.
 - issaccv/KAN-AD (issaccv/KAN-AD) | Stars: 21 | Category: Paper Implementations | URL: https://github.com/issaccv/KAN-AD | Uses lightweight Fourier-basis Kolmogorov-Arnold networks for fast, low-parameter time-series anomaly detection suitable for streaming inference.
 - ineveLoppiliF/Online-Isolation-Forest (ineveLoppiliF/Online-Isolation-Forest) | Stars: 18 | Category: Paper Implementations | URL: https://github.com/ineveLoppiliF/Online-Isolation-Forest | Formulates a streaming Isolation Forest with incremental multi-resolution partitioning and point forgetting that converges to batch isolation behavior.
-- monochromegane/smartsifter (monochromegane/smartsifter) | Stars: 15 | Category: Paper Implementations | URL: https://github.com/monochromegane/smartsifter | Learns a finite Gaussian mixture online via sequentially discounting expectation maximization and scores observations by logarithmic or Hellinger loss.
 - takuti/stream-anomaly-detect (takuti/stream-anomaly-detect) | Stars: 15 | Category: Paper Implementations | URL: https://github.com/takuti/stream-anomaly-detect | Maintains a Frequent Directions matrix sketch of normal observations and scores each incoming vector by its orthogonal projection residual.
 - selimfirat/addml (selimfirat/addml) | Stars: 12 | Category: Paper Implementations | URL: https://github.com/selimfirat/addml | Official code for Unsupervised Anomaly Detection via Deep Metric Learning with End-to-End Optimization.
 - Joaggi/INQMAD (Joaggi/INQMAD) | Stars: 4 | Category: Paper Implementations | URL: https://github.com/Joaggi/INQMAD | Updates a density-matrix representation of random Fourier features incrementally to estimate streaming data density via quantum measurement scoring.

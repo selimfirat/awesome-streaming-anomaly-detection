@@ -5,7 +5,7 @@
   <link href="https://raw.githubusercontent.com/selimfirat/awesome-streaming-anomaly-detection/main/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://github.com/selimfirat/awesome-streaming-anomaly-detection" rel="alternate" type="text/html"/>
   <id>https://github.com/selimfirat/awesome-streaming-anomaly-detection/feed.xml</id>
-  <updated>2026-12-15T22:09:53Z</updated>
+  <updated>2026-12-15T22:16:17Z</updated>
   <entry>
     <title>IDK-S: Incremental Distributional Kernel for Streaming Anomaly Detection</title>
     <link href="https://doi.org/10.1609/aaai.v40i19.38642" rel="alternate"/>
@@ -26,7 +26,7 @@
   </entry>
   <entry>
     <title>Online Isolation Forest</title>
-    <link href="https://doi.org/10.5555/3692070.3693158" rel="alternate"/>
+    <link href="https://arxiv.org/abs/2505.09593" rel="alternate"/>
     <id>https://github.com/selimfirat/awesome-streaming-anomaly-detection#arxiv:2505.09593</id>
     <updated>2026-12-15T00:00:00Z</updated>
     <category term="Tree, Sketch &amp; Ensemble Streaming Detectors"/>
@@ -39,7 +39,7 @@
     <id>https://github.com/selimfirat/awesome-streaming-anomaly-detection#doi:10.1145/3485447.3512221</id>
     <updated>2026-12-15T00:00:00Z</updated>
     <category term="Deep Metric, EVT &amp; Framework Foundations"/>
-    <summary>Pairs a denoising autoencoder with a fixed-size FIFO memory module to handle concept drift and poison-resistant streaming anomaly scoring. Venue: International World Wide Web Conference (WWW) (2022) | Citations: 67 | Code: https://github.com/Stream-AD/MemStream</summary>
+    <summary>Pairs a denoising autoencoder with a fixed-size FIFO memory module to handle concept drift and poison-resistant streaming anomaly scoring. Venue: International World Wide Web Conference (WWW) (2022) | Citations: 67</summary>
     <author><name>Siddharth Bhatia, Arjit Jain, Shivin Srivastava, Kenji Kawaguchi, Bryan Hooi</name></author>
   </entry>
   <entry>
@@ -209,7 +209,7 @@
     <id>https://github.com/selimfirat/awesome-streaming-anomaly-detection#doi:10.14722/ndss.2018.23204</id>
     <updated>2026-12-15T00:00:00Z</updated>
     <category term="Deep Metric, EVT &amp; Framework Foundations"/>
-    <summary>Trains an online ensemble of lightweight autoencoders over clustered packet-feature subsets for unsupervised real-time network intrusion detection. Venue: Network and Distributed System Security Symposium (2018) | Citations: 2241 | Code: https://github.com/ymirsky/Kitsune-py</summary>
+    <summary>Trains an online ensemble of lightweight autoencoders over clustered packet-feature subsets for unsupervised real-time network intrusion detection. Venue: Network and Distributed System Security Symposium (2018) | Citations: 2241</summary>
     <author><name>Yisroel Mirsky, Tomer Doitshman, Yuval Elovici, Asaf Shabtai</name></author>
   </entry>
   <entry>
@@ -227,7 +227,7 @@
     <id>https://github.com/selimfirat/awesome-streaming-anomaly-detection#doi:10.1109/icdm.2018.00117</id>
     <updated>2026-12-15T00:00:00Z</updated>
     <category term="Graph &amp; Edge-Stream Anomaly Detection"/>
-    <summary>Uses rate-adjusted reservoir sampling and personalized PageRank random walks to detect bridge and burst anomalies in dynamic edge streams in sublinear space. Venue: Proceedings (2018) | Citations: 118 | Code: https://github.com/dhivyaeswaran/sedanspot</summary>
+    <summary>Uses rate-adjusted reservoir sampling and personalized PageRank random walks to detect bridge and burst anomalies in dynamic edge streams in sublinear space. Venue: Proceedings (2018) | Citations: 118</summary>
     <author><name>Dhivya Eswaran, Christos Faloutsos</name></author>
   </entry>
   <entry>

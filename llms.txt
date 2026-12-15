@@ -1,6 +1,6 @@
 # Awesome Streaming Anomaly Detection
 
-> Curated research papers, benchmarks, and open-source repositories on streaming and online anomaly detection. Maintained at https://github.com/selimfirat/awesome-streaming-anomaly-detection (76 papers, 26 open-source repositories; updated 2026-12-15).
+> Curated research papers, benchmarks, and open-source repositories on streaming and online anomaly detection. Maintained at https://github.com/selimfirat/awesome-streaming-anomaly-detection (76 papers, 22 open-source repositories; updated 2026-12-15).
 
 ## Machine-Readable Endpoints
 
@@ -47,10 +47,10 @@ Inclusion criteria:
 - [Stream-AD/MIDAS](https://github.com/Stream-AD/MIDAS) (779 stars, Paper Implementations): Official implementation of MIDAS for real-time microcluster anomaly detection on dynamic edge streams.
 - [Waikato/moa](https://github.com/Waikato/moa) (671 stars, General Stream Mining & AD Libraries): Open-source framework for data stream mining, drift detection, and streaming outlier evaluation.
 - [kLabUM/rrcf](https://github.com/kLabUM/rrcf) (523 stars, Paper Implementations): Python implementation of the Robust Random Cut Forest algorithm for streaming anomaly detection.
-- [ymirsky/Kitsune-py](https://github.com/ymirsky/Kitsune-py) (404 stars, Paper Implementations): Trains an online ensemble of lightweight autoencoders over clustered packet-feature subsets for unsupervised real-time network intrusion detection.
 - [selimfirat/pysad](https://github.com/selimfirat/pysad) (328 stars, Streaming Anomaly Detection Frameworks): Python framework for streaming anomaly detection with 50+ online detectors, transformers, and prequential evaluators.
 - [aws/random-cut-forest-by-aws](https://github.com/aws/random-cut-forest-by-aws) (244 stars, Streaming Anomaly Detection Frameworks): AWS Random Cut Forest library for sketching streaming data, anomaly scoring, and density estimation.
 - [thedatumorg/TSB-UAD](https://github.com/thedatumorg/TSB-UAD) (225 stars, Paper Implementations): Introduces an end-to-end benchmark suite across 18 univariate time-series datasets to compare streaming and batch anomaly detectors.
+- [adaptive-machine-learning/CapyMOA](https://github.com/adaptive-machine-learning/CapyMOA) (154 stars, General Stream Mining & AD Libraries): Python interface to MOA and native streaming ML and anomaly detection algorithms.
 
 ## Related Lists
 

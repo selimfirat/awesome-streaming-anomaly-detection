@@ -364,9 +364,9 @@
         "interactionType": "https://schema.org/CiteAction",
         "userInteractionCount": 17
       },
-      "url": "https://doi.org/10.5555/3692070.3693158",
-      "sameAs": "https://doi.org/10.5555/3692070.3693158",
-      "identifier": "https://doi.org/10.5555/3692070.3693158",
+      "url": "https://arxiv.org/abs/2505.09593",
+      "sameAs": "https://arxiv.org/abs/2505.09593",
+      "identifier": "https://doi.org/10.48550/arxiv.2505.09593",
       "publication": "International Conference on Machine Learning",
       "codeRepository": "https://github.com/ineveLoppiliF/Online-Isolation-Forest"
     },
@@ -493,8 +493,7 @@
       "url": "https://doi.org/10.1023/b:dami.0000023676.72185.7c",
       "sameAs": "https://doi.org/10.1023/b:dami.0000023676.72185.7c",
       "identifier": "https://doi.org/10.1023/b:dami.0000023676.72185.7c",
-      "publication": "Data Mining and Knowledge Discovery",
-      "codeRepository": "https://github.com/monochromegane/smartsifter"
+      "publication": "Data Mining and Knowledge Discovery"
     },
     {
       "@type": "ScholarlyArticle",
@@ -1511,8 +1510,7 @@
       "url": "https://doi.org/10.1109/icdm.2018.00117",
       "sameAs": "https://doi.org/10.1109/icdm.2018.00117",
       "identifier": "https://doi.org/10.1109/icdm.2018.00117",
-      "publication": "Proceedings",
-      "codeRepository": "https://github.com/dhivyaeswaran/sedanspot"
+      "publication": "Proceedings"
     },
     {
       "@type": "ScholarlyArticle",
@@ -1555,8 +1553,7 @@
       "url": "https://doi.org/10.14722/ndss.2018.23204",
       "sameAs": "https://doi.org/10.14722/ndss.2018.23204",
       "identifier": "https://doi.org/10.14722/ndss.2018.23204",
-      "publication": "Network and Distributed System Security Symposium",
-      "codeRepository": "https://github.com/ymirsky/Kitsune-py"
+      "publication": "Network and Distributed System Security Symposium"
     },
     {
       "@type": "ScholarlyArticle",
@@ -1640,8 +1637,7 @@
       "url": "https://doi.org/10.1145/3485447.3512221",
       "sameAs": "https://doi.org/10.1145/3485447.3512221",
       "identifier": "https://doi.org/10.1145/3485447.3512221",
-      "publication": "International World Wide Web Conference (WWW)",
-      "codeRepository": "https://github.com/Stream-AD/MemStream"
+      "publication": "International World Wide Web Conference (WWW)"
     },
     {
       "@type": "ScholarlyArticle",
@@ -1753,20 +1749,6 @@
     {
       "@type": "SoftwareSourceCode",
       "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-4",
-      "name": "ymirsky/Kitsune-py",
-      "codeRepository": "https://github.com/ymirsky/Kitsune-py",
-      "url": "https://github.com/ymirsky/Kitsune-py",
-      "applicationCategory": "Paper Implementations",
-      "description": "Trains an online ensemble of lightweight autoencoders over clustered packet-feature subsets for unsupervised real-time network intrusion detection.",
-      "interactionStatistic": {
-        "@type": "InteractionCounter",
-        "interactionType": "https://schema.org/LikeAction",
-        "userInteractionCount": 404
-      }
-    },
-    {
-      "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-5",
       "name": "thedatumorg/TSB-UAD",
       "codeRepository": "https://github.com/thedatumorg/TSB-UAD",
       "url": "https://github.com/thedatumorg/TSB-UAD",
@@ -1780,21 +1762,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-6",
-      "name": "Stream-AD/MemStream",
-      "codeRepository": "https://github.com/Stream-AD/MemStream",
-      "url": "https://github.com/Stream-AD/MemStream",
-      "applicationCategory": "Paper Implementations",
-      "description": "Pairs a denoising autoencoder with a fixed-size FIFO memory module to handle concept drift and poison-resistant streaming anomaly scoring.",
-      "interactionStatistic": {
-        "@type": "InteractionCounter",
-        "interactionType": "https://schema.org/LikeAction",
-        "userInteractionCount": 91
-      }
-    },
-    {
-      "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-7",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-5",
       "name": "Stream-AD/AnoGraph",
       "codeRepository": "https://github.com/Stream-AD/AnoGraph",
       "url": "https://github.com/Stream-AD/AnoGraph",
@@ -1808,7 +1776,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-8",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-6",
       "name": "xiao-he/OneShotSTL",
       "codeRepository": "https://github.com/xiao-he/OneShotSTL",
       "url": "https://github.com/xiao-he/OneShotSTL",
@@ -1822,7 +1790,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-9",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-7",
       "name": "kaist-dmlab/NETS",
       "codeRepository": "https://github.com/kaist-dmlab/NETS",
       "url": "https://github.com/kaist-dmlab/NETS",
@@ -1836,7 +1804,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-10",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-8",
       "name": "kaist-dmlab/STARE",
       "codeRepository": "https://github.com/kaist-dmlab/STARE",
       "url": "https://github.com/kaist-dmlab/STARE",
@@ -1850,21 +1818,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-11",
-      "name": "dhivyaeswaran/sedanspot",
-      "codeRepository": "https://github.com/dhivyaeswaran/sedanspot",
-      "url": "https://github.com/dhivyaeswaran/sedanspot",
-      "applicationCategory": "Paper Implementations",
-      "description": "Uses rate-adjusted reservoir sampling and personalized PageRank random walks to detect bridge and burst anomalies in dynamic edge streams in sublinear space.",
-      "interactionStatistic": {
-        "@type": "InteractionCounter",
-        "interactionType": "https://schema.org/LikeAction",
-        "userInteractionCount": 25
-      }
-    },
-    {
-      "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-12",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-9",
       "name": "issaccv/KAN-AD",
       "codeRepository": "https://github.com/issaccv/KAN-AD",
       "url": "https://github.com/issaccv/KAN-AD",
@@ -1878,7 +1832,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-13",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-10",
       "name": "ineveLoppiliF/Online-Isolation-Forest",
       "codeRepository": "https://github.com/ineveLoppiliF/Online-Isolation-Forest",
       "url": "https://github.com/ineveLoppiliF/Online-Isolation-Forest",
@@ -1892,21 +1846,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-14",
-      "name": "monochromegane/smartsifter",
-      "codeRepository": "https://github.com/monochromegane/smartsifter",
-      "url": "https://github.com/monochromegane/smartsifter",
-      "applicationCategory": "Paper Implementations",
-      "description": "Learns a finite Gaussian mixture online via sequentially discounting expectation maximization and scores observations by logarithmic or Hellinger loss.",
-      "interactionStatistic": {
-        "@type": "InteractionCounter",
-        "interactionType": "https://schema.org/LikeAction",
-        "userInteractionCount": 15
-      }
-    },
-    {
-      "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-15",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-11",
       "name": "takuti/stream-anomaly-detect",
       "codeRepository": "https://github.com/takuti/stream-anomaly-detect",
       "url": "https://github.com/takuti/stream-anomaly-detect",
@@ -1920,7 +1860,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-16",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-12",
       "name": "selimfirat/addml",
       "codeRepository": "https://github.com/selimfirat/addml",
       "url": "https://github.com/selimfirat/addml",
@@ -1934,7 +1874,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-17",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-13",
       "name": "Joaggi/INQMAD",
       "codeRepository": "https://github.com/Joaggi/INQMAD",
       "url": "https://github.com/Joaggi/INQMAD",
@@ -1948,7 +1888,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-18",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-14",
       "name": "emanuel-metzenthin/KELOS-on-Kafka",
       "codeRepository": "https://github.com/emanuel-metzenthin/KELOS-on-Kafka",
       "url": "https://github.com/emanuel-metzenthin/KELOS-on-Kafka",
@@ -1962,7 +1902,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-19",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-15",
       "name": "pevnak/LodaAnomaly.jl",
       "codeRepository": "https://github.com/pevnak/LodaAnomaly.jl",
       "url": "https://github.com/pevnak/LodaAnomaly.jl",
@@ -1976,7 +1916,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-20",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-16",
       "name": "saratrajput/UnsupervisedLearningInEvolvingEnvironments",
       "codeRepository": "https://github.com/saratrajput/UnsupervisedLearningInEvolvingEnvironments",
       "url": "https://github.com/saratrajput/UnsupervisedLearningInEvolvingEnvironments",
@@ -1990,7 +1930,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-21",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-17",
       "name": "selimfirat/pysad",
       "codeRepository": "https://github.com/selimfirat/pysad",
       "url": "https://github.com/selimfirat/pysad",
@@ -2004,7 +1944,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-22",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-18",
       "name": "aws/random-cut-forest-by-aws",
       "codeRepository": "https://github.com/aws/random-cut-forest-by-aws",
       "url": "https://github.com/aws/random-cut-forest-by-aws",
@@ -2018,7 +1958,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-23",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-19",
       "name": "yzhao062/pyod",
       "codeRepository": "https://github.com/yzhao062/pyod",
       "url": "https://github.com/yzhao062/pyod",
@@ -2032,7 +1972,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-24",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-20",
       "name": "online-ml/river",
       "codeRepository": "https://github.com/online-ml/river",
       "url": "https://github.com/online-ml/river",
@@ -2046,7 +1986,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-25",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-21",
       "name": "Waikato/moa",
       "codeRepository": "https://github.com/Waikato/moa",
       "url": "https://github.com/Waikato/moa",
@@ -2060,7 +2000,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-26",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-22",
       "name": "adaptive-machine-learning/CapyMOA",
       "codeRepository": "https://github.com/adaptive-machine-learning/CapyMOA",
       "url": "https://github.com/adaptive-machine-learning/CapyMOA",
