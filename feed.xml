@@ -5,7 +5,106 @@
   <link href="https://raw.githubusercontent.com/selimfirat/awesome-streaming-anomaly-detection/main/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://github.com/selimfirat/awesome-streaming-anomaly-detection" rel="alternate" type="text/html"/>
   <id>https://github.com/selimfirat/awesome-streaming-anomaly-detection/feed.xml</id>
-  <updated>2026-12-15T22:16:17Z</updated>
+  <updated>2026-12-16T02:00:37Z</updated>
+  <entry>
+    <title>Catching Every Ripple: Enhanced Anomaly Awareness via Dynamic Concept Adaptation</title>
+    <link href="https://doi.org/10.1109/tpami.2026.3682661" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-streaming-anomaly-detection#arxiv:2604.14726</id>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <category term="Deep Metric, EVT &amp; Framework Foundations"/>
+    <summary>Uses a hypernetwork for on-the-fly parameter shifting and a dynamic threshold optimizer to adapt online anomaly detectors to concept drift without retraining. Venue: IEEE Transactions on Pattern Analysis and Machine Intelligence (2026) | Citations: 8 | Code: https://github.com/YuzeHao2023/daily-arxiv-ai4cheme</summary>
+    <author><name>Jiaqi Zhu, Shaofeng Cai, Jie Chen, Fang Yi Deng, Beng Chin Ooi et al.</name></author>
+  </entry>
+  <entry>
+    <title>Weighted isolation and random cut forests for anomaly detection</title>
+    <link href="https://doi.org/10.1007/s11634-026-00688-3" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-streaming-anomaly-detection#arxiv:2202.01891</id>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <category term="Tree, Sketch &amp; Ensemble Streaming Detectors"/>
+    <summary>Introduces a geometric density measure to weight split values in Isolation Forests and Robust Random Cut Forests for improved streaming time-series anomaly detection. Venue: Advances in Data Analysis and Classification (2026) | Citations: 6</summary>
+    <author><name>Sijin Yeom, Jae-Hun Jung</name></author>
+  </entry>
+  <entry>
+    <title>Evolving Proxy Kills Drift: Data-Efficient Streaming Time Series Anomaly Detection</title>
+    <link href="https://doi.org/10.1145/3774904.3792440" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-streaming-anomaly-detection#doi:10.1145/3774904.3792440</id>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <category term="Time-Series &amp; Subsequence Stream Detectors"/>
+    <summary>Synthesizes a compact evolving proxy of historical windows and activates lightweight parameter updates for memory-bounded streaming time-series anomaly detection. Venue: International World Wide Web Conference (WWW) (2026) | Citations: 6 | Code: https://github.com/WqingWei/DESS</summary>
+    <author><name>Qing Wei, Hao Miao, Yan Li Zhao, Kai Zheng, Bin Yang et al.</name></author>
+  </entry>
+  <entry>
+    <title>OnlineBootKNN: An Unsupervised Framework for Detecting Anomalies in Spectral Data Streams</title>
+    <link href="https://doi.org/10.1609/aaai.v40i18.38611" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-streaming-anomaly-detection#doi:10.1609/aaai.v40i18.38611</id>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <category term="Density, Distance &amp; Subspace Stream Detectors"/>
+    <summary>Combines k-nearest neighbors with online bootstrapping and z-score testing to detect and attribute anomalies in multivariate spectral data streams in real time. Venue: Proceedings of the AAAI Conference on Artificial Intelligence (2026) | Citations: 2</summary>
+    <author><name>Nicolas Rojas Varela, Julien Ah-Pine, Engelbert Mephu Nguifo</name></author>
+  </entry>
+  <entry>
+    <title>Multi-Aspect Mining and Anomaly Detection for Heterogeneous Tensor Streams</title>
+    <link href="https://doi.org/10.1145/3774904.3792175" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-streaming-anomaly-detection#arxiv:2602.04917</id>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <category term="Density, Distance &amp; Subspace Stream Detectors"/>
+    <summary>Continuously summarizes heterogeneous categorical and continuous event tensor streams using Gaussian process priors for constant-time group anomaly detection. Venue: International World Wide Web Conference (WWW) (2026) | Citations: 2 | Code: https://github.com/kaki005/HeteroComp</summary>
+    <author><name>Soshi Kakio, Yasuko Matsubara, Ren Fujiwara, Yasushi Sakurai</name></author>
+  </entry>
+  <entry>
+    <title>ARES: Anomaly Recognition Model For Edge Streams</title>
+    <link href="https://doi.org/10.1145/3770854.3780242" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-streaming-anomaly-detection#arxiv:2511.22078</id>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <category term="Graph &amp; Edge-Stream Anomaly Detection"/>
+    <summary>Combines graph neural network node-edge embeddings with Half-Space Trees to detect spike and burst anomalies in dynamic edge streams under concept drift. Venue: ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD) (2026) | Citations: 2 | Code: https://github.com/AnomalyRecognitionModelForEdgeStreams/ARES</summary>
+    <author><name>Simone Mungari, Albert Bifet, Giuseppe Manco, Bernhard Pfahringer</name></author>
+  </entry>
+  <entry>
+    <title>In a Streaming World, Should You Stand Still- A Comprehensive Benchmark of Anomaly Detection in Streams</title>
+    <link href="https://doi.org/10.1145/3770855.3817495" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-streaming-anomaly-detection#arxiv:2609.39215</id>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <category term="Time-Series &amp; Subsequence Stream Detectors"/>
+    <summary>Benchmarks streaming versus static time-series anomaly detectors under a unified online evaluation protocol and introduces the TSB-drift distribution-drift dataset. Venue: ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD) (2026) | Citations: 1 | Code: https://github.com/magaliparrino/StrAD</summary>
+    <author><name>Magali Parrino, Antoine Ajenjo, Emmanuel Remy, Pierre Stephan, Pierre P. Senellart et al.</name></author>
+  </entry>
+  <entry>
+    <title>Anomaly Detection of Interaction Behaviors in Streaming Graphs</title>
+    <link href="https://doi.org/10.1145/3774904.3792282" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-streaming-anomaly-detection#doi:10.1145/3774904.3792282</id>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <category term="Graph &amp; Edge-Stream Anomaly Detection"/>
+    <summary>Extends High-Order Count-Min Sketches with an interaction willingness metric to detect dense and counter-type anomalous interactions in streaming graphs in constant time and space. Venue: International World Wide Web Conference (WWW) (2026) | Citations: 1</summary>
+    <author><name>Shuai Ren, Fan Zhang, Bolin Wang, Xiang Hui Zhao, Zhihong Tian</name></author>
+  </entry>
+  <entry>
+    <title>Adaptive drift aware continual learning with pool-based model reuse for time series applications</title>
+    <link href="https://doi.org/10.1016/j.knosys.2026.116530" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-streaming-anomaly-detection#doi:10.1016/j.knosys.2026.116530</id>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <category term="Time-Series &amp; Subsequence Stream Detectors"/>
+    <summary>Classifies sudden, incremental, and recurrent concept drift online to coordinate retraining, fine-tuning, and bounded pool-based model reuse for streaming time-series anomaly detection. Venue: Knowledge-Based Systems (2026) | Citations: 1</summary>
+    <author><name>Danlei Li, Mingyu Fan, Nirmal‐Kumar C. Nair, Kevin I‐Kai Wang</name></author>
+  </entry>
+  <entry>
+    <title>Streaming Semi-Supervised Adaptive Isolation Forest</title>
+    <link href="https://doi.org/10.1145/3799682.3840949" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-streaming-anomaly-detection#doi:10.1145/3799682.3840949</id>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <category term="Tree, Sketch &amp; Ensemble Streaming Detectors"/>
+    <summary>Extends Adaptive Isolation Forest to partially labeled evolving streams using discrimination-power tree weighting, tree replacement, and active path-length disagreement querying. Venue: ACM International Conference on Information and Knowledge Management (CIKM) (2026) | Citations: 0</summary>
+    <author><name>J. Liu, Guilherme Weigert Cassales, Fei Tony Liu, Sławomir Nowaczyk, Bernhard Pfahringer et al.</name></author>
+  </entry>
+  <entry>
+    <title>SCALE: Style-Causal Disentanglement with Adaptive Lifelong Expert for Online Latent-domain Anomaly Detection</title>
+    <link href="https://doi.org/10.1145/3770855.3817912" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-streaming-anomaly-detection#doi:10.1145/3770855.3817912</id>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <category term="Deep Metric, EVT &amp; Framework Foundations"/>
+    <summary>Disentangles domain-invariant causal features from style features in a single-pass stream with an expandable expert pool to separate latent domain shift from true anomalies. Venue: ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD) (2026) | Citations: 0</summary>
+    <author><name>Yimeng Lu, Yifei Gao, Tian Lan, Yingyuan Yang, Wenjun He et al.</name></author>
+  </entry>
   <entry>
     <title>IDK-S: Incremental Distributional Kernel for Streaming Anomaly Detection</title>
     <link href="https://doi.org/10.1609/aaai.v40i19.38642" rel="alternate"/>
@@ -39,7 +138,7 @@
     <id>https://github.com/selimfirat/awesome-streaming-anomaly-detection#doi:10.1145/3485447.3512221</id>
     <updated>2026-12-15T00:00:00Z</updated>
     <category term="Deep Metric, EVT &amp; Framework Foundations"/>
-    <summary>Pairs a denoising autoencoder with a fixed-size FIFO memory module to handle concept drift and poison-resistant streaming anomaly scoring. Venue: International World Wide Web Conference (WWW) (2022) | Citations: 67</summary>
+    <summary>Pairs a denoising autoencoder with a fixed-size FIFO memory module to handle concept drift and poison-resistant streaming anomaly scoring. Venue: International World Wide Web Conference (WWW) (2022) | Citations: 67 | Code: https://github.com/Stream-AD/MemStream</summary>
     <author><name>Siddharth Bhatia, Arjit Jain, Shivin Srivastava, Kenji Kawaguchi, Bryan Hooi</name></author>
   </entry>
   <entry>
@@ -120,7 +219,7 @@
     <id>https://github.com/selimfirat/awesome-streaming-anomaly-detection#doi:10.1145/3437963.3441823</id>
     <updated>2026-12-15T00:00:00Z</updated>
     <category term="Time-Series &amp; Subsequence Stream Detectors"/>
-    <summary>Extracts local fluctuation features and applies two-step Extreme Value Theory smoothing for fast unsupervised online time-series anomaly detection. Venue: ACM International Conference on Web Search and Data Mining (WSDM) (2021) | Citations: 59</summary>
+    <summary>Extracts local fluctuation features and applies two-step Extreme Value Theory smoothing for fast unsupervised online time-series anomaly detection. Venue: ACM International Conference on Web Search and Data Mining (WSDM) (2021) | Citations: 59 | Code: https://github.com/jlidw/FluxEV</summary>
     <author><name>Jia Li, Shimin Di, Yanyan Shen, Lei Chen</name></author>
   </entry>
   <entry>
@@ -209,7 +308,7 @@
     <id>https://github.com/selimfirat/awesome-streaming-anomaly-detection#doi:10.14722/ndss.2018.23204</id>
     <updated>2026-12-15T00:00:00Z</updated>
     <category term="Deep Metric, EVT &amp; Framework Foundations"/>
-    <summary>Trains an online ensemble of lightweight autoencoders over clustered packet-feature subsets for unsupervised real-time network intrusion detection. Venue: Network and Distributed System Security Symposium (2018) | Citations: 2241</summary>
+    <summary>Trains an online ensemble of lightweight autoencoders over clustered packet-feature subsets for unsupervised real-time network intrusion detection. Venue: Network and Distributed System Security Symposium (2018) | Citations: 2241 | Code: https://github.com/ymirsky/Kitsune-py</summary>
     <author><name>Yisroel Mirsky, Tomer Doitshman, Yuval Elovici, Asaf Shabtai</name></author>
   </entry>
   <entry>
@@ -227,7 +326,7 @@
     <id>https://github.com/selimfirat/awesome-streaming-anomaly-detection#doi:10.1109/icdm.2018.00117</id>
     <updated>2026-12-15T00:00:00Z</updated>
     <category term="Graph &amp; Edge-Stream Anomaly Detection"/>
-    <summary>Uses rate-adjusted reservoir sampling and personalized PageRank random walks to detect bridge and burst anomalies in dynamic edge streams in sublinear space. Venue: Proceedings (2018) | Citations: 118</summary>
+    <summary>Uses rate-adjusted reservoir sampling and personalized PageRank random walks to detect bridge and burst anomalies in dynamic edge streams in sublinear space. Venue: Proceedings (2018) | Citations: 118 | Code: https://github.com/dhivyaeswaran/sedanspot</summary>
     <author><name>Dhivya Eswaran, Christos Faloutsos</name></author>
   </entry>
   <entry>
@@ -354,104 +453,5 @@
     <category term="Density, Distance &amp; Subspace Stream Detectors"/>
     <summary>Applies minimal probing in reverse chronological order and lifespan-aware pruning to scale sliding-window distance outlier detection to high-volume streams. Venue: IEEE International Conference on Data Engineering (ICDE) (2014) | Citations: 149 | Code: https://github.com/emanuel-metzenthin/KELOS-on-Kafka</summary>
     <author><name>Lei Cao, Di Yang, Qingyang Wang, Yanwei Yu, Jiayuan Wang et al.</name></author>
-  </entry>
-  <entry>
-    <title>Anomaly detection based on eccentricity analysis</title>
-    <link href="https://doi.org/10.1109/eals.2014.7009497" rel="alternate"/>
-    <id>https://github.com/selimfirat/awesome-streaming-anomaly-detection#doi:10.1109/eals.2014.7009497</id>
-    <updated>2026-12-15T00:00:00Z</updated>
-    <category term="Density, Distance &amp; Subspace Stream Detectors"/>
-    <summary>Computes recursive typicality and eccentricity from running mean and variance without parametric distribution assumptions or stored windows. Venue: IEEE Symposium on Evolving and Autonomous Learning Systems (EALS) (2014) | Citations: 135 | Code: https://github.com/saratrajput/UnsupervisedLearningInEvolvingEnvironments</summary>
-    <author><name>Plamen Parvanov Angelov</name></author>
-  </entry>
-  <entry>
-    <title>RS-Forest: A Rapid Density Estimator for Streaming Anomaly Detection</title>
-    <link href="https://doi.org/10.1109/icdm.2014.45" rel="alternate"/>
-    <id>https://github.com/selimfirat/awesome-streaming-anomaly-detection#doi:10.1109/icdm.2014.45</id>
-    <updated>2026-12-15T00:00:00Z</updated>
-    <category term="Tree, Sketch &amp; Ensemble Streaming Detectors"/>
-    <summary>Builds randomized space trees with dual-window node mass profiles to estimate multivariate density and score streaming anomalies in constant time. Venue: Proceedings (2014) | Citations: 112</summary>
-    <author><name>Ke Wu, Kun Zhang, Wei Fan, Andrea Edwards, Philip S. Yu</name></author>
-  </entry>
-  <entry>
-    <title>An Anomaly Detection Approach Based on Isolation Forest Algorithm for Streaming Data using Sliding Window</title>
-    <link href="https://doi.org/10.3182/20130902-3-cn-3020.00044" rel="alternate"/>
-    <id>https://github.com/selimfirat/awesome-streaming-anomaly-detection#doi:10.3182/20130902-3-cn-3020.00044</id>
-    <updated>2026-12-15T00:00:00Z</updated>
-    <category term="Tree, Sketch &amp; Ensemble Streaming Detectors"/>
-    <summary>Adapts Isolation Forest to streaming data by rebuilding the ensemble on a sliding window whenever the observed anomaly rate signals concept drift. Venue: IFAC Proceedings Volumes (2013) | Citations: 429</summary>
-    <author><name>Zhiguo Ding, Minrui Fei</name></author>
-  </entry>
-  <entry>
-    <title>Online Learning and Sequential Anomaly Detection in Trajectories</title>
-    <link href="https://doi.org/10.1109/tpami.2013.172" rel="alternate"/>
-    <id>https://github.com/selimfirat/awesome-streaming-anomaly-detection#doi:10.1109/tpami.2013.172</id>
-    <updated>2026-12-15T00:00:00Z</updated>
-    <category term="Time-Series &amp; Subsequence Stream Detectors"/>
-    <summary>Uses conformal prediction with sequential Hausdorff distance nonconformity measures to detect anomalous trajectories online with calibrated false-alarm bounds. Venue: IEEE Transactions on Pattern Analysis and Machine Intelligence (2013) | Citations: 231</summary>
-    <author><name>Rikard Laxhammar, Göran Falkman</name></author>
-  </entry>
-  <entry>
-    <title>AnyOut: Anytime Outlier Detection on Streaming Data</title>
-    <link href="https://doi.org/10.1007/978-3-642-29038-1_18" rel="alternate"/>
-    <id>https://github.com/selimfirat/awesome-streaming-anomaly-detection#doi:10.1007/978-3-642-29038-1_18</id>
-    <updated>2026-12-15T00:00:00Z</updated>
-    <category term="Density, Distance &amp; Subspace Stream Detectors"/>
-    <summary>Uses a hierarchical ClusTree index to refine cluster-based outlier scores progressively according to the available per-point time budget. Venue: Lecture Notes in Computer Science (2012) | Citations: 101</summary>
-    <author><name>Ira Assent, Philipp Kranen, Corinna Baldauf, Thomas Seidl</name></author>
-  </entry>
-  <entry>
-    <title>Probabilistic reasoning for streaming anomaly detection</title>
-    <link href="https://doi.org/10.1109/ssp.2012.6319708" rel="alternate"/>
-    <id>https://github.com/selimfirat/awesome-streaming-anomaly-detection#doi:10.1109/ssp.2012.6319708</id>
-    <updated>2026-12-15T00:00:00Z</updated>
-    <category term="Time-Series &amp; Subsequence Stream Detectors"/>
-    <summary>Weights exponentially weighted moving average updates by each observation's Gaussian likelihood so sudden anomalies do not corrupt baseline tracking. Venue: IEEE Statistical Signal Processing Workshop (SSP) (2012) | Citations: 70</summary>
-    <author><name>Kevin M. Carter, William Streilein</name></author>
-  </entry>
-  <entry>
-    <title>Statistical techniques for online anomaly detection in data centers</title>
-    <link href="https://doi.org/10.1109/inm.2011.5990537" rel="alternate"/>
-    <id>https://github.com/selimfirat/awesome-streaming-anomaly-detection#doi:10.1109/inm.2011.5990537</id>
-    <updated>2026-12-15T00:00:00Z</updated>
-    <category term="Time-Series &amp; Subsequence Stream Detectors"/>
-    <summary>Computes multinomial relative entropy between windowed telemetry histograms to detect online anomalies in data center monitoring streams. Venue: IFIP/IEEE International Symposium on Integrated Network Management (IM) (2011) | Citations: 226</summary>
-    <author><name>Chengwei Wang, Krishnamurthy Viswanathan, Choudur K. Lakshminarayan, Vanish Talwar, Wade Satterfield et al.</name></author>
-  </entry>
-  <entry>
-    <title>Continuous monitoring of distance-based outliers over data streams</title>
-    <link href="https://doi.org/10.1109/icde.2011.5767923" rel="alternate"/>
-    <id>https://github.com/selimfirat/awesome-streaming-anomaly-detection#doi:10.1109/icde.2011.5767923</id>
-    <updated>2026-12-15T00:00:00Z</updated>
-    <category term="Density, Distance &amp; Subspace Stream Detectors"/>
-    <summary>Accelerates sliding-window distance-based outlier detection by grouping dense inliers into evolving micro-clusters to prune range queries. Venue: IEEE International Conference on Data Engineering (ICDE) (2011) | Citations: 208</summary>
-    <author><name>Maria Kontaki, Anastasios Gounaris, Apostolos N. Papadopoulos, Kostas Tsichlas, Yannis Manolopoulos</name></author>
-  </entry>
-  <entry>
-    <title>Fast anomaly detection for streaming data</title>
-    <link href="https://doi.org/10.5591/978-1-57735-516-8/ijcai11-254" rel="alternate"/>
-    <id>https://github.com/selimfirat/awesome-streaming-anomaly-detection#doi:10.5591/978-1-57735-516-8/ijcai11-254</id>
-    <updated>2026-12-15T00:00:00Z</updated>
-    <category term="Tree, Sketch &amp; Ensemble Streaming Detectors"/>
-    <summary>Introduces Half-Space Trees, an ensemble of random binary trees that tracks mass profiles across sliding windows in constant amortized time and bounded memory. Venue: FedUni ResearchOnline (Federation University Australia) (2011) | Citations: 204</summary>
-    <author><name>Swee Chuan Tan, Kai Ming Ting, Liu, Fei</name></author>
-  </entry>
-  <entry>
-    <title>Data stream anomaly detection through principal subspace tracking</title>
-    <link href="https://doi.org/10.1145/1774088.1774434" rel="alternate"/>
-    <id>https://github.com/selimfirat/awesome-streaming-anomaly-detection#doi:10.1145/1774088.1774434</id>
-    <updated>2026-12-15T00:00:00Z</updated>
-    <category term="Density, Distance &amp; Subspace Stream Detectors"/>
-    <summary>Tracks the dominant principal subspace of multivariate data streams incrementally with adaptive rank selection to flag subspace anomalies. Venue: ACM Symposium on Applied Computing (2010) | Citations: 45</summary>
-    <author><name>Pedro Henriques dos Santos Teixeira, Ruy Luiz Milidiú</name></author>
-  </entry>
-  <entry>
-    <title>Incremental Local Outlier Detection for Data Streams</title>
-    <link href="https://doi.org/10.1109/cidm.2007.368917" rel="alternate"/>
-    <id>https://github.com/selimfirat/awesome-streaming-anomaly-detection#doi:10.1109/cidm.2007.368917</id>
-    <updated>2026-12-15T00:00:00Z</updated>
-    <category term="Density, Distance &amp; Subspace Stream Detectors"/>
-    <summary>Updates k-nearest-neighbor graphs and local outlier factor scores incrementally as points arrive in or expire from a data stream. Venue: IEEE Symposium on Computational Intelligence and Data Mining (CIDM) (2007) | Citations: 495</summary>
-    <author><name>Dragoljub Pokrajac, Aleksandar M Lazarević, Longin Jan Latecki</name></author>
   </entry>
 </feed>

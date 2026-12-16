@@ -7,7 +7,7 @@
       "name": "Awesome Streaming Anomaly Detection",
       "description": "Curated, weekly-updated list of papers, benchmarks, and open-source repos on streaming and online anomaly detection (PySAD, RRCF, MIDAS, xStream, SAND, DAMP).",
       "url": "https://github.com/selimfirat/awesome-streaming-anomaly-detection",
-      "dateModified": "2026-12-15",
+      "dateModified": "2026-12-16",
       "license": "https://creativecommons.org/publicdomain/zero/1.0/",
       "keywords": [
         "streaming-anomaly-detection",
@@ -394,6 +394,27 @@
     {
       "@type": "ScholarlyArticle",
       "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-15",
+      "name": "Weighted isolation and random cut forests for anomaly detection",
+      "headline": "Weighted isolation and random cut forests for anomaly detection",
+      "datePublished": "2026",
+      "isPartOf": {
+        "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#dataset"
+      },
+      "about": "Tree, Sketch & Ensemble Streaming Detectors",
+      "description": "Introduces a geometric density measure to weight split values in Isolation Forests and Robust Random Cut Forests for improved streaming time-series anomaly detection.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CiteAction",
+        "userInteractionCount": 6
+      },
+      "url": "https://doi.org/10.1007/s11634-026-00688-3",
+      "sameAs": "https://doi.org/10.1007/s11634-026-00688-3",
+      "identifier": "https://doi.org/10.1007/s11634-026-00688-3",
+      "publication": "Advances in Data Analysis and Classification"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-16",
       "name": "STREamRHF: Tree-Based Unsupervised Anomaly Detection for Data Streams",
       "headline": "STREamRHF: Tree-Based Unsupervised Anomaly Detection for Data Streams",
       "datePublished": "2022",
@@ -414,7 +435,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-16",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-17",
       "name": "Robust Anomaly Detection via Sequential Ensemble Learning",
       "headline": "Robust Anomaly Detection via Sequential Ensemble Learning",
       "datePublished": "2020",
@@ -435,7 +456,28 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-17",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-18",
+      "name": "Streaming Semi-Supervised Adaptive Isolation Forest",
+      "headline": "Streaming Semi-Supervised Adaptive Isolation Forest",
+      "datePublished": "2026",
+      "isPartOf": {
+        "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#dataset"
+      },
+      "about": "Tree, Sketch & Ensemble Streaming Detectors",
+      "description": "Extends Adaptive Isolation Forest to partially labeled evolving streams using discrimination-power tree weighting, tree replacement, and active path-length disagreement querying.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CiteAction",
+        "userInteractionCount": 0
+      },
+      "url": "https://doi.org/10.1145/3799682.3840949",
+      "sameAs": "https://doi.org/10.1145/3799682.3840949",
+      "identifier": "https://doi.org/10.1145/3799682.3840949",
+      "publication": "ACM International Conference on Information and Knowledge Management (CIKM)"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-19",
       "name": "Robust Random Cut Forest Based Anomaly Detection on Streams",
       "headline": "Robust Random Cut Forest Based Anomaly Detection on Streams",
       "datePublished": "2016",
@@ -455,7 +497,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-18",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-20",
       "name": "Incremental Local Outlier Detection for Data Streams",
       "headline": "Incremental Local Outlier Detection for Data Streams",
       "datePublished": "2007",
@@ -476,7 +518,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-19",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-21",
       "name": "On-Line Unsupervised Outlier Detection Using Finite Mixtures with Discounting Learning Algorithms",
       "headline": "On-Line Unsupervised Outlier Detection Using Finite Mixtures with Discounting Learning Algorithms",
       "datePublished": "2004",
@@ -493,11 +535,12 @@
       "url": "https://doi.org/10.1023/b:dami.0000023676.72185.7c",
       "sameAs": "https://doi.org/10.1023/b:dami.0000023676.72185.7c",
       "identifier": "https://doi.org/10.1023/b:dami.0000023676.72185.7c",
-      "publication": "Data Mining and Knowledge Discovery"
+      "publication": "Data Mining and Knowledge Discovery",
+      "codeRepository": "https://github.com/monochromegane/smartsifter"
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-20",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-22",
       "name": "Detecting distance-based outliers in streams of data",
       "headline": "Detecting distance-based outliers in streams of data",
       "datePublished": "2007",
@@ -518,7 +561,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-21",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-23",
       "name": "Continuous monitoring of distance-based outliers over data streams",
       "headline": "Continuous monitoring of distance-based outliers over data streams",
       "datePublished": "2011",
@@ -539,7 +582,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-22",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-24",
       "name": "Fast Memory Efficient Local Outlier Detection in Data Streams",
       "headline": "Fast Memory Efficient Local Outlier Detection in Data Streams",
       "datePublished": "2016",
@@ -560,7 +603,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-23",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-25",
       "name": "Scalable distance-based outlier detection over high-volume data streams",
       "headline": "Scalable distance-based outlier detection over high-volume data streams",
       "datePublished": "2014",
@@ -582,7 +625,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-24",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-26",
       "name": "Anomaly detection based on eccentricity analysis",
       "headline": "Anomaly detection based on eccentricity analysis",
       "datePublished": "2014",
@@ -604,7 +647,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-25",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-27",
       "name": "Sliding Window-Based Fault Detection From High-Dimensional Data Streams",
       "headline": "Sliding Window-Based Fault Detection From High-Dimensional Data Streams",
       "datePublished": "2016",
@@ -625,7 +668,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-26",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-28",
       "name": "DILOF: Effective and Memory Efficient Local Outlier Detection in Data Streams",
       "headline": "DILOF: Effective and Memory Efficient Local Outlier Detection in Data Streams",
       "datePublished": "2018",
@@ -646,7 +689,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-27",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-29",
       "name": "AnyOut: Anytime Outlier Detection on Streaming Data",
       "headline": "AnyOut: Anytime Outlier Detection on Streaming Data",
       "datePublished": "2012",
@@ -667,7 +710,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-28",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-30",
       "name": "Real-time distance-based outlier detection in data streams",
       "headline": "Real-time distance-based outlier detection in data streams",
       "datePublished": "2020",
@@ -688,7 +731,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-29",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-31",
       "name": "Expected similarity estimation for large-scale batch and streaming anomaly detection",
       "headline": "Expected similarity estimation for large-scale batch and streaming anomaly detection",
       "datePublished": "2016",
@@ -709,7 +752,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-30",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-32",
       "name": "NETS: extremely fast outlier detection from a data stream via set-based processing",
       "headline": "NETS: extremely fast outlier detection from a data stream via set-based processing",
       "datePublished": "2019",
@@ -731,7 +774,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-31",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-33",
       "name": "Scalable Kernel Density Estimation-based Local Outlier Detection over Large Data Streams",
       "headline": "Scalable Kernel Density Estimation-based Local Outlier Detection over Large Data Streams",
       "datePublished": "2019",
@@ -753,7 +796,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-32",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-34",
       "name": "Online Anomaly Detection With Minimax Optimal Density Estimation in Nonstationary Environments",
       "headline": "Online Anomaly Detection With Minimax Optimal Density Estimation in Nonstationary Environments",
       "datePublished": "2017",
@@ -774,7 +817,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-33",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-35",
       "name": "Data stream anomaly detection through principal subspace tracking",
       "headline": "Data stream anomaly detection through principal subspace tracking",
       "datePublished": "2010",
@@ -795,7 +838,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-34",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-36",
       "name": "An adaptive algorithm for anomaly and novelty detection in evolving data streams",
       "headline": "An adaptive algorithm for anomaly and novelty detection in evolving data streams",
       "datePublished": "2018",
@@ -816,7 +859,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-35",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-37",
       "name": "Ultrafast Local Outlier Detection from a Data Stream with Stationary Region Skipping",
       "headline": "Ultrafast Local Outlier Detection from a Data Stream with Stationary Region Skipping",
       "datePublished": "2020",
@@ -838,7 +881,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-36",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-38",
       "name": "An incremental and approximate local outlier probability algorithm for intrusion detection and its evaluation",
       "headline": "An incremental and approximate local outlier probability algorithm for intrusion detection and its evaluation",
       "datePublished": "2016",
@@ -859,7 +902,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-37",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-39",
       "name": "InQMAD: Incremental Quantum Measurement Anomaly Detection",
       "headline": "InQMAD: Incremental Quantum Measurement Anomaly Detection",
       "datePublished": "2022",
@@ -881,7 +924,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-38",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-40",
       "name": "IDK-S: Incremental Distributional Kernel for Streaming Anomaly Detection",
       "headline": "IDK-S: Incremental Distributional Kernel for Streaming Anomaly Detection",
       "datePublished": "2026",
@@ -902,7 +945,50 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-39",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-41",
+      "name": "Multi-Aspect Mining and Anomaly Detection for Heterogeneous Tensor Streams",
+      "headline": "Multi-Aspect Mining and Anomaly Detection for Heterogeneous Tensor Streams",
+      "datePublished": "2026",
+      "isPartOf": {
+        "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#dataset"
+      },
+      "about": "Density, Distance & Subspace Stream Detectors",
+      "description": "Continuously summarizes heterogeneous categorical and continuous event tensor streams using Gaussian process priors for constant-time group anomaly detection.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CiteAction",
+        "userInteractionCount": 2
+      },
+      "url": "https://doi.org/10.1145/3774904.3792175",
+      "sameAs": "https://doi.org/10.1145/3774904.3792175",
+      "identifier": "https://doi.org/10.1145/3774904.3792175",
+      "publication": "International World Wide Web Conference (WWW)",
+      "codeRepository": "https://github.com/kaki005/HeteroComp"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-42",
+      "name": "OnlineBootKNN: An Unsupervised Framework for Detecting Anomalies in Spectral Data Streams",
+      "headline": "OnlineBootKNN: An Unsupervised Framework for Detecting Anomalies in Spectral Data Streams",
+      "datePublished": "2026",
+      "isPartOf": {
+        "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#dataset"
+      },
+      "about": "Density, Distance & Subspace Stream Detectors",
+      "description": "Combines k-nearest neighbors with online bootstrapping and z-score testing to detect and attribute anomalies in multivariate spectral data streams in real time.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CiteAction",
+        "userInteractionCount": 2
+      },
+      "url": "https://doi.org/10.1609/aaai.v40i18.38611",
+      "sameAs": "https://doi.org/10.1609/aaai.v40i18.38611",
+      "identifier": "https://doi.org/10.1609/aaai.v40i18.38611",
+      "publication": "Proceedings of the AAAI Conference on Artificial Intelligence"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-43",
       "name": "SDOstream: Low-Density Models for Streaming Outlier Detection",
       "headline": "SDOstream: Low-Density Models for Streaming Outlier Detection",
       "datePublished": "2020",
@@ -922,7 +1008,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-40",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-44",
       "name": "Online Outlier Detection in Sensor Data Using Non-Parametric Models",
       "headline": "Online Outlier Detection in Sensor Data Using Non-Parametric Models",
       "datePublished": "2006",
@@ -942,7 +1028,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-41",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-45",
       "name": "Robust Anomaly Detection for Multivariate Time Series through Stochastic Recurrent Neural Network",
       "headline": "Robust Anomaly Detection for Multivariate Time Series through Stochastic Recurrent Neural Network",
       "datePublished": "2019",
@@ -963,7 +1049,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-42",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-46",
       "name": "Detecting Spacecraft Anomalies Using LSTMs and Nonparametric Dynamic Thresholding",
       "headline": "Detecting Spacecraft Anomalies Using LSTMs and Nonparametric Dynamic Thresholding",
       "datePublished": "2018",
@@ -984,7 +1070,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-43",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-47",
       "name": "Unsupervised real-time anomaly detection for streaming data",
       "headline": "Unsupervised real-time anomaly detection for streaming data",
       "datePublished": "2017",
@@ -1006,7 +1092,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-44",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-48",
       "name": "Matrix Profile I: All Pairs Similarity Joins for Time Series: A Unifying View That Includes Motifs, Discords and Shapelets",
       "headline": "Matrix Profile I: All Pairs Similarity Joins for Time Series: A Unifying View That Includes Motifs, Discords and Shapelets",
       "datePublished": "2016",
@@ -1027,7 +1113,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-45",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-49",
       "name": "Time-Series Anomaly Detection Service at Microsoft",
       "headline": "Time-Series Anomaly Detection Service at Microsoft",
       "datePublished": "2019",
@@ -1048,7 +1134,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-46",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-50",
       "name": "Generic and Scalable Framework for Automated Time-series Anomaly Detection",
       "headline": "Generic and Scalable Framework for Automated Time-series Anomaly Detection",
       "datePublished": "2015",
@@ -1069,7 +1155,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-47",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-51",
       "name": "Current Time Series Anomaly Detection Benchmarks are Flawed and are Creating the Illusion of Progress",
       "headline": "Current Time Series Anomaly Detection Benchmarks are Flawed and are Creating the Illusion of Progress",
       "datePublished": "2021",
@@ -1090,7 +1176,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-48",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-52",
       "name": "A unifying framework for detecting outliers and change points from time series",
       "headline": "A unifying framework for detecting outliers and change points from time series",
       "datePublished": "2006",
@@ -1111,7 +1197,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-49",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-53",
       "name": "The Elephant in the Room: Towards A Reliable Time-Series Anomaly Detection Benchmark",
       "headline": "The Elephant in the Room: Towards A Reliable Time-Series Anomaly Detection Benchmark",
       "datePublished": "2024",
@@ -1132,7 +1218,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-50",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-54",
       "name": "Automatic Anomaly Detection in the Cloud Via Statistical Learning",
       "headline": "Automatic Anomaly Detection in the Cloud Via Statistical Learning",
       "datePublished": "2017",
@@ -1153,7 +1239,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-51",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-55",
       "name": "TSB-UAD: an end-to-end benchmark suite for univariate time-series anomaly detection",
       "headline": "TSB-UAD: an end-to-end benchmark suite for univariate time-series anomaly detection",
       "datePublished": "2022",
@@ -1175,7 +1261,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-52",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-56",
       "name": "Online Learning and Sequential Anomaly Detection in Trajectories",
       "headline": "Online Learning and Sequential Anomaly Detection in Trajectories",
       "datePublished": "2013",
@@ -1196,7 +1282,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-53",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-57",
       "name": "Statistical techniques for online anomaly detection in data centers",
       "headline": "Statistical techniques for online anomaly detection in data centers",
       "datePublished": "2011",
@@ -1217,7 +1303,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-54",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-58",
       "name": "SAND: streaming subsequence anomaly detection",
       "headline": "SAND: streaming subsequence anomaly detection",
       "datePublished": "2021",
@@ -1239,7 +1325,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-55",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-59",
       "name": "Unsupervised Anomaly Detection in Stream Data with Online Evolving Spiking Neural Networks",
       "headline": "Unsupervised Anomaly Detection in Stream Data with Online Evolving Spiking Neural Networks",
       "datePublished": "2021",
@@ -1260,7 +1346,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-56",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-60",
       "name": "Advances in Time-Series Anomaly Detection: Algorithms, Benchmarks, and Evaluation Measures",
       "headline": "Advances in Time-Series Anomaly Detection: Algorithms, Benchmarks, and Evaluation Measures",
       "datePublished": "2025",
@@ -1281,7 +1367,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-57",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-61",
       "name": "Probabilistic reasoning for streaming anomaly detection",
       "headline": "Probabilistic reasoning for streaming anomaly detection",
       "datePublished": "2012",
@@ -1302,7 +1388,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-58",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-62",
       "name": "KAN-AD: Time Series Anomaly Detection with Kolmogorov-Arnold Networks",
       "headline": "KAN-AD: Time Series Anomaly Detection with Kolmogorov-Arnold Networks",
       "datePublished": "2025",
@@ -1324,7 +1410,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-59",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-63",
       "name": "OneShotSTL: One-Shot Seasonal-Trend Decomposition For Online Time Series Anomaly Detection And Forecasting",
       "headline": "OneShotSTL: One-Shot Seasonal-Trend Decomposition For Online Time Series Anomaly Detection And Forecasting",
       "datePublished": "2023",
@@ -1346,7 +1432,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-60",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-64",
       "name": "FluxEV: A Fast and Effective Unsupervised Framework for Time-Series Anomaly Detection",
       "headline": "FluxEV: A Fast and Effective Unsupervised Framework for Time-Series Anomaly Detection",
       "datePublished": "2021",
@@ -1363,11 +1449,12 @@
       "url": "https://doi.org/10.1145/3437963.3441823",
       "sameAs": "https://doi.org/10.1145/3437963.3441823",
       "identifier": "https://doi.org/10.1145/3437963.3441823",
-      "publication": "ACM International Conference on Web Search and Data Mining (WSDM)"
+      "publication": "ACM International Conference on Web Search and Data Mining (WSDM)",
+      "codeRepository": "https://github.com/jlidw/FluxEV"
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-61",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-65",
       "name": "Conformal k-NN Anomaly Detector for Univariate Data Streams",
       "headline": "Conformal k-NN Anomaly Detector for Univariate Data Streams",
       "datePublished": "2017",
@@ -1388,7 +1475,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-62",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-66",
       "name": "DAMP: accurate time series anomaly detection on trillions of datapoints and ultra-fast arriving data streams",
       "headline": "DAMP: accurate time series anomaly detection on trillions of datapoints and ultra-fast arriving data streams",
       "datePublished": "2023",
@@ -1409,7 +1496,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-63",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-67",
       "name": "A Unifying Method for Outlier and Change Detection from Data Streams Based on Local Polynomial Fitting",
       "headline": "A Unifying Method for Outlier and Change Detection from Data Streams Based on Local Polynomial Fitting",
       "datePublished": "2007",
@@ -1430,7 +1517,72 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-64",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-68",
+      "name": "Evolving Proxy Kills Drift: Data-Efficient Streaming Time Series Anomaly Detection",
+      "headline": "Evolving Proxy Kills Drift: Data-Efficient Streaming Time Series Anomaly Detection",
+      "datePublished": "2026",
+      "isPartOf": {
+        "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#dataset"
+      },
+      "about": "Time-Series & Subsequence Stream Detectors",
+      "description": "Synthesizes a compact evolving proxy of historical windows and activates lightweight parameter updates for memory-bounded streaming time-series anomaly detection.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CiteAction",
+        "userInteractionCount": 6
+      },
+      "url": "https://doi.org/10.1145/3774904.3792440",
+      "sameAs": "https://doi.org/10.1145/3774904.3792440",
+      "identifier": "https://doi.org/10.1145/3774904.3792440",
+      "publication": "International World Wide Web Conference (WWW)",
+      "codeRepository": "https://github.com/WqingWei/DESS"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-69",
+      "name": "Adaptive drift aware continual learning with pool-based model reuse for time series applications",
+      "headline": "Adaptive drift aware continual learning with pool-based model reuse for time series applications",
+      "datePublished": "2026",
+      "isPartOf": {
+        "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#dataset"
+      },
+      "about": "Time-Series & Subsequence Stream Detectors",
+      "description": "Classifies sudden, incremental, and recurrent concept drift online to coordinate retraining, fine-tuning, and bounded pool-based model reuse for streaming time-series anomaly detection.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CiteAction",
+        "userInteractionCount": 1
+      },
+      "url": "https://doi.org/10.1016/j.knosys.2026.116530",
+      "sameAs": "https://doi.org/10.1016/j.knosys.2026.116530",
+      "identifier": "https://doi.org/10.1016/j.knosys.2026.116530",
+      "publication": "Knowledge-Based Systems"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-70",
+      "name": "In a Streaming World, Should You Stand Still- A Comprehensive Benchmark of Anomaly Detection in Streams",
+      "headline": "In a Streaming World, Should You Stand Still- A Comprehensive Benchmark of Anomaly Detection in Streams",
+      "datePublished": "2026",
+      "isPartOf": {
+        "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#dataset"
+      },
+      "about": "Time-Series & Subsequence Stream Detectors",
+      "description": "Benchmarks streaming versus static time-series anomaly detectors under a unified online evaluation protocol and introduces the TSB-drift distribution-drift dataset.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CiteAction",
+        "userInteractionCount": 1
+      },
+      "url": "https://doi.org/10.1145/3770855.3817495",
+      "sameAs": "https://doi.org/10.1145/3770855.3817495",
+      "identifier": "https://doi.org/10.1145/3770855.3817495",
+      "publication": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
+      "codeRepository": "https://github.com/magaliparrino/StrAD"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-71",
       "name": "Aberrant Behavior Detection in Time Series for Network Monitoring",
       "headline": "Aberrant Behavior Detection in Time Series for Network Monitoring",
       "datePublished": "2000",
@@ -1450,7 +1602,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-65",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-72",
       "name": "Fast Memory-efficient Anomaly Detection in Streaming Heterogeneous Graphs",
       "headline": "Fast Memory-efficient Anomaly Detection in Streaming Heterogeneous Graphs",
       "datePublished": "2016",
@@ -1471,7 +1623,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-66",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-73",
       "name": "Midas: Microcluster-Based Detector of Anomalies in Edge Streams",
       "headline": "Midas: Microcluster-Based Detector of Anomalies in Edge Streams",
       "datePublished": "2020",
@@ -1493,7 +1645,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-67",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-74",
       "name": "SedanSpot: Detecting Anomalies in Edge Streams",
       "headline": "SedanSpot: Detecting Anomalies in Edge Streams",
       "datePublished": "2018",
@@ -1510,11 +1662,12 @@
       "url": "https://doi.org/10.1109/icdm.2018.00117",
       "sameAs": "https://doi.org/10.1109/icdm.2018.00117",
       "identifier": "https://doi.org/10.1109/icdm.2018.00117",
-      "publication": "Proceedings"
+      "publication": "Proceedings",
+      "codeRepository": "https://github.com/dhivyaeswaran/sedanspot"
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-68",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-75",
       "name": "Sketch-Based Anomaly Detection in Streaming Graphs",
       "headline": "Sketch-Based Anomaly Detection in Streaming Graphs",
       "datePublished": "2023",
@@ -1536,7 +1689,50 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-69",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-76",
+      "name": "ARES: Anomaly Recognition Model For Edge Streams",
+      "headline": "ARES: Anomaly Recognition Model For Edge Streams",
+      "datePublished": "2026",
+      "isPartOf": {
+        "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#dataset"
+      },
+      "about": "Graph & Edge-Stream Anomaly Detection",
+      "description": "Combines graph neural network node-edge embeddings with Half-Space Trees to detect spike and burst anomalies in dynamic edge streams under concept drift.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CiteAction",
+        "userInteractionCount": 2
+      },
+      "url": "https://doi.org/10.1145/3770854.3780242",
+      "sameAs": "https://doi.org/10.1145/3770854.3780242",
+      "identifier": "https://doi.org/10.1145/3770854.3780242",
+      "publication": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
+      "codeRepository": "https://github.com/AnomalyRecognitionModelForEdgeStreams/ARES"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-77",
+      "name": "Anomaly Detection of Interaction Behaviors in Streaming Graphs",
+      "headline": "Anomaly Detection of Interaction Behaviors in Streaming Graphs",
+      "datePublished": "2026",
+      "isPartOf": {
+        "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#dataset"
+      },
+      "about": "Graph & Edge-Stream Anomaly Detection",
+      "description": "Extends High-Order Count-Min Sketches with an interaction willingness metric to detect dense and counter-type anomalous interactions in streaming graphs in constant time and space.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CiteAction",
+        "userInteractionCount": 1
+      },
+      "url": "https://doi.org/10.1145/3774904.3792282",
+      "sameAs": "https://doi.org/10.1145/3774904.3792282",
+      "identifier": "https://doi.org/10.1145/3774904.3792282",
+      "publication": "International World Wide Web Conference (WWW)"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-78",
       "name": "Kitsune: An Ensemble of Autoencoders for Online Network Intrusion Detection",
       "headline": "Kitsune: An Ensemble of Autoencoders for Online Network Intrusion Detection",
       "datePublished": "2018",
@@ -1553,11 +1749,12 @@
       "url": "https://doi.org/10.14722/ndss.2018.23204",
       "sameAs": "https://doi.org/10.14722/ndss.2018.23204",
       "identifier": "https://doi.org/10.14722/ndss.2018.23204",
-      "publication": "Network and Distributed System Security Symposium"
+      "publication": "Network and Distributed System Security Symposium",
+      "codeRepository": "https://github.com/ymirsky/Kitsune-py"
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-70",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-79",
       "name": "Anomaly Detection in Streams with Extreme Value Theory",
       "headline": "Anomaly Detection in Streams with Extreme Value Theory",
       "datePublished": "2017",
@@ -1578,7 +1775,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-71",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-80",
       "name": "Online model-based anomaly detection in multivariate time series: Taxonomy, survey, research challenges and future directions",
       "headline": "Online model-based anomaly detection in multivariate time series: Taxonomy, survey, research challenges and future directions",
       "datePublished": "2024",
@@ -1599,7 +1796,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-72",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-81",
       "name": "Adaptive Model Pooling for Online Deep Anomaly Detection from a Complex Evolving Data Stream",
       "headline": "Adaptive Model Pooling for Online Deep Anomaly Detection from a Complex Evolving Data Stream",
       "datePublished": "2022",
@@ -1620,7 +1817,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-73",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-82",
       "name": "MemStream: Memory-Based Streaming Anomaly Detection",
       "headline": "MemStream: Memory-Based Streaming Anomaly Detection",
       "datePublished": "2022",
@@ -1637,11 +1834,12 @@
       "url": "https://doi.org/10.1145/3485447.3512221",
       "sameAs": "https://doi.org/10.1145/3485447.3512221",
       "identifier": "https://doi.org/10.1145/3485447.3512221",
-      "publication": "International World Wide Web Conference (WWW)"
+      "publication": "International World Wide Web Conference (WWW)",
+      "codeRepository": "https://github.com/Stream-AD/MemStream"
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-74",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-83",
       "name": "PySAD: A Streaming Anomaly Detection Framework in Python",
       "headline": "PySAD: A Streaming Anomaly Detection Framework in Python",
       "datePublished": "2020",
@@ -1663,7 +1861,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-75",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-84",
       "name": "SALAD: A split active learning based unsupervised network data stream anomaly detection method using autoencoders",
       "headline": "SALAD: A split active learning based unsupervised network data stream anomaly detection method using autoencoders",
       "datePublished": "2024",
@@ -1684,7 +1882,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-76",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-85",
       "name": "Unsupervised Anomaly Detection via Deep Metric Learning with End-to-End Optimization",
       "headline": "Unsupervised Anomaly Detection via Deep Metric Learning with End-to-End Optimization",
       "datePublished": "2020",
@@ -1703,6 +1901,49 @@
       "identifier": "https://doi.org/10.48550/arxiv.2005.05865",
       "publication": "arXiv",
       "codeRepository": "https://github.com/selimfirat/addml"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-86",
+      "name": "Catching Every Ripple: Enhanced Anomaly Awareness via Dynamic Concept Adaptation",
+      "headline": "Catching Every Ripple: Enhanced Anomaly Awareness via Dynamic Concept Adaptation",
+      "datePublished": "2026",
+      "isPartOf": {
+        "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#dataset"
+      },
+      "about": "Deep Metric, EVT & Framework Foundations",
+      "description": "Uses a hypernetwork for on-the-fly parameter shifting and a dynamic threshold optimizer to adapt online anomaly detectors to concept drift without retraining.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CiteAction",
+        "userInteractionCount": 8
+      },
+      "url": "https://doi.org/10.1109/tpami.2026.3682661",
+      "sameAs": "https://doi.org/10.1109/tpami.2026.3682661",
+      "identifier": "https://doi.org/10.1109/tpami.2026.3682661",
+      "publication": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "codeRepository": "https://github.com/YuzeHao2023/daily-arxiv-ai4cheme"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#paper-87",
+      "name": "SCALE: Style-Causal Disentanglement with Adaptive Lifelong Expert for Online Latent-domain Anomaly Detection",
+      "headline": "SCALE: Style-Causal Disentanglement with Adaptive Lifelong Expert for Online Latent-domain Anomaly Detection",
+      "datePublished": "2026",
+      "isPartOf": {
+        "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#dataset"
+      },
+      "about": "Deep Metric, EVT & Framework Foundations",
+      "description": "Disentangles domain-invariant causal features from style features in a single-pass stream with an expandable expert pool to separate latent domain shift from true anomalies.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CiteAction",
+        "userInteractionCount": 0
+      },
+      "url": "https://doi.org/10.1145/3770855.3817912",
+      "sameAs": "https://doi.org/10.1145/3770855.3817912",
+      "identifier": "https://doi.org/10.1145/3770855.3817912",
+      "publication": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)"
     },
     {
       "@type": "SoftwareSourceCode",
@@ -1729,7 +1970,7 @@
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/LikeAction",
-        "userInteractionCount": 779
+        "userInteractionCount": 780
       }
     },
     {
@@ -1749,6 +1990,20 @@
     {
       "@type": "SoftwareSourceCode",
       "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-4",
+      "name": "ymirsky/Kitsune-py",
+      "codeRepository": "https://github.com/ymirsky/Kitsune-py",
+      "url": "https://github.com/ymirsky/Kitsune-py",
+      "applicationCategory": "Paper Implementations",
+      "description": "Trains an online ensemble of lightweight autoencoders over clustered packet-feature subsets for unsupervised real-time network intrusion detection.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 405
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-5",
       "name": "thedatumorg/TSB-UAD",
       "codeRepository": "https://github.com/thedatumorg/TSB-UAD",
       "url": "https://github.com/thedatumorg/TSB-UAD",
@@ -1762,7 +2017,21 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-5",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-6",
+      "name": "Stream-AD/MemStream",
+      "codeRepository": "https://github.com/Stream-AD/MemStream",
+      "url": "https://github.com/Stream-AD/MemStream",
+      "applicationCategory": "Paper Implementations",
+      "description": "Pairs a denoising autoencoder with a fixed-size FIFO memory module to handle concept drift and poison-resistant streaming anomaly scoring.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 91
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-7",
       "name": "Stream-AD/AnoGraph",
       "codeRepository": "https://github.com/Stream-AD/AnoGraph",
       "url": "https://github.com/Stream-AD/AnoGraph",
@@ -1776,7 +2045,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-6",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-8",
       "name": "xiao-he/OneShotSTL",
       "codeRepository": "https://github.com/xiao-he/OneShotSTL",
       "url": "https://github.com/xiao-he/OneShotSTL",
@@ -1790,7 +2059,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-7",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-9",
       "name": "kaist-dmlab/NETS",
       "codeRepository": "https://github.com/kaist-dmlab/NETS",
       "url": "https://github.com/kaist-dmlab/NETS",
@@ -1804,7 +2073,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-8",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-10",
       "name": "kaist-dmlab/STARE",
       "codeRepository": "https://github.com/kaist-dmlab/STARE",
       "url": "https://github.com/kaist-dmlab/STARE",
@@ -1818,7 +2087,35 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-9",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-11",
+      "name": "dhivyaeswaran/sedanspot",
+      "codeRepository": "https://github.com/dhivyaeswaran/sedanspot",
+      "url": "https://github.com/dhivyaeswaran/sedanspot",
+      "applicationCategory": "Paper Implementations",
+      "description": "Uses rate-adjusted reservoir sampling and personalized PageRank random walks to detect bridge and burst anomalies in dynamic edge streams in sublinear space.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 25
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-12",
+      "name": "jlidw/FluxEV",
+      "codeRepository": "https://github.com/jlidw/FluxEV",
+      "url": "https://github.com/jlidw/FluxEV",
+      "applicationCategory": "Paper Implementations",
+      "description": "Extracts local fluctuation features and applies two-step Extreme Value Theory smoothing for fast unsupervised online time-series anomaly detection.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 22
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-13",
       "name": "issaccv/KAN-AD",
       "codeRepository": "https://github.com/issaccv/KAN-AD",
       "url": "https://github.com/issaccv/KAN-AD",
@@ -1832,7 +2129,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-10",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-14",
       "name": "ineveLoppiliF/Online-Isolation-Forest",
       "codeRepository": "https://github.com/ineveLoppiliF/Online-Isolation-Forest",
       "url": "https://github.com/ineveLoppiliF/Online-Isolation-Forest",
@@ -1846,7 +2143,21 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-11",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-15",
+      "name": "monochromegane/smartsifter",
+      "codeRepository": "https://github.com/monochromegane/smartsifter",
+      "url": "https://github.com/monochromegane/smartsifter",
+      "applicationCategory": "Paper Implementations",
+      "description": "Learns a finite Gaussian mixture online via sequentially discounting expectation maximization and scores observations by logarithmic or Hellinger loss.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 15
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-16",
       "name": "takuti/stream-anomaly-detect",
       "codeRepository": "https://github.com/takuti/stream-anomaly-detect",
       "url": "https://github.com/takuti/stream-anomaly-detect",
@@ -1860,7 +2171,21 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-12",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-17",
+      "name": "YuzeHao2023/daily-arxiv-ai4cheme",
+      "codeRepository": "https://github.com/YuzeHao2023/daily-arxiv-ai4cheme",
+      "url": "https://github.com/YuzeHao2023/daily-arxiv-ai4cheme",
+      "applicationCategory": "Paper Implementations",
+      "description": "Uses a hypernetwork for on-the-fly parameter shifting and a dynamic threshold optimizer to adapt online anomaly detectors to concept drift without retraining.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 14
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-18",
       "name": "selimfirat/addml",
       "codeRepository": "https://github.com/selimfirat/addml",
       "url": "https://github.com/selimfirat/addml",
@@ -1874,7 +2199,21 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-13",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-19",
+      "name": "magaliparrino/StrAD",
+      "codeRepository": "https://github.com/magaliparrino/StrAD",
+      "url": "https://github.com/magaliparrino/StrAD",
+      "applicationCategory": "Paper Implementations",
+      "description": "Benchmarks streaming versus static time-series anomaly detectors under a unified online evaluation protocol and introduces the TSB-drift distribution-drift dataset.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 6
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-20",
       "name": "Joaggi/INQMAD",
       "codeRepository": "https://github.com/Joaggi/INQMAD",
       "url": "https://github.com/Joaggi/INQMAD",
@@ -1888,7 +2227,21 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-14",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-21",
+      "name": "AnomalyRecognitionModelForEdgeStreams/ARES",
+      "codeRepository": "https://github.com/AnomalyRecognitionModelForEdgeStreams/ARES",
+      "url": "https://github.com/AnomalyRecognitionModelForEdgeStreams/ARES",
+      "applicationCategory": "Paper Implementations",
+      "description": "Combines graph neural network node-edge embeddings with Half-Space Trees to detect spike and burst anomalies in dynamic edge streams under concept drift.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 2
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-22",
       "name": "emanuel-metzenthin/KELOS-on-Kafka",
       "codeRepository": "https://github.com/emanuel-metzenthin/KELOS-on-Kafka",
       "url": "https://github.com/emanuel-metzenthin/KELOS-on-Kafka",
@@ -1902,7 +2255,21 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-15",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-23",
+      "name": "kaki005/HeteroComp",
+      "codeRepository": "https://github.com/kaki005/HeteroComp",
+      "url": "https://github.com/kaki005/HeteroComp",
+      "applicationCategory": "Paper Implementations",
+      "description": "Continuously summarizes heterogeneous categorical and continuous event tensor streams using Gaussian process priors for constant-time group anomaly detection.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 2
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-24",
       "name": "pevnak/LodaAnomaly.jl",
       "codeRepository": "https://github.com/pevnak/LodaAnomaly.jl",
       "url": "https://github.com/pevnak/LodaAnomaly.jl",
@@ -1916,7 +2283,21 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-16",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-25",
+      "name": "WqingWei/DESS",
+      "codeRepository": "https://github.com/WqingWei/DESS",
+      "url": "https://github.com/WqingWei/DESS",
+      "applicationCategory": "Paper Implementations",
+      "description": "Synthesizes a compact evolving proxy of historical windows and activates lightweight parameter updates for memory-bounded streaming time-series anomaly detection.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 2
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-26",
       "name": "saratrajput/UnsupervisedLearningInEvolvingEnvironments",
       "codeRepository": "https://github.com/saratrajput/UnsupervisedLearningInEvolvingEnvironments",
       "url": "https://github.com/saratrajput/UnsupervisedLearningInEvolvingEnvironments",
@@ -1930,7 +2311,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-17",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-27",
       "name": "selimfirat/pysad",
       "codeRepository": "https://github.com/selimfirat/pysad",
       "url": "https://github.com/selimfirat/pysad",
@@ -1944,7 +2325,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-18",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-28",
       "name": "aws/random-cut-forest-by-aws",
       "codeRepository": "https://github.com/aws/random-cut-forest-by-aws",
       "url": "https://github.com/aws/random-cut-forest-by-aws",
@@ -1958,7 +2339,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-19",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-29",
       "name": "yzhao062/pyod",
       "codeRepository": "https://github.com/yzhao062/pyod",
       "url": "https://github.com/yzhao062/pyod",
@@ -1972,7 +2353,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-20",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-30",
       "name": "online-ml/river",
       "codeRepository": "https://github.com/online-ml/river",
       "url": "https://github.com/online-ml/river",
@@ -1986,7 +2367,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-21",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-31",
       "name": "Waikato/moa",
       "codeRepository": "https://github.com/Waikato/moa",
       "url": "https://github.com/Waikato/moa",
@@ -1995,12 +2376,12 @@
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/LikeAction",
-        "userInteractionCount": 671
+        "userInteractionCount": 672
       }
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-22",
+      "@id": "https://github.com/selimfirat/awesome-streaming-anomaly-detection#repo-32",
       "name": "adaptive-machine-learning/CapyMOA",
       "codeRepository": "https://github.com/adaptive-machine-learning/CapyMOA",
       "url": "https://github.com/adaptive-machine-learning/CapyMOA",

@@ -1,6 +1,6 @@
 # Awesome Streaming Anomaly Detection
 
-> Curated research papers, benchmarks, and open-source repositories on streaming and online anomaly detection. Maintained at https://github.com/selimfirat/awesome-streaming-anomaly-detection (76 papers, 22 open-source repositories; updated 2026-12-15).
+> Curated research papers, benchmarks, and open-source repositories on streaming and online anomaly detection. Maintained at https://github.com/selimfirat/awesome-streaming-anomaly-detection (87 papers, 32 open-source repositories; updated 2026-12-16).
 
 ## Machine-Readable Endpoints
 
@@ -14,11 +14,11 @@
 
 ## Taxonomy & Scope
 
-- **Tree, Sketch & Ensemble Streaming Detectors**: 17 papers
-- **Density, Distance & Subspace Stream Detectors**: 23 papers
-- **Time-Series & Subsequence Stream Detectors**: 24 papers
-- **Graph & Edge-Stream Anomaly Detection**: 4 papers
-- **Deep Metric, EVT & Framework Foundations**: 8 papers
+- **Tree, Sketch & Ensemble Streaming Detectors**: 19 papers
+- **Density, Distance & Subspace Stream Detectors**: 25 papers
+- **Time-Series & Subsequence Stream Detectors**: 27 papers
+- **Graph & Edge-Stream Anomaly Detection**: 6 papers
+- **Deep Metric, EVT & Framework Foundations**: 10 papers
 
 Inclusion criteria:
 - Online or streaming anomaly and outlier detection with bounded memory or constant-time updates
@@ -44,13 +44,13 @@ Inclusion criteria:
 - [yzhao062/pyod](https://github.com/yzhao062/pyod) (10125 stars, General Stream Mining & AD Libraries): Python outlier detection library frequently wrapped for windowed and hybrid streaming baselines.
 - [online-ml/river](https://github.com/online-ml/river) (6147 stars, General Stream Mining & AD Libraries): Python library for online machine learning including Half-Space Trees and drift detectors.
 - [numenta/NAB](https://github.com/numenta/NAB) (2118 stars, Paper Implementations): Applies Hierarchical Temporal Memory for real-time streaming anomaly detection and introduces the Numenta Anomaly Benchmark (NAB).
-- [Stream-AD/MIDAS](https://github.com/Stream-AD/MIDAS) (779 stars, Paper Implementations): Official implementation of MIDAS for real-time microcluster anomaly detection on dynamic edge streams.
-- [Waikato/moa](https://github.com/Waikato/moa) (671 stars, General Stream Mining & AD Libraries): Open-source framework for data stream mining, drift detection, and streaming outlier evaluation.
+- [Stream-AD/MIDAS](https://github.com/Stream-AD/MIDAS) (780 stars, Paper Implementations): Official implementation of MIDAS for real-time microcluster anomaly detection on dynamic edge streams.
+- [Waikato/moa](https://github.com/Waikato/moa) (672 stars, General Stream Mining & AD Libraries): Open-source framework for data stream mining, drift detection, and streaming outlier evaluation.
 - [kLabUM/rrcf](https://github.com/kLabUM/rrcf) (523 stars, Paper Implementations): Python implementation of the Robust Random Cut Forest algorithm for streaming anomaly detection.
+- [ymirsky/Kitsune-py](https://github.com/ymirsky/Kitsune-py) (405 stars, Paper Implementations): Trains an online ensemble of lightweight autoencoders over clustered packet-feature subsets for unsupervised real-time network intrusion detection.
 - [selimfirat/pysad](https://github.com/selimfirat/pysad) (328 stars, Streaming Anomaly Detection Frameworks): Python framework for streaming anomaly detection with 50+ online detectors, transformers, and prequential evaluators.
 - [aws/random-cut-forest-by-aws](https://github.com/aws/random-cut-forest-by-aws) (244 stars, Streaming Anomaly Detection Frameworks): AWS Random Cut Forest library for sketching streaming data, anomaly scoring, and density estimation.
 - [thedatumorg/TSB-UAD](https://github.com/thedatumorg/TSB-UAD) (225 stars, Paper Implementations): Introduces an end-to-end benchmark suite across 18 univariate time-series datasets to compare streaming and batch anomaly detectors.
-- [adaptive-machine-learning/CapyMOA](https://github.com/adaptive-machine-learning/CapyMOA) (154 stars, General Stream Mining & AD Libraries): Python interface to MOA and native streaming ML and anomaly detection algorithms.
 
 ## Related Lists
 

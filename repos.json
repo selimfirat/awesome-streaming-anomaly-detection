@@ -14,14 +14,14 @@
   {
     "slug": "Stream-AD/MIDAS",
     "url": "https://github.com/Stream-AD/MIDAS",
-    "stars": 779,
-    "stars_human": "779",
+    "stars": 780,
+    "stars_human": "780",
     "category": "Paper Implementations",
     "paper_key": "arxiv:1911.04464",
     "paper_name": "MIDAS",
     "paper_url": "https://doi.org/10.1609/aaai.v34i04.5724",
     "description": "Official implementation of MIDAS for real-time microcluster anomaly detection on dynamic edge streams.",
-    "star_delta": 0
+    "star_delta": 1
   },
   {
     "slug": "kLabUM/rrcf",
@@ -36,6 +36,18 @@
     "star_delta": 0
   },
   {
+    "slug": "ymirsky/Kitsune-py",
+    "url": "https://github.com/ymirsky/Kitsune-py",
+    "stars": 405,
+    "stars_human": "405",
+    "category": "Paper Implementations",
+    "paper_key": "doi:10.14722/ndss.2018.23204",
+    "paper_name": "Kitsune / KitNET",
+    "paper_url": "https://doi.org/10.14722/ndss.2018.23204",
+    "description": "Trains an online ensemble of lightweight autoencoders over clustered packet-feature subsets for unsupervised real-time network intrusion detection.",
+    "star_delta": 0
+  },
+  {
     "slug": "thedatumorg/TSB-UAD",
     "url": "https://github.com/thedatumorg/TSB-UAD",
     "stars": 225,
@@ -45,6 +57,18 @@
     "paper_name": "TSB-UAD",
     "paper_url": "https://doi.org/10.14778/3529337.3529354",
     "description": "Introduces an end-to-end benchmark suite across 18 univariate time-series datasets to compare streaming and batch anomaly detectors.",
+    "star_delta": 0
+  },
+  {
+    "slug": "Stream-AD/MemStream",
+    "url": "https://github.com/Stream-AD/MemStream",
+    "stars": 91,
+    "stars_human": "91",
+    "category": "Paper Implementations",
+    "paper_key": "doi:10.1145/3485447.3512221",
+    "paper_name": "MemStream",
+    "paper_url": "https://doi.org/10.1145/3485447.3512221",
+    "description": "Pairs a denoising autoencoder with a fixed-size FIFO memory module to handle concept drift and poison-resistant streaming anomaly scoring.",
     "star_delta": 0
   },
   {
@@ -96,6 +120,30 @@
     "star_delta": 0
   },
   {
+    "slug": "dhivyaeswaran/sedanspot",
+    "url": "https://github.com/dhivyaeswaran/sedanspot",
+    "stars": 25,
+    "stars_human": "25",
+    "category": "Paper Implementations",
+    "paper_key": "doi:10.1109/icdm.2018.00117",
+    "paper_name": "SedanSpot",
+    "paper_url": "https://doi.org/10.1109/icdm.2018.00117",
+    "description": "Uses rate-adjusted reservoir sampling and personalized PageRank random walks to detect bridge and burst anomalies in dynamic edge streams in sublinear space.",
+    "star_delta": 0
+  },
+  {
+    "slug": "jlidw/FluxEV",
+    "url": "https://github.com/jlidw/FluxEV",
+    "stars": 22,
+    "stars_human": "22",
+    "category": "Paper Implementations",
+    "paper_key": "doi:10.1145/3437963.3441823",
+    "paper_name": "FluxEV",
+    "paper_url": "https://doi.org/10.1145/3437963.3441823",
+    "description": "Extracts local fluctuation features and applies two-step Extreme Value Theory smoothing for fast unsupervised online time-series anomaly detection.",
+    "star_delta": 0
+  },
+  {
     "slug": "issaccv/KAN-AD",
     "url": "https://github.com/issaccv/KAN-AD",
     "stars": 21,
@@ -120,6 +168,18 @@
     "star_delta": 0
   },
   {
+    "slug": "monochromegane/smartsifter",
+    "url": "https://github.com/monochromegane/smartsifter",
+    "stars": 15,
+    "stars_human": "15",
+    "category": "Paper Implementations",
+    "paper_key": "doi:10.1023/b:dami.0000023676.72185.7c",
+    "paper_name": "SmartSifter",
+    "paper_url": "https://doi.org/10.1023/b:dami.0000023676.72185.7c",
+    "description": "Learns a finite Gaussian mixture online via sequentially discounting expectation maximization and scores observations by logarithmic or Hellinger loss.",
+    "star_delta": 0
+  },
+  {
     "slug": "takuti/stream-anomaly-detect",
     "url": "https://github.com/takuti/stream-anomaly-detect",
     "stars": 15,
@@ -129,6 +189,18 @@
     "paper_name": "ADeMS",
     "paper_url": "https://doi.org/10.14778/2850583.2850593",
     "description": "Maintains a Frequent Directions matrix sketch of normal observations and scores each incoming vector by its orthogonal projection residual.",
+    "star_delta": 0
+  },
+  {
+    "slug": "YuzeHao2023/daily-arxiv-ai4cheme",
+    "url": "https://github.com/YuzeHao2023/daily-arxiv-ai4cheme",
+    "stars": 14,
+    "stars_human": "14",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2604.14726",
+    "paper_name": "DyMETER",
+    "paper_url": "https://doi.org/10.1109/tpami.2026.3682661",
+    "description": "Uses a hypernetwork for on-the-fly parameter shifting and a dynamic threshold optimizer to adapt online anomaly detectors to concept drift without retraining.",
     "star_delta": 0
   },
   {
@@ -144,6 +216,18 @@
     "star_delta": 0
   },
   {
+    "slug": "magaliparrino/StrAD",
+    "url": "https://github.com/magaliparrino/StrAD",
+    "stars": 6,
+    "stars_human": "6",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2609.39215",
+    "paper_name": "TSB-drift",
+    "paper_url": "https://doi.org/10.1145/3770855.3817495",
+    "description": "Benchmarks streaming versus static time-series anomaly detectors under a unified online evaluation protocol and introduces the TSB-drift distribution-drift dataset.",
+    "star_delta": 0
+  },
+  {
     "slug": "Joaggi/INQMAD",
     "url": "https://github.com/Joaggi/INQMAD",
     "stars": 4,
@@ -153,6 +237,18 @@
     "paper_name": "InQMAD",
     "paper_url": "https://doi.org/10.1109/icdmw58026.2022.00107",
     "description": "Updates a density-matrix representation of random Fourier features incrementally to estimate streaming data density via quantum measurement scoring.",
+    "star_delta": 0
+  },
+  {
+    "slug": "AnomalyRecognitionModelForEdgeStreams/ARES",
+    "url": "https://github.com/AnomalyRecognitionModelForEdgeStreams/ARES",
+    "stars": 2,
+    "stars_human": "2",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2511.22078",
+    "paper_name": "ARES",
+    "paper_url": "https://doi.org/10.1145/3770854.3780242",
+    "description": "Combines graph neural network node-edge embeddings with Half-Space Trees to detect spike and burst anomalies in dynamic edge streams under concept drift.",
     "star_delta": 0
   },
   {
@@ -168,6 +264,18 @@
     "star_delta": 0
   },
   {
+    "slug": "kaki005/HeteroComp",
+    "url": "https://github.com/kaki005/HeteroComp",
+    "stars": 2,
+    "stars_human": "2",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2602.04917",
+    "paper_name": "HeteroComp",
+    "paper_url": "https://doi.org/10.1145/3774904.3792175",
+    "description": "Continuously summarizes heterogeneous categorical and continuous event tensor streams using Gaussian process priors for constant-time group anomaly detection.",
+    "star_delta": 0
+  },
+  {
     "slug": "pevnak/LodaAnomaly.jl",
     "url": "https://github.com/pevnak/LodaAnomaly.jl",
     "stars": 2,
@@ -177,6 +285,18 @@
     "paper_name": "LODA",
     "paper_url": "https://doi.org/10.1007/s10994-015-5521-0",
     "description": "Maintains an ensemble of one-dimensional sparse random projection histograms for fast online anomaly scoring and feature explanations.",
+    "star_delta": 0
+  },
+  {
+    "slug": "WqingWei/DESS",
+    "url": "https://github.com/WqingWei/DESS",
+    "stars": 2,
+    "stars_human": "2",
+    "category": "Paper Implementations",
+    "paper_key": "doi:10.1145/3774904.3792440",
+    "paper_name": "DESS",
+    "paper_url": "https://doi.org/10.1145/3774904.3792440",
+    "description": "Synthesizes a compact evolving proxy of historical windows and activates lightweight parameter updates for memory-bounded streaming time-series anomaly detection.",
     "star_delta": 0
   },
   {
@@ -242,14 +362,14 @@
   {
     "slug": "Waikato/moa",
     "url": "https://github.com/Waikato/moa",
-    "stars": 671,
-    "stars_human": "671",
+    "stars": 672,
+    "stars_human": "672",
     "category": "General Stream Mining & AD Libraries",
     "paper_key": null,
     "paper_name": "",
     "paper_url": "",
     "description": "Open-source framework for data stream mining, drift detection, and streaming outlier evaluation.",
-    "star_delta": 0
+    "star_delta": 1
   },
   {
     "slug": "adaptive-machine-learning/CapyMOA",
